@@ -1,0 +1,940 @@
+{
+  "frames": [
+    {
+      "filename": "Moonray 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonray 1.aseprite",
+      "frame": {
+        "x": 100,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonray 2.aseprite",
+      "frame": {
+        "x": 200,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonray 3.aseprite",
+      "frame": {
+        "x": 300,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonray 4.aseprite",
+      "frame": {
+        "x": 400,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonray 5.aseprite",
+      "frame": {
+        "x": 500,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonray 6.aseprite",
+      "frame": {
+        "x": 600,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonray 7.aseprite",
+      "frame": {
+        "x": 700,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonray 8.aseprite",
+      "frame": {
+        "x": 800,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Moonray 9.aseprite",
+      "frame": {
+        "x": 900,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Moonray 10.aseprite",
+      "frame": {
+        "x": 1000,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Moonray 11.aseprite",
+      "frame": {
+        "x": 1100,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Moonray 12.aseprite",
+      "frame": {
+        "x": 1200,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Moonray 13.aseprite",
+      "frame": {
+        "x": 1300,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Moonray 14.aseprite",
+      "frame": {
+        "x": 1400,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Moonray 15.aseprite",
+      "frame": {
+        "x": 1500,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Moonray 16.aseprite",
+      "frame": {
+        "x": 1600,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Moonray 17.aseprite",
+      "frame": {
+        "x": 1700,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Moonray 18.aseprite",
+      "frame": {
+        "x": 1800,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Moonray 19.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Moonray 20.aseprite",
+      "frame": {
+        "x": 100,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Moonray 21.aseprite",
+      "frame": {
+        "x": 200,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Moonray 22.aseprite",
+      "frame": {
+        "x": 300,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Moonray 23.aseprite",
+      "frame": {
+        "x": 400,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Moonray 24.aseprite",
+      "frame": {
+        "x": 500,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 62
+    },
+    {
+      "filename": "Moonray 25.aseprite",
+      "frame": {
+        "x": 600,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 62
+    },
+    {
+      "filename": "Moonray 26.aseprite",
+      "frame": {
+        "x": 700,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 62
+    },
+    {
+      "filename": "Moonray 27.aseprite",
+      "frame": {
+        "x": 800,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 62
+    },
+    {
+      "filename": "Moonray 28.aseprite",
+      "frame": {
+        "x": 900,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 62
+    },
+    {
+      "filename": "Moonray 29.aseprite",
+      "frame": {
+        "x": 1000,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 62
+    },
+    {
+      "filename": "Moonray 30.aseprite",
+      "frame": {
+        "x": 1100,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 93
+    },
+    {
+      "filename": "Moonray 31.aseprite",
+      "frame": {
+        "x": 1200,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 93
+    },
+    {
+      "filename": "Moonray 32.aseprite",
+      "frame": {
+        "x": 1300,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 93
+    },
+    {
+      "filename": "Moonray 33.aseprite",
+      "frame": {
+        "x": 1400,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 93
+    },
+    {
+      "filename": "Moonray 34.aseprite",
+      "frame": {
+        "x": 1500,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 93
+    },
+    {
+      "filename": "Moonray 35.aseprite",
+      "frame": {
+        "x": 1600,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 93
+    },
+    {
+      "filename": "Moonray 36.aseprite",
+      "frame": {
+        "x": 1700,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 93
+    },
+    {
+      "filename": "Moonray 37.aseprite",
+      "frame": {
+        "x": 1800,
+        "y": 88,
+        "w": 100,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 88
+      },
+      "duration": 93
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Moonray.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1900,
+      "h": 176
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Soar",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Dive",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Pulse",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Hurt",
+        "from": 24,
+        "to": 29,
+        "direction": "forward",
+        "color": "#a8abceff"
+      },
+      {
+        "name": "Vanish",
+        "from": 30,
+        "to": 37,
+        "direction": "forward",
+        "color": "#93a755ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Far ray",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#626298ff"
+      },
+      {
+        "name": "02  Streamers",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      },
+      {
+        "name": "03  Near ray",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c27085ff"
+      },
+      {
+        "name": "04  Moon hood",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a8abceff"
+      },
+      {
+        "name": "05  Electric veil",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#dc8995ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Moonray",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 100,
+              "h": 88
+            },
+            "pivot": {
+              "x": 50,
+              "y": 44
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

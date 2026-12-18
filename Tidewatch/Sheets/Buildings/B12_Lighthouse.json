@@ -1,0 +1,446 @@
+{
+  "frames": [
+    {
+      "filename": "B12_Lighthouse 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 1.aseprite",
+      "frame": {
+        "x": 184,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 2.aseprite",
+      "frame": {
+        "x": 368,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 3.aseprite",
+      "frame": {
+        "x": 552,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 4.aseprite",
+      "frame": {
+        "x": 736,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 5.aseprite",
+      "frame": {
+        "x": 920,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 6.aseprite",
+      "frame": {
+        "x": 1104,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 7.aseprite",
+      "frame": {
+        "x": 1288,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 288,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 9.aseprite",
+      "frame": {
+        "x": 184,
+        "y": 288,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 10.aseprite",
+      "frame": {
+        "x": 368,
+        "y": 288,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 11.aseprite",
+      "frame": {
+        "x": 552,
+        "y": 288,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 12.aseprite",
+      "frame": {
+        "x": 736,
+        "y": 288,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 13.aseprite",
+      "frame": {
+        "x": 920,
+        "y": 288,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 14.aseprite",
+      "frame": {
+        "x": 1104,
+        "y": 288,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B12_Lighthouse 15.aseprite",
+      "frame": {
+        "x": 1288,
+        "y": 288,
+        "w": 184,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 288
+      },
+      "duration": 150
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "B12_Lighthouse.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1472,
+      "h": 576
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Beacon",
+        "from": 0,
+        "to": 15,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Keeper hut",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "02  Painted stone",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e4d1bcff"
+      },
+      {
+        "name": "03  Balcony & roof",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#59929aff"
+      },
+      {
+        "name": "04  Beacon lens",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "05  Glass & rail",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "06  Warning pennant",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "07  Coastal ivy",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "08  Double lamps",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffed90ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "B12_Lighthouse",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 184,
+              "h": 288
+            },
+            "pivot": {
+              "x": 92,
+              "y": 284
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

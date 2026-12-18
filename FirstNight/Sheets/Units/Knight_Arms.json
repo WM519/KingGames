@@ -1,0 +1,630 @@
+{
+  "frames": [
+    {
+      "filename": "Knight_Arms 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Knight_Arms 1.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Knight_Arms 2.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Knight_Arms 3.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 90
+    },
+    {
+      "filename": "Knight_Arms 4.aseprite",
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 65
+    },
+    {
+      "filename": "Knight_Arms 5.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 70
+    },
+    {
+      "filename": "Knight_Arms 6.aseprite",
+      "frame": {
+        "x": 672,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Knight_Arms 7.aseprite",
+      "frame": {
+        "x": 784,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 155
+    },
+    {
+      "filename": "Knight_Arms 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 80,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 105
+    },
+    {
+      "filename": "Knight_Arms 9.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 80,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 90
+    },
+    {
+      "filename": "Knight_Arms 10.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 80,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 140
+    },
+    {
+      "filename": "Knight_Arms 11.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 80,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Knight_Arms 12.aseprite",
+      "frame": {
+        "x": 448,
+        "y": 80,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Knight_Arms 13.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 80,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 85
+    },
+    {
+      "filename": "Knight_Arms 14.aseprite",
+      "frame": {
+        "x": 672,
+        "y": 80,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Knight_Arms 15.aseprite",
+      "frame": {
+        "x": 784,
+        "y": 80,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Knight_Arms 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 160,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Knight_Arms 17.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 160,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Knight_Arms 18.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 160,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Knight_Arms 19.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 160,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Knight_Arms 20.aseprite",
+      "frame": {
+        "x": 448,
+        "y": 160,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Knight_Arms 21.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 160,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Knight_Arms 22.aseprite",
+      "frame": {
+        "x": 672,
+        "y": 160,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Knight_Arms 23.aseprite",
+      "frame": {
+        "x": 784,
+        "y": 160,
+        "w": 112,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 80
+      },
+      "duration": 75
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Knight_Arms.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 896,
+      "h": 240
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Slash",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Counter",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Hurt",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      },
+      {
+        "name": "02  Cape",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "03  Sword arm and blade",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#59929aff"
+      },
+      {
+        "name": "04  Surcoat",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "05  Parade helm",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#acc5cbff"
+      },
+      {
+        "name": "06  Shield",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "07  Arc and contact",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffed90ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Knight_Arms",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 112,
+              "h": 80
+            },
+            "pivot": {
+              "x": 56,
+              "y": 76
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

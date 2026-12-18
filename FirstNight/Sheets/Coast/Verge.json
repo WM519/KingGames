@@ -1,0 +1,405 @@
+{
+  "frames": [
+    {
+      "filename": "Verge 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 1.aseprite",
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 2.aseprite",
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 3.aseprite",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 4.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 5.aseprite",
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 6.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 48,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 7.aseprite",
+      "frame": {
+        "x": 64,
+        "y": 48,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 8.aseprite",
+      "frame": {
+        "x": 128,
+        "y": 48,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 9.aseprite",
+      "frame": {
+        "x": 192,
+        "y": 48,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 10.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 48,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Verge 11.aseprite",
+      "frame": {
+        "x": 320,
+        "y": 48,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "duration": 400
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Verge.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 384,
+      "h": 96
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Daisy",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Goldcup",
+        "from": 1,
+        "to": 1,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Heather",
+        "from": 2,
+        "to": 2,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Stone",
+        "from": 3,
+        "to": 3,
+        "direction": "forward",
+        "color": "#a8abceff"
+      },
+      {
+        "name": "Holly",
+        "from": 4,
+        "to": 4,
+        "direction": "forward",
+        "color": "#93a755ff"
+      },
+      {
+        "name": "Myrtle",
+        "from": 5,
+        "to": 5,
+        "direction": "forward",
+        "color": "#e1a55eff"
+      },
+      {
+        "name": "Amanita",
+        "from": 6,
+        "to": 6,
+        "direction": "forward",
+        "color": "#c27085ff"
+      },
+      {
+        "name": "TallReeds",
+        "from": 7,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Sedge",
+        "from": 8,
+        "to": 8,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Bracken",
+        "from": 9,
+        "to": 9,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Bollards",
+        "from": 10,
+        "to": 10,
+        "direction": "forward",
+        "color": "#a8abceff"
+      },
+      {
+        "name": "Stump",
+        "from": 11,
+        "to": 11,
+        "direction": "forward",
+        "color": "#93a755ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Low leaves",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#436854ff"
+      },
+      {
+        "name": "02  Stems",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "03  Petals and seed heads",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Verge",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 64,
+              "h": 48
+            },
+            "pivot": {
+              "x": 32,
+              "y": 44
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

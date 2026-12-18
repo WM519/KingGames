@@ -1,0 +1,618 @@
+{
+  "frames": [
+    {
+      "filename": "06_Pikeman 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "06_Pikeman 1.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "06_Pikeman 2.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "06_Pikeman 3.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "06_Pikeman 4.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "06_Pikeman 5.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "06_Pikeman 6.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "06_Pikeman 7.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "06_Pikeman 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 88,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "06_Pikeman 9.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 88,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "06_Pikeman 10.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 88,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "06_Pikeman 11.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 88,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "06_Pikeman 12.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 88,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "06_Pikeman 13.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 88,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "06_Pikeman 14.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 88,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "06_Pikeman 15.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 88,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "06_Pikeman 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 176,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 100
+    },
+    {
+      "filename": "06_Pikeman 17.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 176,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 100
+    },
+    {
+      "filename": "06_Pikeman 18.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 176,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 120
+    },
+    {
+      "filename": "06_Pikeman 19.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 176,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 130
+    },
+    {
+      "filename": "06_Pikeman 20.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 176,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 80
+    },
+    {
+      "filename": "06_Pikeman 21.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 176,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 100
+    },
+    {
+      "filename": "06_Pikeman 22.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 176,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "06_Pikeman 23.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 176,
+        "w": 144,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 88
+      },
+      "duration": 150
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "06_Pikeman.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1152,
+      "h": 264
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Walk",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Thrust",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Boots & stride",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      },
+      {
+        "name": "02  Brigandine",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#266c77ff"
+      },
+      {
+        "name": "03  Kettle helm",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#7992acff"
+      },
+      {
+        "name": "04  Ash pike",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "05  Grip & vambrace",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "06_Pikeman",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 144,
+              "h": 88
+            },
+            "pivot": {
+              "x": 72,
+              "y": 84
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

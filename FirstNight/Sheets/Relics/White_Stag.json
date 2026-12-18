@@ -1,0 +1,618 @@
+{
+  "frames": [
+    {
+      "filename": "White_Stag 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "White_Stag 1.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "White_Stag 2.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "White_Stag 3.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "White_Stag 4.aseprite",
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "White_Stag 5.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "White_Stag 6.aseprite",
+      "frame": {
+        "x": 672,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "White_Stag 7.aseprite",
+      "frame": {
+        "x": 784,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "White_Stag 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "White_Stag 9.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "White_Stag 10.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "White_Stag 11.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "White_Stag 12.aseprite",
+      "frame": {
+        "x": 448,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "White_Stag 13.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "White_Stag 14.aseprite",
+      "frame": {
+        "x": 672,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "White_Stag 15.aseprite",
+      "frame": {
+        "x": 784,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "White_Stag 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "White_Stag 17.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "White_Stag 18.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "White_Stag 19.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "White_Stag 20.aseprite",
+      "frame": {
+        "x": 448,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "White_Stag 21.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "White_Stag 22.aseprite",
+      "frame": {
+        "x": 672,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "White_Stag 23.aseprite",
+      "frame": {
+        "x": 784,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "White_Stag.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 896,
+      "h": 264
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Walk",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Gallop",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Far legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      },
+      {
+        "name": "02  Tail",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      },
+      {
+        "name": "03  Near legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      },
+      {
+        "name": "04  Ivory stag",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      },
+      {
+        "name": "05  Head & antlers",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "White_Stag",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 112,
+              "h": 88
+            },
+            "pivot": {
+              "x": 56,
+              "y": 84
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

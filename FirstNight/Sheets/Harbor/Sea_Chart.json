@@ -1,0 +1,288 @@
+{
+  "frames": [
+    {
+      "filename": "Sea_Chart 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "sourceSize": {
+        "w": 704,
+        "h": 392
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Sea_Chart 1.aseprite",
+      "frame": {
+        "x": 704,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "sourceSize": {
+        "w": 704,
+        "h": 392
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Sea_Chart 2.aseprite",
+      "frame": {
+        "x": 1408,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "sourceSize": {
+        "w": 704,
+        "h": 392
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Sea_Chart 3.aseprite",
+      "frame": {
+        "x": 2112,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "sourceSize": {
+        "w": 704,
+        "h": 392
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Sea_Chart 4.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 392,
+        "w": 704,
+        "h": 392
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "sourceSize": {
+        "w": 704,
+        "h": 392
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Sea_Chart 5.aseprite",
+      "frame": {
+        "x": 704,
+        "y": 392,
+        "w": 704,
+        "h": 392
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "sourceSize": {
+        "w": 704,
+        "h": 392
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Sea_Chart 6.aseprite",
+      "frame": {
+        "x": 1408,
+        "y": 392,
+        "w": 704,
+        "h": 392
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "sourceSize": {
+        "w": 704,
+        "h": 392
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Sea_Chart 7.aseprite",
+      "frame": {
+        "x": 2112,
+        "y": 392,
+        "w": 704,
+        "h": 392
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 704,
+        "h": 392
+      },
+      "sourceSize": {
+        "w": 704,
+        "h": 392
+      },
+      "duration": 150
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Sea_Chart.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2816,
+      "h": 784
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Voyage",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Soundings",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#205163ff"
+      },
+      {
+        "name": "02  Compass & border",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "03  Sailing routes",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e5b162ff"
+      },
+      {
+        "name": "04  Island 1",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "05  Island 2",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "06  Island 3",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "07  Island 4",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "08  Island 5",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "09  Island 6",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "10  Port flag",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "11  Echoes",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffed90ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Sea_Chart",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 704,
+              "h": 392
+            },
+            "pivot": {
+              "x": 352,
+              "y": 196
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "island": "highwater",
+  "width": 2560, "ground": 370,
+  "sites": [
+    {"id":"west_palisade","x":640,"kind":"wall"},
+    {"id":"academy","x":858,"kind":"reserve","module":"learning","fallback":"Verge","index":7},
+    {"id":"forge","x":1096,"kind":"smith"},
+    {"id":"tidebell","x":1280,"kind":"bell"},
+    {"id":"archery","x":1464,"kind":"bowyer"},
+    {"id":"library","x":1702,"kind":"reserve","module":"learning","fallback":"Verge","index":8},
+    {"id":"east_palisade","x":1920,"kind":"wall"}
+  ]
+}

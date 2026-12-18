@@ -1,0 +1,132 @@
+GIMP Palette
+Channels: RGBA
+#
+  0   0   0   0	Transparent
+ 21  23  41 255	Midnight 1
+ 34  34  58 255	Midnight 2
+ 48  48  78 255	Midnight 3
+ 65  70 100 255	Midnight 4
+ 86 101 136 255	Midnight 5
+121 146 172 255	Midnight 6
+172 197 203 255	Midnight 7
+224 237 224 255	Midnight 8
+ 48  40  57 255	Rose stone 1
+ 71  57  75 255	Rose stone 2
+ 97  83 104 255	Rose stone 3
+129 112 130 255	Rose stone 4
+161 142 147 255	Rose stone 5
+196 175 176 255	Rose stone 6
+228 209 188 255	Rose stone 7
+248 231 199 255	Rose stone 8
+ 48  30  45 255	Cedar 1
+ 74  40  49 255	Cedar 2
+104  52  55 255	Cedar 3
+137  67  54 255	Cedar 4
+167  90  62 255	Cedar 5
+195 124  75 255	Cedar 6
+225 165  94 255	Cedar 7
+242 205 131 255	Cedar 8
+ 84  38  53 255	Gold 1
+135  61  49 255	Gold 2
+185  97  43 255	Gold 3
+217 134  44 255	Gold 4
+244 173  50 255	Gold 5
+255 212  88 255	Gold 6
+255 237 144 255	Gold 7
+255 250 204 255	Gold 8
+ 57  31  60 255	Vermilion 1
+ 94  33  65 255	Vermilion 2
+142  40  71 255	Vermilion 3
+180  51  70 255	Vermilion 4
+217  72  67 255	Vermilion 5
+237 102  72 255	Vermilion 6
+255 145  97 255	Vermilion 7
+255 184 129 255	Vermilion 8
+ 20  36  59 255	Tide 1
+ 27  57  75 255	Tide 2
+ 32  81  99 255	Tide 3
+ 38 108 119 255	Tide 4
+ 50 135 137 255	Tide 5
+ 75 166 154 255	Tide 6
+123 199 173 255	Tide 7
+189 233 194 255	Tide 8
+ 24  35  55 255	Pine 1
+ 32  55  67 255	Pine 2
+ 44  80  75 255	Pine 3
+ 67 104  84 255	Pine 4
+104 132  87 255	Pine 5
+147 167  85 255	Pine 6
+183 198  96 255	Pine 7
+223 222 136 255	Pine 8
+ 71  37  57 255	Skin 1
+104  48  59 255	Skin 2
+144  64  56 255	Skin 3
+184  87  61 255	Skin 4
+212 116  73 255	Skin 5
+233 152  97 255	Skin 6
+244 183 123 255	Skin 7
+255 219 156 255	Skin 8
+ 36  35  67 255	Wisteria 1
+ 51  47  90 255	Wisteria 2
+ 73  71 117 255	Wisteria 3
+ 98  98 152 255	Wisteria 4
+131 134 178 255	Wisteria 5
+168 171 206 255	Wisteria 6
+210 213 227 255	Wisteria 7
+242 243 233 255	Wisteria 8
+ 53  34  60 255	Heather 1
+ 83  48  85 255	Heather 2
+119  64 102 255	Heather 3
+157  84 119 255	Heather 4
+194 112 133 255	Heather 5
+220 137 149 255	Heather 6
+245 169 162 255	Heather 7
+255 204 175 255	Heather 8
+ 39  35  58 255	Limestone 1
+ 59  50  73 255	Limestone 2
+ 86  72  89 255	Limestone 3
+116  97 107 255	Limestone 4
+148 125 121 255	Limestone 5
+180 151 132 255	Limestone 6
+211 183 148 255	Limestone 7
+235 213 174 255	Limestone 8
+ 27  33  55 255	Ocean slate 1
+ 37  49  75 255	Ocean slate 2
+ 48  71  99 255	Ocean slate 3
+ 58  94 118 255	Ocean slate 4
+ 70 117 138 255	Ocean slate 5
+ 89 146 154 255	Ocean slate 6
+128 177 177 255	Ocean slate 7
+177 206 194 255	Ocean slate 8
+ 56  36  53 255	Straw 1
+ 84  48  57 255	Straw 2
+120  65  55 255	Straw 3
+154  88  59 255	Straw 4
+179 115  67 255	Straw 5
+205 144  82 255	Straw 6
+229 177  98 255	Straw 7
+247 212 135 255	Straw 8
+ 36  28  45 255	Oak 1
+ 57  35  51 255	Oak 2
+ 80  45  55 255	Oak 3
+107  57  54 255	Oak 4
+132  70  55 255	Oak 5
+158  88  65 255	Oak 6
+198 120  71 255	Oak 7
+227 153  88 255	Oak 8
+ 26  32  53 255	Dusk stone 1
+ 40  42  64 255	Dusk stone 2
+ 57  55  79 255	Dusk stone 3
+ 78  72  95 255	Dusk stone 4
+103  94 113 255	Dusk stone 5
+129 118 133 255	Dusk stone 6
+164 150 150 255	Dusk stone 7
+197 179 172 255	Dusk stone 8
+ 28  37  54 255	Lichen 1
+ 38  53  70 255	Lichen 2
+ 53  72  85 255	Lichen 3
+ 76  91  96 255	Lichen 4
+102 112 105 255	Lichen 5
+130 137 114 255	Lichen 6
+166 165 119 255	Lichen 7
+202 189 139 255	Lichen 8

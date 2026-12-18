@@ -1,0 +1,416 @@
+{
+  "frames": [
+    {
+      "filename": "Wind 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 1.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 2.aseprite",
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 3.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 4.aseprite",
+      "frame": {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 5.aseprite",
+      "frame": {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 6.aseprite",
+      "frame": {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 7.aseprite",
+      "frame": {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 9.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 64,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 10.aseprite",
+      "frame": {
+        "x": 320,
+        "y": 64,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 11.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 64,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 12.aseprite",
+      "frame": {
+        "x": 640,
+        "y": 64,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 13.aseprite",
+      "frame": {
+        "x": 800,
+        "y": 64,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 14.aseprite",
+      "frame": {
+        "x": 960,
+        "y": 64,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Wind 15.aseprite",
+      "frame": {
+        "x": 1120,
+        "y": 64,
+        "w": 160,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 64
+      },
+      "duration": 82
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Wind.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1280,
+      "h": 128
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Gust",
+        "from": 0,
+        "to": 15,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Stream",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#59929aff"
+      },
+      {
+        "name": "02  Stream",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#59929aff"
+      },
+      {
+        "name": "03  Stream",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#59929aff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Wind",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 160,
+              "h": 64
+            },
+            "pivot": {
+              "x": 0,
+              "y": 32
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

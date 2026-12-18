@@ -1,0 +1,225 @@
+{
+  "frames": [
+    {
+      "filename": "Forage 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Forage 1.aseprite",
+      "frame": {
+        "x": 32,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Forage 2.aseprite",
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Forage 3.aseprite",
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Forage 4.aseprite",
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Forage 5.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Forage.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 192,
+      "h": 32
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Fur",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Feather",
+        "from": 1,
+        "to": 1,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Antler",
+        "from": 2,
+        "to": 2,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Shell",
+        "from": 3,
+        "to": 3,
+        "direction": "forward",
+        "color": "#a8abceff"
+      },
+      {
+        "name": "Pearl",
+        "from": 4,
+        "to": 4,
+        "direction": "forward",
+        "color": "#93a755ff"
+      },
+      {
+        "name": "Fish",
+        "from": 5,
+        "to": 5,
+        "direction": "forward",
+        "color": "#e1a55eff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Silhouette",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#894336ff"
+      },
+      {
+        "name": "02  Price glint",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Forage",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 32,
+              "h": 32
+            },
+            "pivot": {
+              "x": 16,
+              "y": 28
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

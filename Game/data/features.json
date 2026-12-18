@@ -1,0 +1,6 @@
+{
+  "classic": true,
+  "learning": false, "quiz_entry": false, "quiz_rewards": false,
+  "mandatory_quiz": false, "online_bank": false,
+  "local_coop": false, "online_coop": false, "steam": false
+}

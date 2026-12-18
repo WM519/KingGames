@@ -1,0 +1,618 @@
+{
+  "frames": [
+    {
+      "filename": "Tower_Garrison 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 1.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 2.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 3.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 4.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 5.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 6.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 7.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 9.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 10.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 11.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 12.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 13.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 14.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 15.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Tower_Garrison 17.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 100
+    },
+    {
+      "filename": "Tower_Garrison 18.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 100
+    },
+    {
+      "filename": "Tower_Garrison 19.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Garrison 20.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 140
+    },
+    {
+      "filename": "Tower_Garrison 21.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 180
+    },
+    {
+      "filename": "Tower_Garrison 22.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Tower_Garrison 23.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 140
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Tower_Garrison.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1152,
+      "h": 672
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Vacant",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Manned",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Shoot",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Back",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#683437ff"
+      },
+      {
+        "name": "02  Bowman",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#93a755ff"
+      },
+      {
+        "name": "03  Railing and arrows",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a75a3eff"
+      },
+      {
+        "name": "04  Watch canopy",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      },
+      {
+        "name": "05  Banner and lamp",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Tower_Garrison",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 144,
+              "h": 224
+            },
+            "pivot": {
+              "x": 72,
+              "y": 220
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

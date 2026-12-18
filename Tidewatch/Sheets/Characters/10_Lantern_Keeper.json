@@ -1,0 +1,630 @@
+{
+  "frames": [
+    {
+      "filename": "10_Lantern_Keeper 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 150
+    },
+    {
+      "filename": "10_Lantern_Keeper 1.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 150
+    },
+    {
+      "filename": "10_Lantern_Keeper 2.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 150
+    },
+    {
+      "filename": "10_Lantern_Keeper 3.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 150
+    },
+    {
+      "filename": "10_Lantern_Keeper 4.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 150
+    },
+    {
+      "filename": "10_Lantern_Keeper 5.aseprite",
+      "frame": {
+        "x": 440,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 150
+    },
+    {
+      "filename": "10_Lantern_Keeper 6.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 150
+    },
+    {
+      "filename": "10_Lantern_Keeper 7.aseprite",
+      "frame": {
+        "x": 616,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 150
+    },
+    {
+      "filename": "10_Lantern_Keeper 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 72,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 110
+    },
+    {
+      "filename": "10_Lantern_Keeper 9.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 72,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 110
+    },
+    {
+      "filename": "10_Lantern_Keeper 10.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 72,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 110
+    },
+    {
+      "filename": "10_Lantern_Keeper 11.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 72,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 110
+    },
+    {
+      "filename": "10_Lantern_Keeper 12.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 72,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 110
+    },
+    {
+      "filename": "10_Lantern_Keeper 13.aseprite",
+      "frame": {
+        "x": 440,
+        "y": 72,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 110
+    },
+    {
+      "filename": "10_Lantern_Keeper 14.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 72,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 110
+    },
+    {
+      "filename": "10_Lantern_Keeper 15.aseprite",
+      "frame": {
+        "x": 616,
+        "y": 72,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 110
+    },
+    {
+      "filename": "10_Lantern_Keeper 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 144,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 160
+    },
+    {
+      "filename": "10_Lantern_Keeper 17.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 144,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 130
+    },
+    {
+      "filename": "10_Lantern_Keeper 18.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 144,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 120
+    },
+    {
+      "filename": "10_Lantern_Keeper 19.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 144,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 175
+    },
+    {
+      "filename": "10_Lantern_Keeper 20.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 144,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 200
+    },
+    {
+      "filename": "10_Lantern_Keeper 21.aseprite",
+      "frame": {
+        "x": 440,
+        "y": 144,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 180
+    },
+    {
+      "filename": "10_Lantern_Keeper 22.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 144,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 125
+    },
+    {
+      "filename": "10_Lantern_Keeper 23.aseprite",
+      "frame": {
+        "x": 616,
+        "y": 144,
+        "w": 88,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 72
+      },
+      "duration": 130
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "10_Lantern_Keeper.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 704,
+      "h": 216
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Walk",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Kindle",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Boots & stride",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      },
+      {
+        "name": "02  Indigo train",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#626298ff"
+      },
+      {
+        "name": "03  Robe & braid",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "04  Cowl & silvery locks",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#8386b2ff"
+      },
+      {
+        "name": "05  Crook",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "06  Lamp & fireflies",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "07  Reaching hand",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "10_Lantern_Keeper",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 88,
+              "h": 72
+            },
+            "pivot": {
+              "x": 44,
+              "y": 68
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "frames": [
+    {
+      "filename": "Tower_Split 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Tower_Split 1.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Split 2.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Split 3.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Split 4.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Split 5.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 224,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Split 6.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Split 7.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Tower_Split 8.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 448,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Tower_Split.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 432,
+      "h": 672
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Back",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Front",
+        "from": 1,
+        "to": 8,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Truss and ladder",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a75a3eff"
+      },
+      {
+        "name": "02  Near railing",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "03  Canopy & fire",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Tower_Split",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 144,
+              "h": 224
+            },
+            "pivot": {
+              "x": 72,
+              "y": 220
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

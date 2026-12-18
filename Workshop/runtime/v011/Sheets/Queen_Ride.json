@@ -1,0 +1,374 @@
+{ "frames": [
+   {
+    "filename": "Queen_Ride 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 1.aseprite",
+    "frame": { "x": 112, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 2.aseprite",
+    "frame": { "x": 224, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 3.aseprite",
+    "frame": { "x": 336, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 4.aseprite",
+    "frame": { "x": 448, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 5.aseprite",
+    "frame": { "x": 560, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 6.aseprite",
+    "frame": { "x": 672, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 7.aseprite",
+    "frame": { "x": 784, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 8.aseprite",
+    "frame": { "x": 896, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 9.aseprite",
+    "frame": { "x": 1008, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 10.aseprite",
+    "frame": { "x": 1120, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 11.aseprite",
+    "frame": { "x": 1232, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 12.aseprite",
+    "frame": { "x": 1344, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 13.aseprite",
+    "frame": { "x": 1456, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 14.aseprite",
+    "frame": { "x": 1568, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 15.aseprite",
+    "frame": { "x": 1680, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 16.aseprite",
+    "frame": { "x": 1792, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 17.aseprite",
+    "frame": { "x": 1904, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 18.aseprite",
+    "frame": { "x": 2016, "y": 0, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 19.aseprite",
+    "frame": { "x": 0, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 20.aseprite",
+    "frame": { "x": 112, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 21.aseprite",
+    "frame": { "x": 224, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 22.aseprite",
+    "frame": { "x": 336, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 23.aseprite",
+    "frame": { "x": 448, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 24.aseprite",
+    "frame": { "x": 560, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 25.aseprite",
+    "frame": { "x": 672, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 26.aseprite",
+    "frame": { "x": 784, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 27.aseprite",
+    "frame": { "x": 896, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 28.aseprite",
+    "frame": { "x": 1008, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 29.aseprite",
+    "frame": { "x": 1120, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 30.aseprite",
+    "frame": { "x": 1232, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 31.aseprite",
+    "frame": { "x": 1344, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 25
+   },
+   {
+    "filename": "Queen_Ride 32.aseprite",
+    "frame": { "x": 1456, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 50
+   },
+   {
+    "filename": "Queen_Ride 33.aseprite",
+    "frame": { "x": 1568, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 50
+   },
+   {
+    "filename": "Queen_Ride 34.aseprite",
+    "frame": { "x": 1680, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 50
+   },
+   {
+    "filename": "Queen_Ride 35.aseprite",
+    "frame": { "x": 1792, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 50
+   },
+   {
+    "filename": "Queen_Ride 36.aseprite",
+    "frame": { "x": 1904, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 50
+   },
+   {
+    "filename": "Queen_Ride 37.aseprite",
+    "frame": { "x": 2016, "y": 88, "w": 112, "h": 88 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 88 },
+    "sourceSize": { "w": 112, "h": 88 },
+    "duration": 50
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3-rc4-dev",
+  "image": "Queen_Ride.png",
+  "format": "RGBA8888",
+  "size": { "w": 2128, "h": 176 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Gallop", "from": 0, "to": 15, "direction": "forward", "color": "#4ba69aff" },
+   { "name": "BareRun", "from": 16, "to": 31, "direction": "forward", "color": "#f4ad32ff" },
+   { "name": "Toss", "from": 32, "to": 37, "direction": "forward", "color": "#d94843ff" }
+  ],
+  "layers": [
+   { "name": "01  Far legs", "opacity": 255, "blendMode": "normal", "color": "#566588ff" },
+   { "name": "02  Tail", "opacity": 255, "blendMode": "normal", "color": "#566588ff" },
+   { "name": "03  Near legs", "opacity": 255, "blendMode": "normal", "color": "#566588ff" },
+   { "name": "04  Mount", "opacity": 255, "blendMode": "normal", "color": "#566588ff" },
+   { "name": "05  Head", "opacity": 255, "blendMode": "normal", "color": "#566588ff" },
+   { "name": "06  Harness", "opacity": 255, "blendMode": "normal", "color": "#566588ff" },
+   { "name": "07  Mantle", "opacity": 255, "blendMode": "normal", "color": "#328789ff" },
+   { "name": "08  Rider", "opacity": 255, "blendMode": "normal", "color": "#328789ff" },
+   { "name": "09  Face and hair", "opacity": 255, "blendMode": "normal", "color": "#328789ff" },
+   { "name": "10  Crown", "opacity": 255, "blendMode": "normal", "color": "#f4ad32ff" },
+   { "name": "11  Throwing arm", "opacity": 255, "blendMode": "normal", "color": "#f4ad32ff" }
+  ],
+  "slices": [
+   { "name": "Queen_Ride", "keys": [{ "frame": 0, "bounds": {"x": 0, "y": 0, "w": 112, "h": 88 }, "pivot": {"x": 56, "y": 84 } }] }
+  ]
+ }
+}

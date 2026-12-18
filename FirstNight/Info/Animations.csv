@@ -1,0 +1,467 @@
+﻿分类,名称,文件,标签,状态,首帧,末帧,逐帧毫秒,原点X,原点Y
+合景,四时段合景,Aseprite/Scenes/First_Watch.aseprite,Day,白昼,1,1,900,432,370
+合景,四时段合景,Aseprite/Scenes/First_Watch.aseprite,Dusk,黄昏,2,2,900,432,370
+合景,四时段合景,Aseprite/Scenes/First_Watch.aseprite,Night,深夜,3,3,900,432,370
+合景,四时段合景,Aseprite/Scenes/First_Watch.aseprite,Dawn,黎明,4,4,900,432,370
+河岸,潮岸道路,Aseprite/Coast/Causeway.aseprite,Sand,沙路,1,1,400,64,13
+河岸,潮岸道路,Aseprite/Coast/Causeway.aseprite,Cobbles,石板路,2,2,400,64,13
+河岸,潮岸道路,Aseprite/Coast/Causeway.aseprite,Shingle,碎石路,3,3,400,64,13
+河岸,潮岸道路,Aseprite/Coast/Causeway.aseprite,MeadowWest,草岸一,4,4,400,64,13
+河岸,潮岸道路,Aseprite/Coast/Causeway.aseprite,MeadowEast,草岸二,5,5,400,64,13
+河岸,潮岸道路,Aseprite/Coast/Causeway.aseprite,OldQuay,旧码头,6,6,400,64,13
+河岸,天光与星野,Aseprite/Coast/Firmament.aseprite,Day,白昼,1,1,400,432,386
+河岸,天光与星野,Aseprite/Coast/Firmament.aseprite,Dusk,黄昏,2,2,400,432,386
+河岸,天光与星野,Aseprite/Coast/Firmament.aseprite,Night,深夜,3,3,400,432,386
+河岸,天光与星野,Aseprite/Coast/Firmament.aseprite,Dawn,黎明,4,4,400,432,386
+河岸,天体与光晕,Aseprite/Coast/Celestial.aseprite,Day,日轮,1,1,400,120,120
+河岸,天体与光晕,Aseprite/Coast/Celestial.aseprite,Dusk,落日,2,2,400,120,120
+河岸,天体与光晕,Aseprite/Coast/Celestial.aseprite,Night,潮月,3,3,400,120,120
+河岸,天体与光晕,Aseprite/Coast/Celestial.aseprite,Dawn,朝阳,4,4,400,120,120
+河岸,海风云带,Aseprite/Coast/Cloudbank.aseprite,Day,白昼,1,1,400,0,0
+河岸,海风云带,Aseprite/Coast/Cloudbank.aseprite,Dusk,黄昏,2,2,400,0,0
+河岸,海风云带,Aseprite/Coast/Cloudbank.aseprite,Night,深夜,3,3,400,0,0
+河岸,海风云带,Aseprite/Coast/Cloudbank.aseprite,Dawn,黎明,4,4,400,0,0
+河岸,雪峰远山,Aseprite/Coast/Pinnacles.aseprite,Day,白昼,1,1,400,0,288
+河岸,雪峰远山,Aseprite/Coast/Pinnacles.aseprite,Dusk,黄昏,2,2,400,0,288
+河岸,雪峰远山,Aseprite/Coast/Pinnacles.aseprite,Night,深夜,3,3,400,0,288
+河岸,雪峰远山,Aseprite/Coast/Pinnacles.aseprite,Dawn,黎明,4,4,400,0,288
+河岸,松林与村落,Aseprite/Coast/Firwood.aseprite,Day,白昼,1,1,400,0,232
+河岸,松林与村落,Aseprite/Coast/Firwood.aseprite,Dusk,黄昏,2,2,400,0,232
+河岸,松林与村落,Aseprite/Coast/Firwood.aseprite,Night,深夜,3,3,400,0,232
+河岸,松林与村落,Aseprite/Coast/Firwood.aseprite,Dawn,黎明,4,4,400,0,232
+河岸,近岸林丛,Aseprite/Coast/Orchard.aseprite,Day,白昼,1,1,400,0,176
+河岸,近岸林丛,Aseprite/Coast/Orchard.aseprite,Dusk,黄昏,2,2,400,0,176
+河岸,近岸林丛,Aseprite/Coast/Orchard.aseprite,Night,深夜,3,3,400,0,176
+河岸,近岸林丛,Aseprite/Coast/Orchard.aseprite,Dawn,黎明,4,4,400,0,176
+河岸,单株树木,Aseprite/Coast/Trees.aseprite,Alder,桤木,1,1,400,80,196
+河岸,单株树木,Aseprite/Coast/Trees.aseprite,Pine,青松,2,2,400,80,196
+河岸,单株树木,Aseprite/Coast/Trees.aseprite,TwinPine,双松,3,3,400,80,196
+河岸,单株树木,Aseprite/Coast/Trees.aseprite,Rowan,花楸,4,4,400,80,196
+河岸,单株树木,Aseprite/Coast/Trees.aseprite,Snag,枯木,5,5,400,80,196
+河岸,单株树木,Aseprite/Coast/Trees.aseprite,Willow,垂柳,6,6,400,80,196
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Daisy,雏菊,1,1,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Goldcup,金盏花,2,2,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Heather,石楠,3,3,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Stone,矮石,4,4,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Holly,冬青,5,5,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Myrtle,青灌木,6,6,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Amanita,蘑菇,7,7,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,TallReeds,长芦苇,8,8,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Sedge,莎草,9,9,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Bracken,蕨叶,10,10,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Bollards,缆桩,11,11,400,32,44
+河岸,路边小景,Aseprite/Coast/Verge.aseprite,Stump,树桩,12,12,400,32,44
+物品,潮纹金币,Aseprite/Props/Gold.aseprite,Turn,旋转,1,8,85 85 85 85 85 85 85 85,8,8
+物品,潮纹金币,Aseprite/Props/Gold.aseprite,Rest,地面闪光,9,12,380 100 110 320,8,8
+物品,潮纹金币,Aseprite/Props/Gold.aseprite,Mint,投币小版,13,16,90 90 90 90,8,8
+物品,职业装备,Aseprite/Props/Tools.aseprite,Hammer,大锤,1,1,400,16,16
+物品,职业装备,Aseprite/Props/Tools.aseprite,Bow,弓箭,2,2,400,16,16
+物品,职业装备,Aseprite/Props/Tools.aseprite,Scythe,长镰,3,3,400,16,16
+物品,职业装备,Aseprite/Props/Tools.aseprite,Sword,阔剑,4,4,400,16,16
+物品,职业装备,Aseprite/Props/Tools.aseprite,Shield,纹章盾,5,5,400,16,16
+物品,职业装备,Aseprite/Props/Tools.aseprite,Pike,旗枪,6,6,400,16,16
+物品,职业装备,Aseprite/Props/Tools.aseprite,Axe,斧子,7,7,400,16,16
+物品,职业装备,Aseprite/Props/Tools.aseprite,Lantern,风灯,8,8,400,16,16
+物品,战利品,Aseprite/Props/Treasures.aseprite,Pile,金币堆,1,1,400,12,21
+物品,战利品,Aseprite/Props/Treasures.aseprite,Moonstone,月光石,2,2,400,12,21
+物品,战利品,Aseprite/Props/Treasures.aseprite,Garnet,红榴石,3,3,400,12,21
+物品,战利品,Aseprite/Props/Treasures.aseprite,Seal,日印,4,4,400,12,21
+物品,装备架,Aseprite/Props/Tool_Rack.aseprite,Stocked,满架,1,1,400,48,60
+物品,装备架,Aseprite/Props/Tool_Rack.aseprite,Bows,只有弓,2,2,400,48,60
+物品,装备架,Aseprite/Props/Tool_Rack.aseprite,Hammers,只有锤,3,3,400,48,60
+物品,装备架,Aseprite/Props/Tool_Rack.aseprite,Empty,空架,4,4,400,48,60
+物品,落地王冠,Aseprite/Props/Crowns.aseprite,Sun,日冠,1,8,140 140 140 140 140 140 140 140,16,23
+物品,落地王冠,Aseprite/Props/Crowns.aseprite,Moon,月冠,9,16,140 140 140 140 140 140 140 140,16,23
+防线,木墙五状态,Aseprite/Defense/Palisade.aseprite,Survey,选址,1,4,170 170 170 170,56,84
+防线,木墙五状态,Aseprite/Defense/Palisade.aseprite,Frame,施工,5,6,250 250,56,84
+防线,木墙五状态,Aseprite/Defense/Palisade.aseprite,Whole,完工,7,14,150 150 150 150 150 150 150 150,56,84
+防线,木墙五状态,Aseprite/Defense/Palisade.aseprite,Cracked,破损,15,22,150 150 150 150 150 150 150 150,56,84
+防线,木墙五状态,Aseprite/Defense/Palisade.aseprite,Ruin,倒塌,23,30,160 160 160 160 160 160 160 160,56,84
+防线,潮涡石门,Aseprite/Defense/Moonwell.aseprite,Quiet,沉寂,1,8,200 200 200 200 200 200 200 200,88,132
+防线,潮涡石门,Aseprite/Defense/Moonwell.aseprite,Open,来袭,9,16,115 115 115 115 115 115 115 115,88,132
+防线,守潮钟,Aseprite/Defense/Tidebell.aseprite,Dormant,未激活,1,1,400,48,92
+防线,守潮钟,Aseprite/Defense/Tidebell.aseprite,Ready,待命,2,9,130 130 130 130 130 130 130 130,48,92
+防线,守潮钟,Aseprite/Defense/Tidebell.aseprite,Ring,敲响,10,17,90 90 90 90 90 90 90 90,48,92
+防线,岸防烽火,Aseprite/Defense/Breakwater.aseprite,Beacon,点燃,1,8,120 120 120 120 120 120 120 120,48,92
+防线,岸防烽火,Aseprite/Defense/Breakwater.aseprite,Unlit,熄灭,9,9,400,48,92
+角色,曙光国王 · 扩展,Aseprite/Units/King_Reaction.aseprite,Hurt,受击,1,8,60 65 65 70 70 85 100 100,56,84
+角色,曙光国王 · 扩展,Aseprite/Units/King_Reaction.aseprite,Stripped,失冠,9,16,60 65 65 70 70 85 100 100,56,84
+角色,曙光国王 · 扩展,Aseprite/Units/King_Reaction.aseprite,Bare,无冠待机,17,24,150 150 150 150 150 150 150 150,56,84
+角色,曙光国王 · 扩展,Aseprite/Units/King_Reaction.aseprite,BareWalk,无冠行走,25,32,110 110 110 110 110 110 110 110,56,84
+角色,曙光国王 · 扩展,Aseprite/Units/King_Reaction.aseprite,BareRun,无冠疾驰,33,40,85 85 85 85 85 85 85 85,56,84
+角色,曙光国王 · 扩展,Aseprite/Units/King_Reaction.aseprite,Offer,交接投币,41,52,105 90 90 100 80 75 80 85 90 85 80 90,56,84
+角色,潮汐女王 · 扩展,Aseprite/Units/Queen_Reaction.aseprite,Hurt,受击,1,8,60 65 65 70 70 85 100 100,56,84
+角色,潮汐女王 · 扩展,Aseprite/Units/Queen_Reaction.aseprite,Stripped,失冠,9,16,60 65 65 70 70 85 100 100,56,84
+角色,潮汐女王 · 扩展,Aseprite/Units/Queen_Reaction.aseprite,Bare,无冠待机,17,24,150 150 150 150 150 150 150 150,56,84
+角色,潮汐女王 · 扩展,Aseprite/Units/Queen_Reaction.aseprite,BareWalk,无冠行走,25,32,110 110 110 110 110 110 110 110,56,84
+角色,潮汐女王 · 扩展,Aseprite/Units/Queen_Reaction.aseprite,BareRun,无冠疾驰,33,40,85 85 85 85 85 85 85 85,56,84
+角色,潮汐女王 · 扩展,Aseprite/Units/Queen_Reaction.aseprite,Offer,交接投币,41,52,105 90 90 100 80 75 80 85 90 85 80 90,56,84
+角色,潮壳钩兵 · 扩展,Aseprite/Units/Hook_Reaction.aseprite,Hurt,受击,1,6,55 60 55 65 75 80,44,56
+角色,潮壳钩兵 · 扩展,Aseprite/Units/Hook_Reaction.aseprite,Withdraw,缩壳退场,7,16,60 70 65 70 80 80 80 80 75 80,44,56
+特效,飞行箭矢,Aseprite/FX/Arrow.aseprite,Flight,铁箭,1,1,400,29,4
+特效,飞行箭矢,Aseprite/FX/Arrow.aseprite,Frost,霜箭,2,2,400,29,4
+特效,飞行箭矢,Aseprite/FX/Arrow.aseprite,Flare,火箭,3,3,400,29,4
+特效,飞行箭矢,Aseprite/FX/Arrow.aseprite,Spent,折箭,4,4,400,29,4
+特效,闪光,Aseprite/FX/Burst.aseprite,Impact,命中,1,8,55 55 55 55 55 55 55 55,20,20
+特效,闪光,Aseprite/FX/Burst.aseprite,Coin,拾取,9,16,60 60 60 60 60 60 60 60,20,20
+特效,闪光,Aseprite/FX/Burst.aseprite,Recruit,招募,17,24,75 75 75 75 75 75 75 75,20,20
+特效,闪光,Aseprite/FX/Burst.aseprite,Ward,护盾,25,32,65 65 65 65 65 65 65 65,20,20
+特效,破碎飞屑,Aseprite/FX/Debris.aseprite,Wood,断木,1,8,75 75 75 75 75 75 75 75,28,28
+特效,破碎飞屑,Aseprite/FX/Debris.aseprite,Stone,碎石,9,16,80 80 80 80 80 80 80 80,28,28
+特效,破碎飞屑,Aseprite/FX/Debris.aseprite,Shell,碎壳,17,24,80 80 80 80 80 80 80 80,28,28
+特效,蹄下特效,Aseprite/FX/Footfall.aseprite,Dust,踏尘,1,8,78 78 78 78 78 78 78 78,24,28
+特效,蹄下特效,Aseprite/FX/Footfall.aseprite,Water,溅水,9,16,78 78 78 78 78 78 78 78,24,28
+提示,钱袋容量,Aseprite/HUD/Purse.aseprite,Empty,空袋,1,1,400,20,20
+提示,钱袋容量,Aseprite/HUD/Purse.aseprite,Light,少量,2,2,400,20,20
+提示,钱袋容量,Aseprite/HUD/Purse.aseprite,Half,半满,3,3,400,20,20
+提示,钱袋容量,Aseprite/HUD/Purse.aseprite,Rich,鼓胀,4,4,400,20,20
+提示,钱袋容量,Aseprite/HUD/Purse.aseprite,Full,满袋,5,5,400,20,20
+提示,支付槽,Aseprite/HUD/Cost.aseprite,Open,未付,1,1,400,11,11
+提示,支付槽,Aseprite/HUD/Cost.aseprite,Paid,已付,2,2,400,11,11
+提示,支付槽,Aseprite/HUD/Cost.aseprite,Short,不足,3,3,400,11,11
+提示,支付槽,Aseprite/HUD/Cost.aseprite,Next,下一格,4,4,400,11,11
+提示,支付槽,Aseprite/HUD/Cost.aseprite,Locked,锁定,5,5,400,11,11
+提示,支付槽,Aseprite/HUD/Cost.aseprite,Refund,退还,6,6,400,11,11
+提示,来袭方向,Aseprite/HUD/Alarm.aseprite,Left,来自左侧,1,8,96 96 96 96 96 96 96 96,20,16
+提示,来袭方向,Aseprite/HUD/Alarm.aseprite,Right,来自右侧,9,16,96 96 96 96 96 96 96 96,20,16
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Recruit,招募,1,1,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Build,建造,2,2,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Repair,维修,3,3,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Attack,战斗,4,4,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Guard,防守,5,5,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Collect,拾取,6,6,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Left,向左,7,7,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Right,向右,8,8,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Continue,继续,9,9,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Retry,重试,10,10,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Aim,瞄准,11,11,400,12,12
+提示,操作徽记,Aseprite/HUD/Signals.aseprite,Rest,休息,12,12,400,12,12
+提示,对话底板,Aseprite/HUD/Panel.aseprite,Tide,青潮,1,1,400,40,20
+提示,对话底板,Aseprite/HUD/Panel.aseprite,Ruby,绯红,2,2,400,40,20
+提示,对话底板,Aseprite/HUD/Panel.aseprite,Slate,靛蓝,3,3,400,40,20
+提示,守潮之夜题字,Aseprite/HUD/Night_Title.aseprite,Sheen,掠光,1,12,155 155 155 155 155 155 155 155 155 155 155 155,88,24
+提示,结算徽章,Aseprite/HUD/Outcome.aseprite,Dawn,守住,1,8,145 145 145 145 145 145 145 145,52,42
+提示,结算徽章,Aseprite/HUD/Outcome.aseprite,Broken,失守,9,16,145 145 145 145 145 145 145 145,52,42
+防线,石墙五状态,Aseprite/Defense/Rampart.aseprite,Foundation,石基,1,4,145 145 145 145,64,108
+防线,石墙五状态,Aseprite/Defense/Rampart.aseprite,Scaffold,施工,5,8,170 170 170 170,64,108
+防线,石墙五状态,Aseprite/Defense/Rampart.aseprite,Whole,完工,9,16,150 150 150 150 150 150 150 150,64,108
+防线,石墙五状态,Aseprite/Defense/Rampart.aseprite,Breach,缺口,17,24,145 145 145 145 145 145 145 145,64,108
+防线,石墙五状态,Aseprite/Defense/Rampart.aseprite,Fallen,残垣,25,25,400,64,108
+防线,箭塔前后景,Aseprite/Defense/Tower_Split.aseprite,Back,后架,1,1,400,72,220
+防线,箭塔前后景,Aseprite/Defense/Tower_Split.aseprite,Front,前栏与屋顶,2,9,150 150 150 150 150 150 150 150,72,220
+防线,箭塔驻军,Aseprite/Defense/Tower_Garrison.aseprite,Vacant,空塔,1,8,150 150 150 150 150 150 150 150,72,220
+防线,箭塔驻军,Aseprite/Defense/Tower_Garrison.aseprite,Manned,守望,9,16,150 150 150 150 150 150 150 150,72,220
+防线,箭塔驻军,Aseprite/Defense/Tower_Garrison.aseprite,Shoot,放箭,17,24,130 100 100 150 140 180 75 140,72,220
+生产和物资,麦田生长,Aseprite/Production/Wheat.aseprite,Fallow,翻土,1,1,400,64,60
+生产和物资,麦田生长,Aseprite/Production/Wheat.aseprite,Seed,出苗,2,5,200 200 200 200,64,60
+生产和物资,麦田生长,Aseprite/Production/Wheat.aseprite,Green,青苗,6,11,160 160 160 160 160 160,64,60
+生产和物资,麦田生长,Aseprite/Production/Wheat.aseprite,Ripe,成熟,12,19,150 150 150 150 150 150 150 150,64,60
+生产和物资,麦田生长,Aseprite/Production/Wheat.aseprite,Stubble,收后,20,20,400,64,60
+生产和物资,仓储物资,Aseprite/Production/Supplies.aseprite,Logs,原木,1,1,400,28,44
+生产和物资,仓储物资,Aseprite/Production/Supplies.aseprite,Sheaf,麦捆,2,2,400,28,44
+生产和物资,仓储物资,Aseprite/Production/Supplies.aseprite,Block,石材,3,3,400,28,44
+生产和物资,仓储物资,Aseprite/Production/Supplies.aseprite,Crate,货箱,4,4,400,28,44
+生产和物资,仓储物资,Aseprite/Production/Supplies.aseprite,Flour,面粉,5,5,400,28,44
+生产和物资,仓储物资,Aseprite/Production/Supplies.aseprite,Ore,矿石,6,6,400,28,44
+生产和物资,仓储物资,Aseprite/Production/Supplies.aseprite,Planks,木板,7,7,400,28,44
+生产和物资,仓储物资,Aseprite/Production/Supplies.aseprite,Basket,果篮,8,8,400,28,44
+生产和物资,青松伐木,Aseprite/Production/Pine_Felling.aseprite,Standing,青松,1,1,400,80,196
+生产和物资,青松伐木,Aseprite/Production/Pine_Felling.aseprite,Marked,斧记,2,5,160 160 160 160,80,196
+生产和物资,青松伐木,Aseprite/Production/Pine_Felling.aseprite,Notch,砍痕,6,10,90 90 90 90 90,80,196
+生产和物资,青松伐木,Aseprite/Production/Pine_Felling.aseprite,Stump,树桩,11,11,400,80,196
+生产和物资,青松伐木,Aseprite/Production/Pine_Felling.aseprite,Yield,木料,12,12,400,80,196
+生产和物资,桤木伐木,Aseprite/Production/Alder_Felling.aseprite,Standing,桤木,1,1,400,80,196
+生产和物资,桤木伐木,Aseprite/Production/Alder_Felling.aseprite,Marked,斧记,2,5,160 160 160 160,80,196
+生产和物资,桤木伐木,Aseprite/Production/Alder_Felling.aseprite,Notch,砍痕,6,10,90 90 90 90 90,80,196
+生产和物资,桤木伐木,Aseprite/Production/Alder_Felling.aseprite,Stump,树桩,11,11,400,80,196
+生产和物资,桤木伐木,Aseprite/Production/Alder_Felling.aseprite,Yield,木料,12,12,400,80,196
+角色,海岸村民,Aseprite/Units/Settler.aseprite,Idle,待机,1,8,150 150 150 150 150 150 150 150,32,60
+角色,海岸村民,Aseprite/Units/Settler.aseprite,Walk,行走,9,16,110 110 110 110 110 110 110 110,32,60
+角色,海岸村民,Aseprite/Units/Settler.aseprite,Take,取锤,17,24,115 115 115 115 115 115 115 115,32,60
+角色,海岸村民,Aseprite/Units/Settler.aseprite,Drop,掉锤,25,32,90 90 90 90 90 90 90 90,32,60
+角色,海岸村民,Aseprite/Units/Settler.aseprite,Flee,逃跑,33,40,80 80 80 80 80 80 80 80,32,60
+角色,日徽骑士 · 扩展,Aseprite/Units/Knight_Arms.aseprite,Slash,挥剑,1,8,110 115 115 90 65 70 110 155,56,76
+角色,日徽骑士 · 扩展,Aseprite/Units/Knight_Arms.aseprite,Counter,反击,9,16,105 90 140 80 75 85 115 145,56,76
+角色,日徽骑士 · 扩展,Aseprite/Units/Knight_Arms.aseprite,Hurt,受击,17,24,75 75 75 75 75 75 75 75,56,76
+角色,林地弓手 · 扩展,Aseprite/Units/Archer_Fallback.aseprite,Hurt,受击,1,8,75 75 75 75 75 75 75 75,36,60
+角色,林地弓手 · 扩展,Aseprite/Units/Archer_Fallback.aseprite,Retreat,撤退,9,16,82 82 82 82 82 82 82 82,36,60
+角色,青旗枪兵 · 扩展,Aseprite/Units/Pike_Fallback.aseprite,Hurt,受击,1,8,75 75 75 75 75 75 75 75,72,84
+角色,青旗枪兵 · 扩展,Aseprite/Units/Pike_Fallback.aseprite,Retreat,撤退,9,16,82 82 82 82 82 82 82 82,72,84
+角色,行商交货,Aseprite/Units/Merchant_Delivery.aseprite,Trade,交货,1,8,145 145 145 145 145 145 145 145,64,60
+角色,行商交货,Aseprite/Units/Merchant_Delivery.aseprite,Unladen,空载,9,16,160 160 160 160 160 160 160 160,64,60
+角色,战马 · 转身与恢复,Aseprite/Units/Mare_Rest.aseprite,Spent,喘息,1,8,165 165 165 165 165 165 165 165,56,84
+角色,战马 · 转身与恢复,Aseprite/Units/Mare_Rest.aseprite,Graze,吃草,9,20,150 140 130 165 190 225 190 220 160 140 140 155,56,84
+角色,战马 · 转身与恢复,Aseprite/Units/Mare_Rest.aseprite,Stop,急停,21,28,87 87 87 87 87 87 87 87,56,84
+角色,战马 · 转身与恢复,Aseprite/Units/Mare_Rest.aseprite,Turn,转身,29,36,70 70 95 105 100 95 70 70,56,84
+角色,白鹿 · 转身与恢复,Aseprite/Units/Stag_Rest.aseprite,Spent,喘息,1,8,165 165 165 165 165 165 165 165,56,84
+角色,白鹿 · 转身与恢复,Aseprite/Units/Stag_Rest.aseprite,Graze,吃草,9,20,150 140 130 165 190 225 190 220 160 140 140 155,56,84
+角色,白鹿 · 转身与恢复,Aseprite/Units/Stag_Rest.aseprite,Stop,急停,21,28,87 87 87 87 87 87 87 87,56,84
+角色,白鹿 · 转身与恢复,Aseprite/Units/Stag_Rest.aseprite,Turn,转身,29,36,70 70 95 105 100 95 70 70,56,84
+动物,雪耳野兔,Aseprite/Critters/Hare.aseprite,Graze,觅食,1,8,165 165 165 165 165 165 165 165,22,32
+动物,雪耳野兔,Aseprite/Critters/Hare.aseprite,Listen,警戒,9,16,130 130 130 130 130 130 130 130,22,32
+动物,雪耳野兔,Aseprite/Critters/Hare.aseprite,Bound,跳跃,17,24,80 80 80 80 80 80 80 80,22,32
+动物,铜角花鹿,Aseprite/Critters/Copper_Hart.aseprite,Watch,警戒,1,8,155 155 155 155 155 155 155 155,46,76
+动物,铜角花鹿,Aseprite/Critters/Copper_Hart.aseprite,Graze,吃草,9,16,150 150 150 150 150 150 150 150,46,76
+动物,铜角花鹿,Aseprite/Critters/Copper_Hart.aseprite,Bound,奔跃,17,24,82 82 82 82 82 82 82 82,46,76
+动物,岩背野猪,Aseprite/Critters/Bristleback.aseprite,Idle,待机,1,8,150 150 150 150 150 150 150 150,40,48
+动物,岩背野猪,Aseprite/Critters/Bristleback.aseprite,Root,拱土,9,16,145 145 145 145 145 145 145 145,40,48
+动物,岩背野猪,Aseprite/Critters/Bristleback.aseprite,Charge,冲锋,17,24,84 84 84 84 84 84 84 84,40,48
+动物,银鳞鱼,Aseprite/Critters/Silverside.aseprite,Swim,游动,1,8,118 118 118 118 118 118 118 118,22,14
+动物,银鳞鱼,Aseprite/Critters/Silverside.aseprite,Dart,冲刺,9,16,74 74 74 74 74 74 74 74,22,14
+动物,银鳞鱼,Aseprite/Critters/Silverside.aseprite,Gilt,金鳞,17,24,128 128 128 128 128 128 128 128,22,14
+动物,六尾鱼群,Aseprite/Critters/Shoal.aseprite,School,游动,1,12,120 120 120 120 120 120 120 120 120 120 120 120,72,32
+动物,白额燕鸥,Aseprite/Critters/Tern.aseprite,Fly,振翅,1,8,110 110 110 110 110 110 110 110,28,24
+动物,白额燕鸥,Aseprite/Critters/Tern.aseprite,Glide,滑翔,9,16,155 155 155 155 155 155 155 155,28,24
+生产和物资,林海采集物,Aseprite/Production/Forage.aseprite,Fur,皮毛,1,1,400,16,28
+生产和物资,林海采集物,Aseprite/Production/Forage.aseprite,Feather,羽毛,2,2,400,16,28
+生产和物资,林海采集物,Aseprite/Production/Forage.aseprite,Antler,鹿角,3,3,400,16,28
+生产和物资,林海采集物,Aseprite/Production/Forage.aseprite,Shell,螺壳,4,4,400,16,28
+生产和物资,林海采集物,Aseprite/Production/Forage.aseprite,Pearl,珍珠,5,5,400,16,28
+生产和物资,林海采集物,Aseprite/Production/Forage.aseprite,Fish,鲜鱼,6,6,400,16,28
+敌兵与首领,拾金螺盗,Aseprite/Adversaries/Glimmer_Thief.aseprite,Idle,潜伏,1,8,145 145 145 145 145 145 145 145,36,44
+敌兵与首领,拾金螺盗,Aseprite/Adversaries/Glimmer_Thief.aseprite,Run,疾跑,9,16,78 78 78 78 78 78 78 78,36,44
+敌兵与首领,拾金螺盗,Aseprite/Adversaries/Glimmer_Thief.aseprite,Lift,拾取,17,24,90 90 90 90 90 90 90 90,36,44
+敌兵与首领,拾金螺盗,Aseprite/Adversaries/Glimmer_Thief.aseprite,Haul,携币逃离,25,32,73 73 73 73 73 73 73 73,36,44
+敌兵与首领,拾金螺盗,Aseprite/Adversaries/Glimmer_Thief.aseprite,Hurt,受击,33,38,65 65 65 65 65 65,36,44
+敌兵与首领,拾金螺盗,Aseprite/Adversaries/Glimmer_Thief.aseprite,Sink,潜退,39,46,90 90 90 90 90 90 90 90,36,44
+敌兵与首领,重甲扇贝卫,Aseprite/Adversaries/Shell_Warden.aseprite,Idle,守望,1,8,165 165 165 165 165 165 165 165,60,76
+敌兵与首领,重甲扇贝卫,Aseprite/Adversaries/Shell_Warden.aseprite,March,进军,9,16,142 142 142 142 142 142 142 142,60,76
+敌兵与首领,重甲扇贝卫,Aseprite/Adversaries/Shell_Warden.aseprite,Ram,冲撞,17,24,150 110 140 190 110 90 150 240,60,76
+敌兵与首领,重甲扇贝卫,Aseprite/Adversaries/Shell_Warden.aseprite,Hurt,受击,25,30,85 85 85 85 85 85,60,76
+敌兵与首领,重甲扇贝卫,Aseprite/Adversaries/Shell_Warden.aseprite,Crumble,碎甲,31,38,105 105 105 105 105 105 105 105,60,76
+敌兵与首领,浮光月鳐,Aseprite/Adversaries/Moonray.aseprite,Soar,飞行,1,8,115 115 115 115 115 115 115 115,50,44
+敌兵与首领,浮光月鳐,Aseprite/Adversaries/Moonray.aseprite,Dive,俯冲,9,16,95 95 95 95 95 95 95 95,50,44
+敌兵与首领,浮光月鳐,Aseprite/Adversaries/Moonray.aseprite,Pulse,蓄光,17,24,125 125 125 125 125 125 125 125,50,44
+敌兵与首领,浮光月鳐,Aseprite/Adversaries/Moonray.aseprite,Hurt,受击,25,30,62 62 62 62 62 62,50,44
+敌兵与首领,浮光月鳐,Aseprite/Adversaries/Moonray.aseprite,Vanish,消散,31,38,93 93 93 93 93 93 93 93,50,44
+敌兵与首领,攻城堡蟹,Aseprite/Adversaries/Bastion_Crab.aseprite,Idle,待机,1,8,145 145 145 145 145 145 145 145,80,92
+敌兵与首领,攻城堡蟹,Aseprite/Adversaries/Bastion_Crab.aseprite,March,进军,9,16,142 142 142 142 142 142 142 142,80,92
+敌兵与首领,攻城堡蟹,Aseprite/Adversaries/Bastion_Crab.aseprite,Brace,蓄力,17,24,127 127 127 127 127 127 127 127,80,92
+敌兵与首领,攻城堡蟹,Aseprite/Adversaries/Bastion_Crab.aseprite,Crush,破门,25,32,155 130 165 165 85 95 135 225,80,92
+敌兵与首领,攻城堡蟹,Aseprite/Adversaries/Bastion_Crab.aseprite,Hurt,受击,33,38,78 78 78 78 78 78,80,92
+敌兵与首领,攻城堡蟹,Aseprite/Adversaries/Bastion_Crab.aseprite,Fall,崩塌,39,46,95 95 95 95 95 95 95 95,80,92
+敌兵与首领,首领 · 深湾螺王,Aseprite/Adversaries/Abyss_Regent.aseprite,Vigil,守望,1,8,152 152 152 152 152 152 152 152,120,204
+敌兵与首领,首领 · 深湾螺王,Aseprite/Adversaries/Abyss_Regent.aseprite,Tidewalk,踏潮,9,16,132 132 132 132 132 132 132 132,120,204
+敌兵与首领,首领 · 深湾螺王,Aseprite/Adversaries/Abyss_Regent.aseprite,Gather,聚能,17,24,136 136 136 136 136 136 136 136,120,204
+敌兵与首领,首领 · 深湾螺王,Aseprite/Adversaries/Abyss_Regent.aseprite,Slam,砸落,25,34,125 130 137 165 112 92 110 134 152 216,120,204
+敌兵与首领,首领 · 深湾螺王,Aseprite/Adversaries/Abyss_Regent.aseprite,Shattered,破甲,35,42,147 147 147 147 147 147 147 147,120,204
+敌兵与首领,首领 · 深湾螺王,Aseprite/Adversaries/Abyss_Regent.aseprite,Submerge,沉没,43,54,137 137 137 137 137 137 137 137 137 137 137 137,120,204
+河岸,四季树,Aseprite/Coast/Calendar_Trees.aseprite,Spring,春,1,1,400,80,196
+河岸,四季树,Aseprite/Coast/Calendar_Trees.aseprite,Summer,夏,2,2,400,80,196
+河岸,四季树,Aseprite/Coast/Calendar_Trees.aseprite,Autumn,秋,3,3,400,80,196
+河岸,四季树,Aseprite/Coast/Calendar_Trees.aseprite,Winter,冬,4,4,400,80,196
+河岸,盐沼,Aseprite/Coast/Salt_Marsh.aseprite,Day,白昼,1,1,400,0,160
+河岸,盐沼,Aseprite/Coast/Salt_Marsh.aseprite,Dusk,暮色,2,2,400,0,160
+河岸,盐沼,Aseprite/Coast/Salt_Marsh.aseprite,Night,夜晚,3,3,400,0,160
+河岸,盐沼,Aseprite/Coast/Salt_Marsh.aseprite,Dawn,黎明,4,4,400,0,160
+河岸,盐岸路,Aseprite/Coast/Salt_Path.aseprite,WhiteSalt,白盐,1,1,400,64,13
+河岸,盐岸路,Aseprite/Coast/Salt_Path.aseprite,TidePools,潮池,2,2,400,64,13
+河岸,盐岸路,Aseprite/Coast/Salt_Path.aseprite,Crystal,晶体,3,3,400,64,13
+河岸,盐岸路,Aseprite/Coast/Salt_Path.aseprite,Footbridge,栈桥,4,4,400,64,13
+河岸,盐岸路,Aseprite/Coast/Salt_Path.aseprite,Bog,泥沼,5,5,400,64,13
+河岸,盐岸路,Aseprite/Coast/Salt_Path.aseprite,Estuary,河口,6,6,400,64,13
+河岸,四季道路,Aseprite/Coast/Season_Path.aseprite,Spring,春,1,1,400,64,13
+河岸,四季道路,Aseprite/Coast/Season_Path.aseprite,Summer,夏,2,2,400,64,13
+河岸,四季道路,Aseprite/Coast/Season_Path.aseprite,Autumn,秋,3,3,400,64,13
+河岸,四季道路,Aseprite/Coast/Season_Path.aseprite,Winter,冬,4,4,400,64,13
+特效,光晕,Aseprite/FX/Halo.aseprite,Amber,琥珀,1,8,130 130 130 130 130 130 130 130,56,56
+特效,光晕,Aseprite/FX/Halo.aseprite,Frost,霜白,9,16,155 155 155 155 155 155 155 155,56,56
+特效,光晕,Aseprite/FX/Halo.aseprite,Scarlet,绯红,17,24,116 116 116 116 116 116 116 116,56,56
+特效,投影,Aseprite/FX/Shadows.aseprite,Foot,步行,1,1,400,64,12
+特效,投影,Aseprite/FX/Shadows.aseprite,Hoof,蹄下,2,2,400,64,12
+特效,投影,Aseprite/FX/Shadows.aseprite,Building,建筑,3,3,400,64,12
+特效,投影,Aseprite/FX/Shadows.aseprite,Crate,木箱,4,4,400,64,12
+航海与海图,群岛,Aseprite/Harbor/Archipelago.aseprite,Highwater,高水城,1,1,400,64,56
+航海与海图,群岛,Aseprite/Harbor/Archipelago.aseprite,Pines,松林,2,2,400,64,56
+航海与海图,群岛,Aseprite/Harbor/Archipelago.aseprite,Saltern,盐场,3,3,400,64,56
+航海与海图,群岛,Aseprite/Harbor/Archipelago.aseprite,Frost,霜岛,4,4,400,64,56
+航海与海图,群岛,Aseprite/Harbor/Archipelago.aseprite,Abyss,深渊,5,5,400,64,56
+航海与海图,群岛,Aseprite/Harbor/Archipelago.aseprite,Lantern,灯岛,6,6,400,64,56
+航海与海图,海船,Aseprite/Harbor/Corsair.aseprite,Launch,下水,1,8,130 130 130 130 130 130 130 130,144,190
+航海与海图,海船,Aseprite/Harbor/Corsair.aseprite,Sail,航行,9,16,145 145 145 145 145 145 145 145,144,190
+航海与海图,海船,Aseprite/Harbor/Corsair.aseprite,Moored,停泊,17,24,195 195 195 195 195 195 195 195,144,190
+航海与海图,码头,Aseprite/Harbor/Quayside.aseprite,Middle,中段,1,1,400,64,76
+航海与海图,码头,Aseprite/Harbor/Quayside.aseprite,Bollards,系桩,2,2,400,64,76
+航海与海图,码头,Aseprite/Harbor/Quayside.aseprite,Freight,货物,3,3,400,64,76
+航海与海图,码头,Aseprite/Harbor/Quayside.aseprite,Mooring,泊位,4,4,400,64,76
+航海与海图,码头,Aseprite/Harbor/Quayside.aseprite,Steps,台阶,5,5,400,64,76
+航海与海图,码头,Aseprite/Harbor/Quayside.aseprite,Fishery,渔场,6,6,400,64,76
+航海与海图,海图,Aseprite/Harbor/Sea_Chart.aseprite,Voyage,航线,1,8,150 150 150 150 150 150 150 150,352,196
+航海与海图,船坞,Aseprite/Harbor/Shipwright.aseprite,Keel,龙骨,1,1,400,144,204
+航海与海图,船坞,Aseprite/Harbor/Shipwright.aseprite,Ribs,肋骨,2,2,400,144,204
+航海与海图,船坞,Aseprite/Harbor/Shipwright.aseprite,Clad,船板,3,3,400,144,204
+航海与海图,船坞,Aseprite/Harbor/Shipwright.aseprite,Rigged,索具,4,11,150 150 150 150 150 150 150 150,144,204
+航海与海图,小舟,Aseprite/Harbor/Skiff.aseprite,Drift,漂流,1,8,160 160 160 160 160 160 160 160,68,67
+航海与海图,小舟,Aseprite/Harbor/Skiff.aseprite,Row,划桨,9,16,120 120 120 120 120 120 120 120,68,67
+航海与海图,小舟,Aseprite/Harbor/Skiff.aseprite,Cast,撒网,17,24,140 140 140 140 140 140 140 140,68,67
+航海与海图,海标,Aseprite/Harbor/Waymarks.aseprite,Arrival,抵达,1,8,155 155 155 155 155 155 155 155,20,32
+航海与海图,海标,Aseprite/Harbor/Waymarks.aseprite,Safe,安全,9,9,400,20,32
+航海与海图,海标,Aseprite/Harbor/Waymarks.aseprite,Storm,风暴,10,10,400,20,32
+航海与海图,海标,Aseprite/Harbor/Waymarks.aseprite,Beacon,灯塔,11,11,400,20,32
+航海与海图,海标,Aseprite/Harbor/Waymarks.aseprite,Lock,锁,12,12,400,20,32
+航海与海图,海标,Aseprite/Harbor/Waymarks.aseprite,Ship,船,13,13,400,20,32
+航海与海图,海标,Aseprite/Harbor/Waymarks.aseprite,Reef,礁石,14,14,400,20,32
+航海与海图,海标,Aseprite/Harbor/Waymarks.aseprite,Path,路径,15,15,400,20,32
+航海与海图,海标,Aseprite/Harbor/Waymarks.aseprite,Vault,宝库,16,16,400,20,32
+界面组件,状态条,Aseprite/Interface/Bars.aseprite,Empty,空,1,1,400,48,12
+界面组件,状态条,Aseprite/Interface/Bars.aseprite,Dawn,日,2,2,400,48,12
+界面组件,状态条,Aseprite/Interface/Bars.aseprite,Tide,月,3,3,400,48,12
+界面组件,状态条,Aseprite/Interface/Bars.aseprite,Health,生命,4,4,400,48,12
+界面组件,状态条,Aseprite/Interface/Bars.aseprite,Stamina,体力,5,5,400,48,12
+界面组件,状态条,Aseprite/Interface/Bars.aseprite,Threat,威胁,6,6,400,48,12
+界面组件,状态条,Aseprite/Interface/Bars.aseprite,Gold,金币,7,7,400,48,12
+界面组件,状态条,Aseprite/Interface/Bars.aseprite,Ghost,残影,8,8,400,48,12
+界面组件,按钮,Aseprite/Interface/Buttons.aseprite,Normal,常规,1,1,400,72,24
+界面组件,按钮,Aseprite/Interface/Buttons.aseprite,Danger,危险,2,2,400,72,24
+界面组件,按钮,Aseprite/Interface/Buttons.aseprite,Pressed,按下,3,3,400,72,24
+界面组件,按钮,Aseprite/Interface/Buttons.aseprite,Disabled,禁用,4,4,400,72,24
+界面组件,按钮,Aseprite/Interface/Buttons.aseprite,Focus,焦点,5,5,400,72,24
+界面组件,双人徽章,Aseprite/Interface/Coop_Sigils.aseprite,Dawn,日,1,1,400,24,20
+界面组件,双人徽章,Aseprite/Interface/Coop_Sigils.aseprite,Tide,月,2,2,400,24,20
+界面组件,双人徽章,Aseprite/Interface/Coop_Sigils.aseprite,SunLeft,日左,3,3,400,24,20
+界面组件,双人徽章,Aseprite/Interface/Coop_Sigils.aseprite,SunRight,日右,4,4,400,24,20
+界面组件,双人徽章,Aseprite/Interface/Coop_Sigils.aseprite,MoonLeft,月左,5,5,400,24,20
+界面组件,双人徽章,Aseprite/Interface/Coop_Sigils.aseprite,MoonRight,月右,6,6,400,24,20
+界面组件,双人徽章,Aseprite/Interface/Coop_Sigils.aseprite,SunMarker,日标,7,7,400,24,20
+界面组件,双人徽章,Aseprite/Interface/Coop_Sigils.aseprite,MoonMarker,月标,8,8,400,24,20
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Zero,0,1,1,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,One,1,2,2,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Two,2,3,3,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Three,3,4,4,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Four,4,5,5,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Five,5,6,6,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Six,6,7,7,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Seven,7,8,8,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Eight,8,9,9,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Nine,9,10,10,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Plus,加,11,11,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Minus,减,12,12,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Slash,斜线,13,13,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Colon,冒号,14,14,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Infinity,无限,15,15,400,8,18
+界面组件,数字符号,Aseprite/Interface/Digits.aseprite,Cross,乘,16,16,400,8,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,A,A,1,1,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,B,B,2,2,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,X,X,3,3,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,Y,Y,4,4,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,DLeft,左,5,5,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,DRight,右,6,6,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,DUp,上,7,7,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,DDown,下,8,8,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,LB,LB,9,9,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,RB,RB,10,10,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,LT,LT,11,11,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,RT,RT,12,12,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,Menu,菜单,13,13,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,View,视图,14,14,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,LS,LS,15,15,400,20,18
+界面组件,手柄,Aseprite/Interface/Gamepad.aseprite,RS,RS,16,16,400,20,18
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,A,A,1,1,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,D,D,2,2,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,W,W,3,3,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,S,S,4,4,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Left,左,5,5,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Right,右,6,6,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Up,上,7,7,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Down,下,8,8,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Space,空格,9,9,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Shift,Shift,10,10,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,E,E,11,11,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Q,Q,12,12,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Esc,Esc,13,13,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Enter,回车,14,14,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Tab,Tab,15,15,400,20,16
+界面组件,键盘,Aseprite/Interface/Keyboard.aseprite,Blank,空白,16,16,400,20,16
+界面组件,鼠标,Aseprite/Interface/Mouse.aseprite,Left,左键,1,1,400,16,20
+界面组件,鼠标,Aseprite/Interface/Mouse.aseprite,Right,右键,2,2,400,16,20
+界面组件,鼠标,Aseprite/Interface/Mouse.aseprite,Middle,中键,3,3,400,16,20
+界面组件,鼠标,Aseprite/Interface/Mouse.aseprite,Scroll,滚轮,4,4,400,16,20
+界面组件,选择框,Aseprite/Interface/Selections.aseprite,Glow,发光,1,8,135 135 135 135 135 135 135 135,72,24
+界面组件,选择框,Aseprite/Interface/Selections.aseprite,Disabled,禁用,9,9,400,72,24
+界面组件,开关,Aseprite/Interface/Toggles.aseprite,Off,关,1,1,400,32,16
+界面组件,开关,Aseprite/Interface/Toggles.aseprite,On,开,2,2,400,32,16
+界面组件,开关,Aseprite/Interface/Toggles.aseprite,Check,勾,3,3,400,32,16
+界面组件,开关,Aseprite/Interface/Toggles.aseprite,Blank,空,4,4,400,32,16
+界面组件,开关,Aseprite/Interface/Toggles.aseprite,Radio,单选,5,5,400,32,16
+界面组件,开关,Aseprite/Interface/Toggles.aseprite,Selected,选中,6,6,400,32,16
+界面组件,开关,Aseprite/Interface/Toggles.aseprite,Audio,声音,7,7,400,32,16
+界面组件,开关,Aseprite/Interface/Toggles.aseprite,Muted,静音,8,8,400,32,16
+遗迹和坐骑,灵狐国王,Aseprite/Relics/Fox_King.aseprite,Idle,待机,1,8,151 151 151 151 151 151 151 151,72,92
+遗迹和坐骑,灵狐国王,Aseprite/Relics/Fox_King.aseprite,Walk,步行,9,16,110 110 110 110 110 110 110 110,72,92
+遗迹和坐骑,灵狐国王,Aseprite/Relics/Fox_King.aseprite,Dash,冲刺,17,24,78 78 78 78 78 78 78 78,72,92
+遗迹和坐骑,灵狐国王,Aseprite/Relics/Fox_King.aseprite,Howl,嚎叫,25,32,135 135 135 135 135 135 135 135,72,92
+遗迹和坐骑,灵狐女王,Aseprite/Relics/Fox_Queen.aseprite,Idle,待机,1,8,151 151 151 151 151 151 151 151,72,92
+遗迹和坐骑,灵狐女王,Aseprite/Relics/Fox_Queen.aseprite,Walk,步行,9,16,110 110 110 110 110 110 110 110,72,92
+遗迹和坐骑,灵狐女王,Aseprite/Relics/Fox_Queen.aseprite,Dash,冲刺,17,24,78 78 78 78 78 78 78 78,72,92
+遗迹和坐骑,灵狐女王,Aseprite/Relics/Fox_Queen.aseprite,Howl,嚎叫,25,32,135 135 135 135 135 135 135 135,72,92
+遗迹和坐骑,灵狐祠,Aseprite/Relics/Fox_Shrine.aseprite,Dormant,沉睡,1,1,400,96,172
+遗迹和坐骑,灵狐祠,Aseprite/Relics/Fox_Shrine.aseprite,Offering,供奉,2,9,126 126 126 126 126 126 126 126,96,172
+遗迹和坐骑,灵狐祠,Aseprite/Relics/Fox_Shrine.aseprite,Awake,苏醒,10,17,136 136 136 136 136 136 136 136,96,172
+遗迹和坐骑,狐火坐骑,Aseprite/Relics/Foxfire.aseprite,Idle,待机,1,8,151 151 151 151 151 151 151 151,72,92
+遗迹和坐骑,狐火坐骑,Aseprite/Relics/Foxfire.aseprite,Walk,步行,9,16,110 110 110 110 110 110 110 110,72,92
+遗迹和坐骑,狐火坐骑,Aseprite/Relics/Foxfire.aseprite,Dash,冲刺,17,24,78 78 78 78 78 78 78 78,72,92
+遗迹和坐骑,狐火坐骑,Aseprite/Relics/Foxfire.aseprite,Howl,嚎叫,25,32,135 135 135 135 135 135 135 135,72,92
+遗迹和坐骑,信物,Aseprite/Relics/Keepsakes.aseprite,Sun,日,1,1,400,20,20
+遗迹和坐骑,信物,Aseprite/Relics/Keepsakes.aseprite,Moon,月,2,2,400,20,20
+遗迹和坐骑,信物,Aseprite/Relics/Keepsakes.aseprite,Feather,羽毛,3,3,400,20,20
+遗迹和坐骑,信物,Aseprite/Relics/Keepsakes.aseprite,Pearl,珍珠,4,4,400,20,20
+遗迹和坐骑,信物,Aseprite/Relics/Keepsakes.aseprite,Compass,指南针,5,5,400,20,20
+遗迹和坐骑,信物,Aseprite/Relics/Keepsakes.aseprite,Key,钥匙,6,6,400,20,20
+遗迹和坐骑,信物,Aseprite/Relics/Keepsakes.aseprite,Bell,铃,7,7,400,20,20
+遗迹和坐骑,信物,Aseprite/Relics/Keepsakes.aseprite,Cinder,余烬,8,8,400,20,20
+遗迹和坐骑,夜马,Aseprite/Relics/Night_Mare.aseprite,Idle,待机,1,8,150 150 150 150 150 150 150 150,56,84
+遗迹和坐骑,夜马,Aseprite/Relics/Night_Mare.aseprite,Walk,步行,9,16,110 110 110 110 110 110 110 110,56,84
+遗迹和坐骑,夜马,Aseprite/Relics/Night_Mare.aseprite,Gallop,疾驰,17,24,85 85 85 85 85 85 85 85,56,84
+遗迹和坐骑,界石,Aseprite/Relics/Waystone.aseprite,Sealed,封印,1,1,400,52,132
+遗迹和坐骑,界石,Aseprite/Relics/Waystone.aseprite,Kindled,点亮,2,9,142 142 142 142 142 142 142 142,52,132
+遗迹和坐骑,白鹿,Aseprite/Relics/White_Stag.aseprite,Idle,待机,1,8,150 150 150 150 150 150 150 150,56,84
+遗迹和坐骑,白鹿,Aseprite/Relics/White_Stag.aseprite,Walk,步行,9,16,110 110 110 110 110 110 110 110,56,84
+遗迹和坐骑,白鹿,Aseprite/Relics/White_Stag.aseprite,Gallop,疾驰,17,24,85 85 85 85 85 85 85 85,56,84
+天气和水面,海湾,Aseprite/Weather/Inlet.aseprite,Day,日,1,12,115 115 115 115 115 115 115 115 115 115 115 115,0,0
+天气和水面,海湾,Aseprite/Weather/Inlet.aseprite,Dusk,暮,13,24,115 115 115 115 115 115 115 115 115 115 115 115,0,0
+天气和水面,海湾,Aseprite/Weather/Inlet.aseprite,Night,夜,25,36,115 115 115 115 115 115 115 115 115 115 115 115,0,0
+天气和水面,闪电,Aseprite/Weather/Lightning.aseprite,Fork,叉闪,1,8,45 60 75 48 60 75 95 150,96,236
+天气和水面,水雾,Aseprite/Weather/Mist.aseprite,Veil,薄纱,1,16,175 175 175 175 175 175 175 175 175 175 175 175 175 175 175 175,0,96
+天气和水面,飘落物,Aseprite/Weather/Petals.aseprite,Fall,秋叶,1,24,116 116 116 116 116 116 116 116 116 116 116 116 116 116 116 116 116 116 116 116 116 116 116 116,0,0
+天气和水面,飘落物,Aseprite/Weather/Petals.aseprite,Petal,花瓣,25,48,110 110 110 110 110 110 110 110 110 110 110 110 110 110 110 110 110 110 110 110 110 110 110 110,0,0
+天气和水面,飘落物,Aseprite/Weather/Petals.aseprite,Firefly,萤火,49,72,120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120,0,0
+天气和水面,雨,Aseprite/Weather/Rain.aseprite,Shower,阵雨,1,12,74 74 74 74 74 74 74 74 74 74 74 74,0,0
+天气和水面,涟漪,Aseprite/Weather/Ripples.aseprite,Rings,波圈,1,16,90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90,0,0
+天气和水面,涟漪,Aseprite/Weather/Ripples.aseprite,Foam,浪花,17,32,110 110 110 110 110 110 110 110 110 110 110 110 110 110 110 110,0,0
+天气和水面,雪,Aseprite/Weather/Snow.aseprite,Snowfall,降雪,1,24,121 121 121 121 121 121 121 121 121 121 121 121 121 121 121 121 121 121 121 121 121 121 121 121,0,0
+天气和水面,风,Aseprite/Weather/Wind.aseprite,Gust,阵风,1,16,82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82,0,32
+界面组件,双人布局,Aseprite/Interface/Twin_HUD.aseprite,Together,同屏,1,1,400,432,243
+界面组件,双人布局,Aseprite/Interface/Twin_HUD.aseprite,Apart,离屏,2,2,400,432,243
+界面组件,菜单底板,Aseprite/Interface/Menu_Frame.aseprite,Pause,暂停,1,1,400,136,112
+界面组件,菜单底板,Aseprite/Interface/Menu_Frame.aseprite,Options,设置,2,2,400,136,112
+界面组件,菜单底板,Aseprite/Interface/Menu_Frame.aseprite,Load,读档,3,3,400,136,112
+封面与菜单,横版海报,Aseprite/Covers/Night_Poster.aseprite,Title,标题,1,1,400,432,243
+封面与菜单,横版海报,Aseprite/Covers/Night_Poster.aseprite,Clean,无字,2,2,400,432,243
+封面与菜单,方形海报,Aseprite/Covers/Square_Poster.aseprite,Title,标题,1,1,400,243,243
+封面与菜单,方形海报,Aseprite/Covers/Square_Poster.aseprite,Clean,无字,2,2,400,243,243
+封面与菜单,竖版海报,Aseprite/Covers/Book_Poster.aseprite,Title,标题,1,1,400,162,243
+封面与菜单,竖版海报,Aseprite/Covers/Book_Poster.aseprite,Clean,无字,2,2,400,162,243
+天气和水面,营地积雪,Aseprite/Weather/Snow_Camp.aseprite,Dusting,薄雪,1,1,400,88,108
+天气和水面,营地积雪,Aseprite/Weather/Snow_Camp.aseprite,Deep,厚雪,2,2,400,88,108
+天气和水面,木墙积雪,Aseprite/Weather/Snow_Wood.aseprite,Dusting,薄雪,1,1,400,56,84
+天气和水面,木墙积雪,Aseprite/Weather/Snow_Wood.aseprite,Deep,厚雪,2,2,400,56,84
+天气和水面,石墙积雪,Aseprite/Weather/Snow_Stone.aseprite,Dusting,薄雪,1,1,400,64,108
+天气和水面,石墙积雪,Aseprite/Weather/Snow_Stone.aseprite,Deep,厚雪,2,2,400,64,108
+天气和水面,箭塔积雪,Aseprite/Weather/Snow_Tower.aseprite,Dusting,薄雪,1,1,400,72,220
+天气和水面,箭塔积雪,Aseprite/Weather/Snow_Tower.aseprite,Deep,厚雪,2,2,400,72,220
+天气和水面,弓坊积雪,Aseprite/Weather/Snow_Bowyer.aseprite,Dusting,薄雪,1,1,400,84,124
+天气和水面,弓坊积雪,Aseprite/Weather/Snow_Bowyer.aseprite,Deep,厚雪,2,2,400,84,124
+天气和水面,铁匠铺积雪,Aseprite/Weather/Snow_Forge.aseprite,Dusting,薄雪,1,1,400,104,164
+天气和水面,铁匠铺积雪,Aseprite/Weather/Snow_Forge.aseprite,Deep,厚雪,2,2,400,104,164
+天气和水面,小屋积雪,Aseprite/Weather/Snow_Lodge.aseprite,Dusting,薄雪,1,1,400,128,180
+天气和水面,小屋积雪,Aseprite/Weather/Snow_Lodge.aseprite,Deep,厚雪,2,2,400,128,180
+天气和水面,磨坊积雪,Aseprite/Weather/Snow_Mill.aseprite,Dusting,薄雪,1,1,400,108,236
+天气和水面,磨坊积雪,Aseprite/Weather/Snow_Mill.aseprite,Deep,厚雪,2,2,400,108,236
+天气和水面,大厅积雪,Aseprite/Weather/Snow_Hall.aseprite,Dusting,薄雪,1,1,400,128,236
+天气和水面,大厅积雪,Aseprite/Weather/Snow_Hall.aseprite,Deep,厚雪,2,2,400,128,236
+天气和水面,城堡积雪,Aseprite/Weather/Snow_Keep.aseprite,Dusting,薄雪,1,1,400,192,316
+天气和水面,城堡积雪,Aseprite/Weather/Snow_Keep.aseprite,Deep,厚雪,2,2,400,192,316
+天气和水面,船台积雪,Aseprite/Weather/Snow_Slip.aseprite,Dusting,薄雪,1,1,400,144,204
+天气和水面,船台积雪,Aseprite/Weather/Snow_Slip.aseprite,Deep,厚雪,2,2,400,144,204
+天气和水面,海角积雪,Aseprite/Weather/Snow_Cape.aseprite,Dusting,薄雪,1,1,400,92,284
+天气和水面,海角积雪,Aseprite/Weather/Snow_Cape.aseprite,Deep,厚雪,2,2,400,92,284

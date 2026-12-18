@@ -1,0 +1,612 @@
+{
+  "frames": [
+    {
+      "filename": "Bristleback 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Bristleback 1.aseprite",
+      "frame": {
+        "x": 80,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Bristleback 2.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Bristleback 3.aseprite",
+      "frame": {
+        "x": 240,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Bristleback 4.aseprite",
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Bristleback 5.aseprite",
+      "frame": {
+        "x": 400,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Bristleback 6.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Bristleback 7.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Bristleback 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 52,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bristleback 9.aseprite",
+      "frame": {
+        "x": 80,
+        "y": 52,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bristleback 10.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 52,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bristleback 11.aseprite",
+      "frame": {
+        "x": 240,
+        "y": 52,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bristleback 12.aseprite",
+      "frame": {
+        "x": 320,
+        "y": 52,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bristleback 13.aseprite",
+      "frame": {
+        "x": 400,
+        "y": 52,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bristleback 14.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 52,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bristleback 15.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 52,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bristleback 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 104,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 84
+    },
+    {
+      "filename": "Bristleback 17.aseprite",
+      "frame": {
+        "x": 80,
+        "y": 104,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 84
+    },
+    {
+      "filename": "Bristleback 18.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 104,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 84
+    },
+    {
+      "filename": "Bristleback 19.aseprite",
+      "frame": {
+        "x": 240,
+        "y": 104,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 84
+    },
+    {
+      "filename": "Bristleback 20.aseprite",
+      "frame": {
+        "x": 320,
+        "y": 104,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 84
+    },
+    {
+      "filename": "Bristleback 21.aseprite",
+      "frame": {
+        "x": 400,
+        "y": 104,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 84
+    },
+    {
+      "filename": "Bristleback 22.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 104,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 84
+    },
+    {
+      "filename": "Bristleback 23.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 104,
+        "w": 80,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 52
+      },
+      "duration": 84
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Bristleback.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 640,
+      "h": 156
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Root",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Charge",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Far trotters",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4e485fff"
+      },
+      {
+        "name": "02  Bristles",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#947d79ff"
+      },
+      {
+        "name": "03  Near trotters",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#675e71ff"
+      },
+      {
+        "name": "04  Snout",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#b49784ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Bristleback",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 80,
+              "h": 52
+            },
+            "pivot": {
+              "x": 40,
+              "y": 48
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

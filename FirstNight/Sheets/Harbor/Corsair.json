@@ -1,0 +1,624 @@
+{
+  "frames": [
+    {
+      "filename": "Corsair 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Corsair 1.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Corsair 2.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Corsair 3.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Corsair 4.aseprite",
+      "frame": {
+        "x": 1152,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Corsair 5.aseprite",
+      "frame": {
+        "x": 1440,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Corsair 6.aseprite",
+      "frame": {
+        "x": 1728,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Corsair 7.aseprite",
+      "frame": {
+        "x": 2016,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Corsair 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 208,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Corsair 9.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 208,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Corsair 10.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 208,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Corsair 11.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 208,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Corsair 12.aseprite",
+      "frame": {
+        "x": 1152,
+        "y": 208,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Corsair 13.aseprite",
+      "frame": {
+        "x": 1440,
+        "y": 208,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Corsair 14.aseprite",
+      "frame": {
+        "x": 1728,
+        "y": 208,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Corsair 15.aseprite",
+      "frame": {
+        "x": 2016,
+        "y": 208,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Corsair 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 416,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 195
+    },
+    {
+      "filename": "Corsair 17.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 416,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 195
+    },
+    {
+      "filename": "Corsair 18.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 416,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 195
+    },
+    {
+      "filename": "Corsair 19.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 416,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 195
+    },
+    {
+      "filename": "Corsair 20.aseprite",
+      "frame": {
+        "x": 1152,
+        "y": 416,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 195
+    },
+    {
+      "filename": "Corsair 21.aseprite",
+      "frame": {
+        "x": 1440,
+        "y": 416,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 195
+    },
+    {
+      "filename": "Corsair 22.aseprite",
+      "frame": {
+        "x": 1728,
+        "y": 416,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 195
+    },
+    {
+      "filename": "Corsair 23.aseprite",
+      "frame": {
+        "x": 2016,
+        "y": 416,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 195
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Corsair.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2304,
+      "h": 624
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Launch",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Sail",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Moored",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "04  Mast",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#894336ff"
+      },
+      {
+        "name": "05  Sailcloth",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e4d1bcff"
+      },
+      {
+        "name": "06  Lines and colours",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      },
+      {
+        "name": "07  Above the deck",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a75a3eff"
+      },
+      {
+        "name": "08  Navigation light",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "09  Whitewater",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#7bc7adff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Corsair",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 288,
+              "h": 208
+            },
+            "pivot": {
+              "x": 144,
+              "y": 190
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

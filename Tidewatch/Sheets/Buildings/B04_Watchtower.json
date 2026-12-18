@@ -1,0 +1,282 @@
+{
+  "frames": [
+    {
+      "filename": "B04_Watchtower 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B04_Watchtower 1.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B04_Watchtower 2.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B04_Watchtower 3.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B04_Watchtower 4.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B04_Watchtower 5.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B04_Watchtower 6.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B04_Watchtower 7.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 224
+      },
+      "duration": 150
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "B04_Watchtower.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1152,
+      "h": 224
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Loop",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Rear trusses",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#6b3936ff"
+      },
+      {
+        "name": "02  Stone footings",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#947d79ff"
+      },
+      {
+        "name": "03  Frame & braces",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#9e5841ff"
+      },
+      {
+        "name": "04  Parapet",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#b37343ff"
+      },
+      {
+        "name": "05  Sun standard",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "06  Eaves & shutters",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#844637ff"
+      },
+      {
+        "name": "07  Curved slate roof",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      },
+      {
+        "name": "08  Forked pennant",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "09  Moss & wildflowers",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "10  Watch light",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "B04_Watchtower",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 144,
+              "h": 224
+            },
+            "pivot": {
+              "x": 72,
+              "y": 220
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

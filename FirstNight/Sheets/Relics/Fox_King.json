@@ -1,0 +1,849 @@
+{
+  "frames": [
+    {
+      "filename": "Fox_King 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 151
+    },
+    {
+      "filename": "Fox_King 1.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 151
+    },
+    {
+      "filename": "Fox_King 2.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 151
+    },
+    {
+      "filename": "Fox_King 3.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 151
+    },
+    {
+      "filename": "Fox_King 4.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 151
+    },
+    {
+      "filename": "Fox_King 5.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 151
+    },
+    {
+      "filename": "Fox_King 6.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 151
+    },
+    {
+      "filename": "Fox_King 7.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 151
+    },
+    {
+      "filename": "Fox_King 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 96,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Fox_King 9.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 96,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Fox_King 10.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 96,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Fox_King 11.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 96,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Fox_King 12.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 96,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Fox_King 13.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 96,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Fox_King 14.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 96,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Fox_King 15.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 96,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Fox_King 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Fox_King 17.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 192,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Fox_King 18.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 192,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Fox_King 19.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 192,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Fox_King 20.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 192,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Fox_King 21.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 192,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Fox_King 22.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 192,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Fox_King 23.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 192,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Fox_King 24.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 288,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 135
+    },
+    {
+      "filename": "Fox_King 25.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 288,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 135
+    },
+    {
+      "filename": "Fox_King 26.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 288,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 135
+    },
+    {
+      "filename": "Fox_King 27.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 288,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 135
+    },
+    {
+      "filename": "Fox_King 28.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 288,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 135
+    },
+    {
+      "filename": "Fox_King 29.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 288,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 135
+    },
+    {
+      "filename": "Fox_King 30.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 288,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 135
+    },
+    {
+      "filename": "Fox_King 31.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 288,
+        "w": 144,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 96
+      },
+      "duration": 135
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Fox_King.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1152,
+      "h": 384
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Walk",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Dash",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Howl",
+        "from": 24,
+        "to": 31,
+        "direction": "forward",
+        "color": "#a8abceff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Far tail",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c27085ff"
+      },
+      {
+        "name": "02  Far paws",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#8e2847ff"
+      },
+      {
+        "name": "03  Near tail",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ed6648ff"
+      },
+      {
+        "name": "04  Near paws",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a75a3eff"
+      },
+      {
+        "name": "05  Russet coat",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "06  Ruff",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e4d1bcff"
+      },
+      {
+        "name": "07  Ears and muzzle",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ed6648ff"
+      },
+      {
+        "name": "08  Saddle & reins",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "09  Mantle",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "10  Rider",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "11  Hair",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "12  Crown",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "13  Foxfire",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#7bc7adff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Fox_King",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 144,
+              "h": 96
+            },
+            "pivot": {
+              "x": 72,
+              "y": 92
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

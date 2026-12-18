@@ -1,0 +1,283 @@
+{
+  "frames": [
+    {
+      "filename": "Tools 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Tools 1.aseprite",
+      "frame": {
+        "x": 32,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Tools 2.aseprite",
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Tools 3.aseprite",
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Tools 4.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 32,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Tools 5.aseprite",
+      "frame": {
+        "x": 32,
+        "y": 32,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Tools 6.aseprite",
+      "frame": {
+        "x": 64,
+        "y": 32,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Tools 7.aseprite",
+      "frame": {
+        "x": 96,
+        "y": 32,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "duration": 400
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Tools.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 128,
+      "h": 64
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Hammer",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Bow",
+        "from": 1,
+        "to": 1,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Scythe",
+        "from": 2,
+        "to": 2,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Sword",
+        "from": 3,
+        "to": 3,
+        "direction": "forward",
+        "color": "#a8abceff"
+      },
+      {
+        "name": "Shield",
+        "from": 4,
+        "to": 4,
+        "direction": "forward",
+        "color": "#93a755ff"
+      },
+      {
+        "name": "Pike",
+        "from": 5,
+        "to": 5,
+        "direction": "forward",
+        "color": "#e1a55eff"
+      },
+      {
+        "name": "Axe",
+        "from": 6,
+        "to": 6,
+        "direction": "forward",
+        "color": "#c27085ff"
+      },
+      {
+        "name": "Lantern",
+        "from": 7,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Gear",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "02  Edge glint",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffed90ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Tools",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 32,
+              "h": 32
+            },
+            "pivot": {
+              "x": 16,
+              "y": 16
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

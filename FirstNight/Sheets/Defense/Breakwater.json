@@ -1,0 +1,269 @@
+{
+  "frames": [
+    {
+      "filename": "Breakwater 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Breakwater 1.aseprite",
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Breakwater 2.aseprite",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Breakwater 3.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Breakwater 4.aseprite",
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Breakwater 5.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Breakwater 6.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Breakwater 7.aseprite",
+      "frame": {
+        "x": 672,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Breakwater 8.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 400
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Breakwater.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 864,
+      "h": 96
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Beacon",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Unlit",
+        "from": 8,
+        "to": 8,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Capstones",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#947d79ff"
+      },
+      {
+        "name": "02  Fire",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "03  Brazier",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#b9612bff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Breakwater",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 96,
+              "h": 96
+            },
+            "pivot": {
+              "x": 48,
+              "y": 92
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

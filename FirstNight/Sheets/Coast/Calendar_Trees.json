@@ -1,0 +1,173 @@
+{
+  "frames": [
+    {
+      "filename": "Calendar_Trees 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 200
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 200
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Calendar_Trees 1.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 200
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 200
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Calendar_Trees 2.aseprite",
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 200
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 200
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Calendar_Trees 3.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 200
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 200
+      },
+      "duration": 400
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Calendar_Trees.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 640,
+      "h": 200
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Spring",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Summer",
+        "from": 1,
+        "to": 1,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Autumn",
+        "from": 2,
+        "to": 2,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Winter",
+        "from": 3,
+        "to": 3,
+        "direction": "forward",
+        "color": "#a8abceff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Alder",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "02  Pollen & rime",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e4d1bcff"
+      },
+      {
+        "name": "03  Forest floor",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#93a755ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Calendar_Trees",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 160,
+              "h": 200
+            },
+            "pivot": {
+              "x": 80,
+              "y": 196
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

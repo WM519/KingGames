@@ -1,0 +1,606 @@
+{
+  "frames": [
+    {
+      "filename": "Silverside 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 118
+    },
+    {
+      "filename": "Silverside 1.aseprite",
+      "frame": {
+        "x": 44,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 118
+    },
+    {
+      "filename": "Silverside 2.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 118
+    },
+    {
+      "filename": "Silverside 3.aseprite",
+      "frame": {
+        "x": 132,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 118
+    },
+    {
+      "filename": "Silverside 4.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 118
+    },
+    {
+      "filename": "Silverside 5.aseprite",
+      "frame": {
+        "x": 220,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 118
+    },
+    {
+      "filename": "Silverside 6.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 118
+    },
+    {
+      "filename": "Silverside 7.aseprite",
+      "frame": {
+        "x": 308,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 118
+    },
+    {
+      "filename": "Silverside 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 28,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 74
+    },
+    {
+      "filename": "Silverside 9.aseprite",
+      "frame": {
+        "x": 44,
+        "y": 28,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 74
+    },
+    {
+      "filename": "Silverside 10.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 28,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 74
+    },
+    {
+      "filename": "Silverside 11.aseprite",
+      "frame": {
+        "x": 132,
+        "y": 28,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 74
+    },
+    {
+      "filename": "Silverside 12.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 28,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 74
+    },
+    {
+      "filename": "Silverside 13.aseprite",
+      "frame": {
+        "x": 220,
+        "y": 28,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 74
+    },
+    {
+      "filename": "Silverside 14.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 28,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 74
+    },
+    {
+      "filename": "Silverside 15.aseprite",
+      "frame": {
+        "x": 308,
+        "y": 28,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 74
+    },
+    {
+      "filename": "Silverside 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 56,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 128
+    },
+    {
+      "filename": "Silverside 17.aseprite",
+      "frame": {
+        "x": 44,
+        "y": 56,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 128
+    },
+    {
+      "filename": "Silverside 18.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 56,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 128
+    },
+    {
+      "filename": "Silverside 19.aseprite",
+      "frame": {
+        "x": 132,
+        "y": 56,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 128
+    },
+    {
+      "filename": "Silverside 20.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 56,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 128
+    },
+    {
+      "filename": "Silverside 21.aseprite",
+      "frame": {
+        "x": 220,
+        "y": 56,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 128
+    },
+    {
+      "filename": "Silverside 22.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 56,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 128
+    },
+    {
+      "filename": "Silverside 23.aseprite",
+      "frame": {
+        "x": 308,
+        "y": 56,
+        "w": 44,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 28
+      },
+      "duration": 128
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Silverside.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 352,
+      "h": 84
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Swim",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Dart",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Gilt",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Fins",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "02  Scales",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      },
+      {
+        "name": "03  Pectoral",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ed6648ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Silverside",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 44,
+              "h": 28
+            },
+            "pivot": {
+              "x": 22,
+              "y": 14
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

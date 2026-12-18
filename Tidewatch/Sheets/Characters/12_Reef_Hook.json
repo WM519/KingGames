@@ -1,0 +1,624 @@
+{
+  "frames": [
+    {
+      "filename": "12_Reef_Hook 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 150
+    },
+    {
+      "filename": "12_Reef_Hook 1.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 150
+    },
+    {
+      "filename": "12_Reef_Hook 2.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 150
+    },
+    {
+      "filename": "12_Reef_Hook 3.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 150
+    },
+    {
+      "filename": "12_Reef_Hook 4.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 150
+    },
+    {
+      "filename": "12_Reef_Hook 5.aseprite",
+      "frame": {
+        "x": 440,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 150
+    },
+    {
+      "filename": "12_Reef_Hook 6.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 150
+    },
+    {
+      "filename": "12_Reef_Hook 7.aseprite",
+      "frame": {
+        "x": 616,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 150
+    },
+    {
+      "filename": "12_Reef_Hook 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 95
+    },
+    {
+      "filename": "12_Reef_Hook 9.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 95
+    },
+    {
+      "filename": "12_Reef_Hook 10.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 95
+    },
+    {
+      "filename": "12_Reef_Hook 11.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 95
+    },
+    {
+      "filename": "12_Reef_Hook 12.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 95
+    },
+    {
+      "filename": "12_Reef_Hook 13.aseprite",
+      "frame": {
+        "x": 440,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 95
+    },
+    {
+      "filename": "12_Reef_Hook 14.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 95
+    },
+    {
+      "filename": "12_Reef_Hook 15.aseprite",
+      "frame": {
+        "x": 616,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 95
+    },
+    {
+      "filename": "12_Reef_Hook 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 120,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 110
+    },
+    {
+      "filename": "12_Reef_Hook 17.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 120,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 90
+    },
+    {
+      "filename": "12_Reef_Hook 18.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 120,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 120
+    },
+    {
+      "filename": "12_Reef_Hook 19.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 120,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 85
+    },
+    {
+      "filename": "12_Reef_Hook 20.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 120,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 75
+    },
+    {
+      "filename": "12_Reef_Hook 21.aseprite",
+      "frame": {
+        "x": 440,
+        "y": 120,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 90
+    },
+    {
+      "filename": "12_Reef_Hook 22.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 120,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 90
+    },
+    {
+      "filename": "12_Reef_Hook 23.aseprite",
+      "frame": {
+        "x": 616,
+        "y": 120,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 160
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "12_Reef_Hook.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 704,
+      "h": 180
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Skitter",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Hook",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Far legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#205163ff"
+      },
+      {
+        "name": "02  Whelk shell",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#8386b2ff"
+      },
+      {
+        "name": "03  Near legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      },
+      {
+        "name": "04  Claw & belt",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#266c77ff"
+      },
+      {
+        "name": "05  Coral mask",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "06  Brass hook",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "12_Reef_Hook",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 88,
+              "h": 60
+            },
+            "pivot": {
+              "x": 44,
+              "y": 56
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

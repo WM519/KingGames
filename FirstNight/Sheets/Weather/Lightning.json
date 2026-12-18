@@ -1,0 +1,234 @@
+{
+  "frames": [
+    {
+      "filename": "Lightning 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 240
+      },
+      "duration": 45
+    },
+    {
+      "filename": "Lightning 1.aseprite",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 240
+      },
+      "duration": 60
+    },
+    {
+      "filename": "Lightning 2.aseprite",
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 240
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Lightning 3.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 240
+      },
+      "duration": 48
+    },
+    {
+      "filename": "Lightning 4.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 240,
+        "w": 192,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 240
+      },
+      "duration": 60
+    },
+    {
+      "filename": "Lightning 5.aseprite",
+      "frame": {
+        "x": 192,
+        "y": 240,
+        "w": 192,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 240
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Lightning 6.aseprite",
+      "frame": {
+        "x": 384,
+        "y": 240,
+        "w": 192,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 240
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Lightning 7.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 240,
+        "w": 192,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 240
+      },
+      "duration": 150
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Lightning.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 768,
+      "h": 480
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Fork",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Forks",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#8386b2ff"
+      },
+      {
+        "name": "02  Stroke",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#80b1b1ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Lightning",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 240
+            },
+            "pivot": {
+              "x": 96,
+              "y": 236
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

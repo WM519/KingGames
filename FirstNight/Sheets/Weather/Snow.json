@@ -1,0 +1,592 @@
+{
+  "frames": [
+    {
+      "filename": "Snow 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 1.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 2.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 3.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 4.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 5.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 6.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 7.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 8.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 9.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 10.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 11.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 12.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 13.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 14.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 15.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 16.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 17.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 18.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 19.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 20.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 21.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 22.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    },
+    {
+      "filename": "Snow 23.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 121
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Snow.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1536,
+      "h": 768
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Snowfall",
+        "from": 0,
+        "to": 23,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Powder",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#59929aff"
+      },
+      {
+        "name": "02  Drifting flakes",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#acc5cbff"
+      },
+      {
+        "name": "03  Near flakes",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e0ede0ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Snow",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 256,
+              "h": 192
+            },
+            "pivot": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

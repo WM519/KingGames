@@ -1,0 +1,612 @@
+{
+  "frames": [
+    {
+      "filename": "Skiff 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 160
+    },
+    {
+      "filename": "Skiff 1.aseprite",
+      "frame": {
+        "x": 136,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 160
+    },
+    {
+      "filename": "Skiff 2.aseprite",
+      "frame": {
+        "x": 272,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 160
+    },
+    {
+      "filename": "Skiff 3.aseprite",
+      "frame": {
+        "x": 408,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 160
+    },
+    {
+      "filename": "Skiff 4.aseprite",
+      "frame": {
+        "x": 544,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 160
+    },
+    {
+      "filename": "Skiff 5.aseprite",
+      "frame": {
+        "x": 680,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 160
+    },
+    {
+      "filename": "Skiff 6.aseprite",
+      "frame": {
+        "x": 816,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 160
+    },
+    {
+      "filename": "Skiff 7.aseprite",
+      "frame": {
+        "x": 952,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 160
+    },
+    {
+      "filename": "Skiff 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 80,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Skiff 9.aseprite",
+      "frame": {
+        "x": 136,
+        "y": 80,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Skiff 10.aseprite",
+      "frame": {
+        "x": 272,
+        "y": 80,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Skiff 11.aseprite",
+      "frame": {
+        "x": 408,
+        "y": 80,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Skiff 12.aseprite",
+      "frame": {
+        "x": 544,
+        "y": 80,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Skiff 13.aseprite",
+      "frame": {
+        "x": 680,
+        "y": 80,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Skiff 14.aseprite",
+      "frame": {
+        "x": 816,
+        "y": 80,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Skiff 15.aseprite",
+      "frame": {
+        "x": 952,
+        "y": 80,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Skiff 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 160,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 140
+    },
+    {
+      "filename": "Skiff 17.aseprite",
+      "frame": {
+        "x": 136,
+        "y": 160,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 140
+    },
+    {
+      "filename": "Skiff 18.aseprite",
+      "frame": {
+        "x": 272,
+        "y": 160,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 140
+    },
+    {
+      "filename": "Skiff 19.aseprite",
+      "frame": {
+        "x": 408,
+        "y": 160,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 140
+    },
+    {
+      "filename": "Skiff 20.aseprite",
+      "frame": {
+        "x": 544,
+        "y": 160,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 140
+    },
+    {
+      "filename": "Skiff 21.aseprite",
+      "frame": {
+        "x": 680,
+        "y": 160,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 140
+    },
+    {
+      "filename": "Skiff 22.aseprite",
+      "frame": {
+        "x": 816,
+        "y": 160,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 140
+    },
+    {
+      "filename": "Skiff 23.aseprite",
+      "frame": {
+        "x": 952,
+        "y": 160,
+        "w": 136,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 80
+      },
+      "duration": 140
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Skiff.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1088,
+      "h": 240
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Drift",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Row",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Cast",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Oarsman",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#266c77ff"
+      },
+      {
+        "name": "02  Hull",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a75a3eff"
+      },
+      {
+        "name": "03  Sweeping paddle",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#cd9052ff"
+      },
+      {
+        "name": "04  Wake",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#7bc7adff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Skiff",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 136,
+              "h": 80
+            },
+            "pivot": {
+              "x": 68,
+              "y": 67
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

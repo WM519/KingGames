@@ -1,0 +1,283 @@
+{
+  "frames": [
+    {
+      "filename": "Bars 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 24
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Bars 1.aseprite",
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 24
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Bars 2.aseprite",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 24
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Bars 3.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 24
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Bars 4.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 24,
+        "w": 96,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 24
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Bars 5.aseprite",
+      "frame": {
+        "x": 96,
+        "y": 24,
+        "w": 96,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 24
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Bars 6.aseprite",
+      "frame": {
+        "x": 192,
+        "y": 24,
+        "w": 96,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 24
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Bars 7.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 24,
+        "w": 96,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 24
+      },
+      "duration": 400
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Bars.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 384,
+      "h": 48
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Empty",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Dawn",
+        "from": 1,
+        "to": 1,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Tide",
+        "from": 2,
+        "to": 2,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Health",
+        "from": 3,
+        "to": 3,
+        "direction": "forward",
+        "color": "#a8abceff"
+      },
+      {
+        "name": "Stamina",
+        "from": 4,
+        "to": 4,
+        "direction": "forward",
+        "color": "#93a755ff"
+      },
+      {
+        "name": "Threat",
+        "from": 5,
+        "to": 5,
+        "direction": "forward",
+        "color": "#e1a55eff"
+      },
+      {
+        "name": "Gold",
+        "from": 6,
+        "to": 6,
+        "direction": "forward",
+        "color": "#c27085ff"
+      },
+      {
+        "name": "Ghost",
+        "from": 7,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Track",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#30304eff"
+      },
+      {
+        "name": "02  Gauge",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Bars",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 96,
+              "h": 24
+            },
+            "pivot": {
+              "x": 48,
+              "y": 12
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

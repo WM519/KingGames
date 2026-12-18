@@ -1,0 +1,215 @@
+﻿素材,英文文件名,图层顺序（从底到顶）,Aseprite 图层名,中文用途,默认显示,非空帧数,独立图像数
+曙光国王,01_Dawn_King,1,01  Far legs,远侧马腿,显示,36,18
+曙光国王,01_Dawn_King,2,02  Tail & wisps,马尾,显示,36,31
+曙光国王,01_Dawn_King,3,03  Near legs,近侧马腿,显示,36,18
+曙光国王,01_Dawn_King,4,04  Midnight mare,夜色战马,显示,36,30
+曙光国王,01_Dawn_King,5,05  Head & forelock,马头与额鬃,显示,36,28
+曙光国王,01_Dawn_King,6,06  Saddle & reins,马鞍与缰绳,显示,36,24
+曙光国王,01_Dawn_King,7,07  Mantle,披风,显示,36,36
+曙光国王,01_Dawn_King,8,08  Rider & boots,骑手与靴,显示,36,14
+曙光国王,01_Dawn_King,9,09  Face & hair,脸与头发,显示,36,24
+曙光国王,01_Dawn_King,10,10  Crown,王冠,显示,36,25
+曙光国王,01_Dawn_King,11,11  Offering hand,投币手臂,显示,12,12
+曙光国王,01_Dawn_King,12,12  Coin,金币,显示,10,10
+潮汐女王,02_Tide_Queen,1,01  Far legs,远侧鹿腿,显示,36,18
+潮汐女王,02_Tide_Queen,2,02  Tail,鹿尾,显示,36,31
+潮汐女王,02_Tide_Queen,3,03  Near legs,近侧鹿腿,显示,36,18
+潮汐女王,02_Tide_Queen,4,04  Ivory stag,白鹿,显示,36,24
+潮汐女王,02_Tide_Queen,5,05  Head & antlers,鹿头与角,显示,36,28
+潮汐女王,02_Tide_Queen,6,06  Saddle & reins,鞍与缰绳,显示,36,24
+潮汐女王,02_Tide_Queen,7,07  Mantle,披风,显示,36,36
+潮汐女王,02_Tide_Queen,8,08  Rider & boots,骑手与靴,显示,36,14
+潮汐女王,02_Tide_Queen,9,09  Face & hair,脸与头发,显示,36,33
+潮汐女王,02_Tide_Queen,10,10  Crown,王冠,显示,36,27
+潮汐女王,02_Tide_Queen,11,11  Offering hand,投币手臂,显示,12,12
+潮汐女王,02_Tide_Queen,12,12  Coin,金币,显示,10,10
+林地弓手,03_Archer,1,01  Boots & stride,靴与步伐,显示,24,12
+林地弓手,03_Archer,2,02  Quiver,箭筒,显示,24,17
+林地弓手,03_Archer,3,03  Cloak & tunic,披肩与上衣,显示,24,17
+林地弓手,03_Archer,4,04  Hood & feather,兜帽与翎羽,显示,24,17
+林地弓手,03_Archer,5,05  Bow & shaft,弓箭,显示,24,18
+林地弓手,03_Archer,6,06  Bow arm,拉弓手臂,显示,24,18
+赤巾工匠,04_Builder,1,01  Boots & stride,靴与步伐,显示,24,18
+赤巾工匠,04_Builder,2,02  Folded sleeve,后侧衣袖,显示,24,17
+赤巾工匠,04_Builder,3,03  Work apron,工匠围裙,显示,24,17
+赤巾工匠,04_Builder,4,04  Beard & kerchief,胡须与头巾,显示,24,22
+赤巾工匠,04_Builder,5,05  Sledgehammer,大锤,显示,24,19
+赤巾工匠,04_Builder,6,06  Hammer arm,挥锤手臂,显示,24,19
+日徽骑士,05_Knight,1,01  Boots & stride,靴与步伐,显示,24,16
+日徽骑士,05_Knight,2,02  Crimson mantle,红披风,显示,24,22
+日徽骑士,05_Knight,3,03  Broadsword,阔剑,显示,24,21
+日徽骑士,05_Knight,4,04  Plate & surcoat,板甲与外袍,显示,24,15
+日徽骑士,05_Knight,5,05  Helm & panache,头盔与盔缨,显示,24,19
+日徽骑士,05_Knight,6,06  Sun shield,日徽盾牌,显示,24,19
+青旗枪兵,06_Pikeman,1,01  Boots & stride,靴与步伐,显示,24,17
+青旗枪兵,06_Pikeman,2,02  Brigandine,铆钉甲,显示,24,19
+青旗枪兵,06_Pikeman,3,03  Kettle helm,宽檐盔,显示,24,20
+青旗枪兵,06_Pikeman,4,04  Ash pike,长枪与旗,显示,24,21
+青旗枪兵,06_Pikeman,5,05  Grip & vambrace,手掌与护臂,显示,24,19
+麦田农夫,07_Farmer,1,01  Boots & stride,靴与步伐,显示,24,16
+麦田农夫,07_Farmer,2,02  Rye basket,麦篓,显示,24,18
+麦田农夫,07_Farmer,3,03  Skirt & apron,裙摆与围裙,显示,24,15
+麦田农夫,07_Farmer,4,04  Straw hat & braid,草帽与发辫,显示,24,20
+麦田农夫,07_Farmer,5,05  Scythe,镰刀与手臂,显示,24,19
+行囊旅人,08_Wayfarer,1,01  Boots & stride,靴与步伐,显示,24,16
+行囊旅人,08_Wayfarer,2,02  Bindle,行囊,显示,24,22
+行囊旅人,08_Wayfarer,3,03  Patched jerkin,补丁短衣,显示,24,15
+行囊旅人,08_Wayfarer,4,04  Hair & neckerchief,头发与领巾,显示,24,15
+行囊旅人,08_Wayfarer,5,05  Shoulder grip,握杆的手,显示,24,15
+王室司库,09_Treasurer,1,01  Boots & stride,靴与步伐,显示,24,16
+王室司库,09_Treasurer,2,02  Coin purse & hand,金币与手,显示,24,19
+王室司库,09_Treasurer,3,03  Brocade coat,织锦外衣,显示,24,15
+王室司库,09_Treasurer,4,04  Velvet cap & beard,绒帽与胡须,显示,24,20
+王室司库,09_Treasurer,5,05  Ledger,账本,显示,24,15
+提灯守夜人,10_Lantern_Keeper,1,01  Boots & stride,靴与步伐,显示,24,12
+提灯守夜人,10_Lantern_Keeper,2,02  Indigo train,靛蓝裙裾,显示,24,22
+提灯守夜人,10_Lantern_Keeper,3,03  Robe & braid,长袍与饰带,显示,24,11
+提灯守夜人,10_Lantern_Keeper,4,04  Cowl & silvery locks,兜帽与银发,显示,24,19
+提灯守夜人,10_Lantern_Keeper,5,05  Crook,弯头灯杖,显示,24,18
+提灯守夜人,10_Lantern_Keeper,6,06  Lamp & fireflies,风灯与萤火,显示,24,24
+提灯守夜人,10_Lantern_Keeper,7,07  Reaching hand,伸出的手,显示,24,17
+驮驴行商,11_Caravan,1,01  Boots & stride,行商步伐,显示,24,12
+驮驴行商,11_Caravan,2,01  Far hooves,远侧驴腿,显示,24,10
+驮驴行商,11_Caravan,3,02  Tail & coat,驴尾与身体,显示,24,14
+驮驴行商,11_Caravan,4,03  Near hooves,近侧驴腿,显示,24,10
+驮驴行商,11_Caravan,5,04  Velvet ears,驴头与长耳,显示,24,20
+驮驴行商,11_Caravan,6,05  Luggage,驮载货物,显示,24,5
+驮驴行商,11_Caravan,7,06  Lead rope,缰绳,显示,24,15
+驮驴行商,11_Caravan,8,07  Travelling merchant,行商服饰与头部,显示,24,17
+驮驴行商,11_Caravan,9,08  Greeting,招手,显示,24,18
+潮壳钩兵,12_Reef_Hook,1,01  Far legs,远侧步足,显示,24,19
+潮壳钩兵,12_Reef_Hook,2,02  Whelk shell,螺壳,显示,24,18
+潮壳钩兵,12_Reef_Hook,3,03  Near legs,近侧步足,显示,24,19
+潮壳钩兵,12_Reef_Hook,4,04  Claw & belt,前螯与腰带,显示,24,18
+潮壳钩兵,12_Reef_Hook,5,05  Coral mask,珊瑚面具,显示,24,21
+潮壳钩兵,12_Reef_Hook,6,06  Brass hook,铜钩,显示,24,18
+旅人营地,B01_Camp,1,01  Rear stakes & bed,帐杆与铺盖,显示,8,1
+旅人营地,B01_Camp,2,02  Canvas shelter,帐篷,显示,8,1
+旅人营地,B01_Camp,3,03  Road ribbon,飘带,显示,8,8
+旅人营地,B01_Camp,4,04  Camp stores,营地物资,显示,8,1
+旅人营地,B01_Camp,5,05  Embers & tent lamp,篝火与帐灯,显示,8,8
+旅人营地,B01_Camp,6,06  Hearth stones,灶石与锅架,显示,8,1
+尖木栅墙,B02_Palisade,1,01  Sharpened cedar,尖木桩,显示,8,1
+尖木栅墙,B02_Palisade,2,02  Lashings & braces,绳结与斜撑,显示,8,1
+尖木栅墙,B02_Palisade,3,03  Outpost sign,守军旗帜,显示,8,1
+尖木栅墙,B02_Palisade,4,04  Thistles,野草,显示,8,1
+尖木栅墙,B02_Palisade,5,05  Ember torch,火把,显示,8,8
+石砌城墙,B03_Rampart,1,01  Coursed stone,石块墙面,显示,8,1
+石砌城墙,B03_Rampart,2,02  Battlements,城垛,显示,8,1
+石砌城墙,B03_Rampart,3,03  Royal banner,王室旗帜,显示,8,1
+石砌城墙,B03_Rampart,4,04  Ivy & rubble,藤蔓与碎石,显示,8,1
+石砌城墙,B03_Rampart,5,05  Sconces,火把,显示,8,8
+林哨箭塔,B04_Watchtower,1,01  Rear trusses,背面支架,显示,8,1
+林哨箭塔,B04_Watchtower,2,02  Stone footings,石基,显示,8,1
+林哨箭塔,B04_Watchtower,3,03  Frame & braces,梁柱与梯子,显示,8,1
+林哨箭塔,B04_Watchtower,4,Archer • optional,驻守弓手（可选）,隐藏,8,6
+林哨箭塔,B04_Watchtower,5,04  Parapet,护栏,显示,8,1
+林哨箭塔,B04_Watchtower,6,05  Sun standard,日徽旗,显示,8,1
+林哨箭塔,B04_Watchtower,7,06  Eaves & shutters,檐口,显示,8,1
+林哨箭塔,B04_Watchtower,8,07  Curved slate roof,青瓦屋顶,显示,8,1
+林哨箭塔,B04_Watchtower,9,08  Forked pennant,燕尾旗,显示,8,8
+林哨箭塔,B04_Watchtower,10,09  Moss & wildflowers,苔藓与野花,显示,8,1
+林哨箭塔,B04_Watchtower,11,10  Watch light,塔灯,显示,8,6
+弓箭铺,B05_Bowyer,1,01  Timber & lime,木架灰墙,显示,8,1
+弓箭铺,B05_Bowyer,2,02  Bowyer racks,挂弓与柜台,显示,8,1
+弓箭铺,B05_Bowyer,3,03  Slates & dormer,瓦顶与老虎窗,显示,8,1
+弓箭铺,B05_Bowyer,4,04  Striped awning,条纹遮棚,显示,8,1
+弓箭铺,B05_Bowyer,5,05  Arrows & target,箭筒与靶子,显示,8,1
+弓箭铺,B05_Bowyer,6,06  Sorrel & ivy,植物与藤蔓,显示,8,1
+弓箭铺,B05_Bowyer,7,07  Lantern,吊灯,显示,8,6
+弓箭铺,B05_Bowyer,8,08  Weather cock,箭形风向标,显示,8,3
+铁匠铺,B06_Smithy,1,01  Furnace smoke,烟雾,显示,8,8
+铁匠铺,B06_Smithy,2,02  Cottage frame,木架与工具,显示,8,1
+铁匠铺,B06_Smithy,3,03  Fired tiles,红瓦顶,显示,8,1
+铁匠铺,B06_Smithy,4,04  Forge chimney,烟囱与锻炉,显示,8,1
+铁匠铺,B06_Smithy,5,05  Live coals,炉火,显示,8,8
+铁匠铺,B06_Smithy,6,06  Hammer sign,锤形招牌,显示,8,1
+铁匠铺,B06_Smithy,7,07  Anvil & blades,铁砧与刀剑,显示,8,1
+铁匠铺,B06_Smithy,8,Smith • optional,工匠与火星（可选）,隐藏,8,8
+水车农庄,B07_Watermill_Farm,1,01  Cooking smoke,炊烟,显示,8,8
+水车农庄,B07_Watermill_Farm,2,02  Millrace & chimney,水槽与烟囱,显示,8,1
+水车农庄,B07_Watermill_Farm,3,03  Flowing water,水流,显示,8,8
+水车农庄,B07_Watermill_Farm,4,04  Farmhouse,农屋,显示,8,1
+水车农庄,B07_Watermill_Farm,5,05  Thatched roof,茅草屋顶,显示,8,1
+水车农庄,B07_Watermill_Farm,6,06  Grapevine & orchard,藤蔓与果园,显示,8,1
+水车农庄,B07_Watermill_Farm,7,07  Wheel,水轮,显示,8,8
+水车农庄,B07_Watermill_Farm,8,08  Axle & rails,轮轴与支架,显示,8,1
+水车农庄,B07_Watermill_Farm,9,09  Foam,水花,显示,8,8
+水车农庄,B07_Watermill_Farm,10,10  Wheat,麦穗,显示,8,8
+水车农庄,B07_Watermill_Farm,11,11  Fence & riverbank,栅栏与河岸,显示,8,1
+水车农庄,B07_Watermill_Farm,12,12  Door light,门灯,显示,8,5
+风车磨坊,B08_Windmill,1,01  Stone base,石基,显示,16,1
+风车磨坊,B08_Windmill,2,02  Limewashed mill,灰泥塔身,显示,16,1
+风车磨坊,B08_Windmill,3,03  Cap & finial,屋顶与顶饰,显示,16,1
+风车磨坊,B08_Windmill,4,04  Mill pennant,磨坊旗,显示,16,16
+风车磨坊,B08_Windmill,5,05  Balcony,阳台,显示,16,1
+风车磨坊,B08_Windmill,6,06  Wheat field,麦田,显示,16,16
+风车磨坊,B08_Windmill,7,07  Flour sacks,面粉袋,显示,16,1
+风车磨坊,B08_Windmill,8,08  Canvas sails,风帆,显示,16,16
+风车磨坊,B08_Windmill,9,09  Porch lantern,门廊灯,显示,16,9
+钟楼议事厅,B09_Guildhall,1,01  Roof wings,侧厅与屋顶,显示,8,1
+钟楼议事厅,B09_Guildhall,2,02  Timber gables,山墙,显示,8,1
+钟楼议事厅,B09_Guildhall,3,03  Belfry,钟楼,显示,8,1
+钟楼议事厅,B09_Guildhall,4,04  Tolling bell,铜钟,显示,8,8
+钟楼议事厅,B09_Guildhall,5,05  Astronomical dial,钟面,显示,8,1
+钟楼议事厅,B09_Guildhall,6,06  Entry & steps,大门与台阶,显示,8,1
+钟楼议事厅,B09_Guildhall,7,07  Banners,旗帜,显示,8,8
+钟楼议事厅,B09_Guildhall,8,08  Balcony planters,阳台花箱,显示,8,1
+钟楼议事厅,B09_Guildhall,9,09  Lamps,灯光,显示,8,7
+双塔王城,B10_Highwater_Keep,1,01  Spires,尖塔,显示,32,1
+双塔王城,B10_Highwater_Keep,2,02  Dawn banner,主旗,显示,32,32
+双塔王城,B10_Highwater_Keep,3,03  High hall,主厅,显示,32,1
+双塔王城,B10_Highwater_Keep,4,04  Curtain walls,外墙,显示,32,1
+双塔王城,B10_Highwater_Keep,5,05  Iron portcullis,铁闸,显示,22,14
+双塔王城,B10_Highwater_Keep,6,06  Clear gate arch,拱门,显示,32,1
+双塔王城,B10_Highwater_Keep,7,07  Gatehouse,门楼与徽章,显示,32,1
+双塔王城,B10_Highwater_Keep,8,08  Sea towers,两侧高塔,显示,32,1
+双塔王城,B10_Highwater_Keep,9,09  Turret pennants,塔旗,显示,32,32
+双塔王城,B10_Highwater_Keep,10,10  Ivy & stonecrop,院墙藤蔓,显示,32,1
+双塔王城,B10_Highwater_Keep,11,11  Gate fires,火把与吊灯,显示,32,32
+潮港船坞,B11_Shipyard,1,01  Wooden slip,船台,显示,8,1
+潮港船坞,B11_Shipyard,2,02  Treadwheel crane,起重机,显示,8,1
+潮港船坞,B11_Shipyard,3,03  Spars & stays,桅杆与索具,显示,8,1
+潮港船坞,B11_Shipyard,4,04  Wind-filled mainsail,鼓起的主帆,显示,8,6
+潮港船坞,B11_Shipyard,5,05  Yard & sail ties,横桁与帆索,显示,8,1
+潮港船坞,B11_Shipyard,6,06  Sea pennant,海旗,显示,8,8
+潮港船坞,B11_Shipyard,7,07  Riveted hull,船壳与盾牌,显示,8,1
+潮港船坞,B11_Shipyard,8,08  Front scaffolding,脚手架,显示,8,1
+潮港船坞,B11_Shipyard,9,09  Running lights,航灯,显示,8,6
+海岬灯塔,B12_Lighthouse,1,01  Keeper hut,守塔人小屋,显示,16,1
+海岬灯塔,B12_Lighthouse,2,02  Painted stone,彩绘塔身,显示,16,1
+海岬灯塔,B12_Lighthouse,3,03  Balcony & roof,阳台与屋顶,显示,16,1
+海岬灯塔,B12_Lighthouse,4,04  Beacon lens,扫光透镜,显示,16,16
+海岬灯塔,B12_Lighthouse,5,05  Glass & rail,窗格与栏杆,显示,16,1
+海岬灯塔,B12_Lighthouse,6,06  Warning pennant,信号旗,显示,16,16
+海岬灯塔,B12_Lighthouse,7,07  Coastal ivy,藤蔓,显示,16,1
+海岬灯塔,B12_Lighthouse,8,08  Double lamps,双灯,显示,16,13
+暮潮河岸,Twilight,1,01  Amber sky,暮色天空,显示,16,1
+暮潮河岸,Twilight,2,02  Stars,星光,显示,16,16
+暮潮河岸,Twilight,3,03  Sundisc,日轮,显示,16,1
+暮潮河岸,Twilight,4,04  High clouds,高云,显示,16,1
+暮潮河岸,Twilight,5,05  Coast range,远山,显示,16,1
+暮潮河岸,Twilight,6,06  Valley pines,山谷松林,显示,16,1
+暮潮河岸,Twilight,7,07  Village roofs,远村屋顶,显示,16,1
+暮潮河岸,Twilight,8,08  Dark pines,暗色松林,显示,16,1
+暮潮河岸,Twilight,9,09  Martins,飞燕,显示,16,1
+暮潮河岸,Twilight,10,10  Alder thickets,河谷林木,显示,16,1
+暮潮河岸,Twilight,11,11  Goldenwater bank,金色岸线,显示,16,1
+暮潮河岸,Twilight,12,12  Sail mill,风车磨坊,显示,16,16
+暮潮河岸,Twilight,13,13  Highwater Keep,双塔王城,显示,16,16
+暮潮河岸,Twilight,14,14  Hill orchard,果园与木栏,显示,16,1
+暮潮河岸,Twilight,15,15  Ground shadows,地面投影,显示,16,1
+暮潮河岸,Twilight,16,16  Harvester,麦田农夫,显示,16,13
+暮潮河岸,Twilight,17,17  The Dawn King,曙光国王,显示,16,16
+暮潮河岸,Twilight,18,18  The Tide Queen,潮汐女王,显示,16,16
+暮潮河岸,Twilight,19,19  Guard of the east,日徽骑士,显示,16,16
+暮潮河岸,Twilight,20,20  Treasury,王室司库,显示,16,10
+暮潮河岸,Twilight,21,21  Lamp bearer,提灯守夜人,显示,16,16
+暮潮河岸,Twilight,22,22  Archer,林地弓手,显示,16,12
+暮潮河岸,Twilight,23,23  Harbour guard,青旗枪兵,显示,16,11
+暮潮河岸,Twilight,24,24  Shore grasses,岸边草叶,显示,16,1
+暮潮河岸,Twilight,25,25  Alder arch,桤木树冠,显示,16,1
+暮潮河岸,Twilight,26,26  Porch lights,暖光,显示,16,16
+暮潮河岸,Twilight,27,27  Drift & fireflies,飘叶与萤火,显示,16,16
+暮潮河岸,Twilight,28,28  Ripples,水面倒影,显示,16,16
+暮潮河岸,Twilight,29,29  Reeds & lilies,芦苇与睡莲,显示,16,1

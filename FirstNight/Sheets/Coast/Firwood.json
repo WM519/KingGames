@@ -1,0 +1,179 @@
+{
+  "frames": [
+    {
+      "filename": "Firwood 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 232
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Firwood 1.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 0,
+        "w": 1280,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 232
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Firwood 2.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 232,
+        "w": 1280,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 232
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Firwood 3.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 232,
+        "w": 1280,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 232
+      },
+      "duration": 400
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Firwood.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2560,
+      "h": 464
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Day",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Dusk",
+        "from": 1,
+        "to": 1,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Night",
+        "from": 2,
+        "to": 2,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Dawn",
+        "from": 3,
+        "to": 3,
+        "direction": "forward",
+        "color": "#a8abceff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Still meadows",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#436854ff"
+      },
+      {
+        "name": "02  River hamlets",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "03  Pines",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#266c77ff"
+      },
+      {
+        "name": "04  Mist",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#7bc7adff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Firwood",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 1280,
+              "h": 232
+            },
+            "pivot": {
+              "x": 0,
+              "y": 232
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

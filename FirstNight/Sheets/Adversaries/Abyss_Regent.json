@@ -1,0 +1,1335 @@
+{
+  "frames": [
+    {
+      "filename": "Abyss_Regent 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 152
+    },
+    {
+      "filename": "Abyss_Regent 1.aseprite",
+      "frame": {
+        "x": 240,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 152
+    },
+    {
+      "filename": "Abyss_Regent 2.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 152
+    },
+    {
+      "filename": "Abyss_Regent 3.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 152
+    },
+    {
+      "filename": "Abyss_Regent 4.aseprite",
+      "frame": {
+        "x": 960,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 152
+    },
+    {
+      "filename": "Abyss_Regent 5.aseprite",
+      "frame": {
+        "x": 1200,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 152
+    },
+    {
+      "filename": "Abyss_Regent 6.aseprite",
+      "frame": {
+        "x": 1440,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 152
+    },
+    {
+      "filename": "Abyss_Regent 7.aseprite",
+      "frame": {
+        "x": 1680,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 152
+    },
+    {
+      "filename": "Abyss_Regent 8.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 132
+    },
+    {
+      "filename": "Abyss_Regent 9.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 208,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 132
+    },
+    {
+      "filename": "Abyss_Regent 10.aseprite",
+      "frame": {
+        "x": 240,
+        "y": 208,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 132
+    },
+    {
+      "filename": "Abyss_Regent 11.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 208,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 132
+    },
+    {
+      "filename": "Abyss_Regent 12.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 208,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 132
+    },
+    {
+      "filename": "Abyss_Regent 13.aseprite",
+      "frame": {
+        "x": 960,
+        "y": 208,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 132
+    },
+    {
+      "filename": "Abyss_Regent 14.aseprite",
+      "frame": {
+        "x": 1200,
+        "y": 208,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 132
+    },
+    {
+      "filename": "Abyss_Regent 15.aseprite",
+      "frame": {
+        "x": 1440,
+        "y": 208,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 132
+    },
+    {
+      "filename": "Abyss_Regent 16.aseprite",
+      "frame": {
+        "x": 1680,
+        "y": 208,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Abyss_Regent 17.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 208,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Abyss_Regent 18.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 416,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Abyss_Regent 19.aseprite",
+      "frame": {
+        "x": 240,
+        "y": 416,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Abyss_Regent 20.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 416,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Abyss_Regent 21.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 416,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Abyss_Regent 22.aseprite",
+      "frame": {
+        "x": 960,
+        "y": 416,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Abyss_Regent 23.aseprite",
+      "frame": {
+        "x": 1200,
+        "y": 416,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Abyss_Regent 24.aseprite",
+      "frame": {
+        "x": 1440,
+        "y": 416,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 125
+    },
+    {
+      "filename": "Abyss_Regent 25.aseprite",
+      "frame": {
+        "x": 1680,
+        "y": 416,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Abyss_Regent 26.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 416,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 27.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 624,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Abyss_Regent 28.aseprite",
+      "frame": {
+        "x": 240,
+        "y": 624,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 112
+    },
+    {
+      "filename": "Abyss_Regent 29.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 624,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 92
+    },
+    {
+      "filename": "Abyss_Regent 30.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 624,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Abyss_Regent 31.aseprite",
+      "frame": {
+        "x": 960,
+        "y": 624,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 134
+    },
+    {
+      "filename": "Abyss_Regent 32.aseprite",
+      "frame": {
+        "x": 1200,
+        "y": 624,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 152
+    },
+    {
+      "filename": "Abyss_Regent 33.aseprite",
+      "frame": {
+        "x": 1440,
+        "y": 624,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 216
+    },
+    {
+      "filename": "Abyss_Regent 34.aseprite",
+      "frame": {
+        "x": 1680,
+        "y": 624,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 147
+    },
+    {
+      "filename": "Abyss_Regent 35.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 624,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 147
+    },
+    {
+      "filename": "Abyss_Regent 36.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 832,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 147
+    },
+    {
+      "filename": "Abyss_Regent 37.aseprite",
+      "frame": {
+        "x": 240,
+        "y": 832,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 147
+    },
+    {
+      "filename": "Abyss_Regent 38.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 832,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 147
+    },
+    {
+      "filename": "Abyss_Regent 39.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 832,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 147
+    },
+    {
+      "filename": "Abyss_Regent 40.aseprite",
+      "frame": {
+        "x": 960,
+        "y": 832,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 147
+    },
+    {
+      "filename": "Abyss_Regent 41.aseprite",
+      "frame": {
+        "x": 1200,
+        "y": 832,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 147
+    },
+    {
+      "filename": "Abyss_Regent 42.aseprite",
+      "frame": {
+        "x": 1440,
+        "y": 832,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 43.aseprite",
+      "frame": {
+        "x": 1680,
+        "y": 832,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 44.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 832,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 45.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1040,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 46.aseprite",
+      "frame": {
+        "x": 240,
+        "y": 1040,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 47.aseprite",
+      "frame": {
+        "x": 480,
+        "y": 1040,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 48.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 1040,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 49.aseprite",
+      "frame": {
+        "x": 960,
+        "y": 1040,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 50.aseprite",
+      "frame": {
+        "x": 1200,
+        "y": 1040,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 51.aseprite",
+      "frame": {
+        "x": 1440,
+        "y": 1040,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 52.aseprite",
+      "frame": {
+        "x": 1680,
+        "y": 1040,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    },
+    {
+      "filename": "Abyss_Regent 53.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 1040,
+        "w": 240,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 208
+      },
+      "duration": 137
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Abyss_Regent.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2160,
+      "h": 1248
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Vigil",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Tidewalk",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Gather",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Slam",
+        "from": 24,
+        "to": 33,
+        "direction": "forward",
+        "color": "#a8abceff"
+      },
+      {
+        "name": "Shattered",
+        "from": 34,
+        "to": 41,
+        "direction": "forward",
+        "color": "#93a755ff"
+      },
+      {
+        "name": "Submerge",
+        "from": 42,
+        "to": 53,
+        "direction": "forward",
+        "color": "#e1a55eff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Distant stilts",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#3a5e76ff"
+      },
+      {
+        "name": "02  Banner fins",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#9d5477ff"
+      },
+      {
+        "name": "03  Coiled mantle",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      },
+      {
+        "name": "04  Nautilus armour",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#8386b2ff"
+      },
+      {
+        "name": "05  Drowned diadem",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "06  Spines and corals",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c27085ff"
+      },
+      {
+        "name": "07  Pillar legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "08  Pearl mask",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#dc8995ff"
+      },
+      {
+        "name": "09  Braided tendrils",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#7bc7adff"
+      },
+      {
+        "name": "10  Crusher",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c27085ff"
+      },
+      {
+        "name": "11  Tidal bolt and undertow",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Abyss_Regent",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 240,
+              "h": 208
+            },
+            "pivot": {
+              "x": 120,
+              "y": 204
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

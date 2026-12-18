@@ -1,0 +1,600 @@
+{
+  "frames": [
+    {
+      "filename": "Debris 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Debris 1.aseprite",
+      "frame": {
+        "x": 56,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Debris 2.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Debris 3.aseprite",
+      "frame": {
+        "x": 168,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Debris 4.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Debris 5.aseprite",
+      "frame": {
+        "x": 280,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Debris 6.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Debris 7.aseprite",
+      "frame": {
+        "x": 392,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Debris 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 48,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 9.aseprite",
+      "frame": {
+        "x": 56,
+        "y": 48,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 10.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 48,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 11.aseprite",
+      "frame": {
+        "x": 168,
+        "y": 48,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 12.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 48,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 13.aseprite",
+      "frame": {
+        "x": 280,
+        "y": 48,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 14.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 48,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 15.aseprite",
+      "frame": {
+        "x": 392,
+        "y": 48,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 96,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 17.aseprite",
+      "frame": {
+        "x": 56,
+        "y": 96,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 18.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 96,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 19.aseprite",
+      "frame": {
+        "x": 168,
+        "y": 96,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 20.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 96,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 21.aseprite",
+      "frame": {
+        "x": 280,
+        "y": 96,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 22.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 96,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Debris 23.aseprite",
+      "frame": {
+        "x": 392,
+        "y": 96,
+        "w": 56,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 48
+      },
+      "duration": 80
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Debris.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 448,
+      "h": 144
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Wood",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Stone",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Shell",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Outer debris",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#894336ff"
+      },
+      {
+        "name": "02  Inner chips",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#844637ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Debris",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 56,
+              "h": 48
+            },
+            "pivot": {
+              "x": 28,
+              "y": 28
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,931 @@
+{
+  "frames": [
+    {
+      "filename": "01_Dawn_King 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "01_Dawn_King 1.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "01_Dawn_King 2.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "01_Dawn_King 3.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "01_Dawn_King 4.aseprite",
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "01_Dawn_King 5.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "01_Dawn_King 6.aseprite",
+      "frame": {
+        "x": 672,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "01_Dawn_King 7.aseprite",
+      "frame": {
+        "x": 784,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 150
+    },
+    {
+      "filename": "01_Dawn_King 8.aseprite",
+      "frame": {
+        "x": 896,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "01_Dawn_King 9.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "01_Dawn_King 10.aseprite",
+      "frame": {
+        "x": 1120,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "01_Dawn_King 11.aseprite",
+      "frame": {
+        "x": 1232,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "01_Dawn_King 12.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "01_Dawn_King 13.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "01_Dawn_King 14.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "01_Dawn_King 15.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 110
+    },
+    {
+      "filename": "01_Dawn_King 16.aseprite",
+      "frame": {
+        "x": 448,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "01_Dawn_King 17.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "01_Dawn_King 18.aseprite",
+      "frame": {
+        "x": 672,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "01_Dawn_King 19.aseprite",
+      "frame": {
+        "x": 784,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "01_Dawn_King 20.aseprite",
+      "frame": {
+        "x": 896,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "01_Dawn_King 21.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "01_Dawn_King 22.aseprite",
+      "frame": {
+        "x": 1120,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "01_Dawn_King 23.aseprite",
+      "frame": {
+        "x": 1232,
+        "y": 88,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "01_Dawn_King 24.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 105
+    },
+    {
+      "filename": "01_Dawn_King 25.aseprite",
+      "frame": {
+        "x": 112,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 90
+    },
+    {
+      "filename": "01_Dawn_King 26.aseprite",
+      "frame": {
+        "x": 224,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 90
+    },
+    {
+      "filename": "01_Dawn_King 27.aseprite",
+      "frame": {
+        "x": 336,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 100
+    },
+    {
+      "filename": "01_Dawn_King 28.aseprite",
+      "frame": {
+        "x": 448,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 80
+    },
+    {
+      "filename": "01_Dawn_King 29.aseprite",
+      "frame": {
+        "x": 560,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 75
+    },
+    {
+      "filename": "01_Dawn_King 30.aseprite",
+      "frame": {
+        "x": 672,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 80
+    },
+    {
+      "filename": "01_Dawn_King 31.aseprite",
+      "frame": {
+        "x": 784,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "01_Dawn_King 32.aseprite",
+      "frame": {
+        "x": 896,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 90
+    },
+    {
+      "filename": "01_Dawn_King 33.aseprite",
+      "frame": {
+        "x": 1008,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 85
+    },
+    {
+      "filename": "01_Dawn_King 34.aseprite",
+      "frame": {
+        "x": 1120,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 80
+    },
+    {
+      "filename": "01_Dawn_King 35.aseprite",
+      "frame": {
+        "x": 1232,
+        "y": 176,
+        "w": 112,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 88
+      },
+      "duration": 90
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "01_Dawn_King.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1344,
+      "h": 264
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Walk",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Gallop",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Give",
+        "from": 24,
+        "to": 35,
+        "direction": "forward",
+        "color": "#a8abceff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Far legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#414664ff"
+      },
+      {
+        "name": "02  Tail & wisps",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#414664ff"
+      },
+      {
+        "name": "03  Near legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#414664ff"
+      },
+      {
+        "name": "04  Midnight mare",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      },
+      {
+        "name": "05  Head & forelock",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      },
+      {
+        "name": "06  Saddle & reins",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a75a3eff"
+      },
+      {
+        "name": "07  Mantle",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#b43346ff"
+      },
+      {
+        "name": "08  Rider & boots",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "09  Face & hair",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e99861ff"
+      },
+      {
+        "name": "10  Crown",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "11  Offering hand",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e99861ff"
+      },
+      {
+        "name": "12  Coin",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "01_Dawn_King",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 112,
+              "h": 88
+            },
+            "pivot": {
+              "x": 56,
+              "y": 84
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

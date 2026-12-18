@@ -1,0 +1,293 @@
+{
+  "frames": [
+    {
+      "filename": "First_Watch 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 864,
+        "h": 486
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 864,
+        "h": 486
+      },
+      "sourceSize": {
+        "w": 864,
+        "h": 486
+      },
+      "duration": 900
+    },
+    {
+      "filename": "First_Watch 1.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 864,
+        "h": 486
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 864,
+        "h": 486
+      },
+      "sourceSize": {
+        "w": 864,
+        "h": 486
+      },
+      "duration": 900
+    },
+    {
+      "filename": "First_Watch 2.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 486,
+        "w": 864,
+        "h": 486
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 864,
+        "h": 486
+      },
+      "sourceSize": {
+        "w": 864,
+        "h": 486
+      },
+      "duration": 900
+    },
+    {
+      "filename": "First_Watch 3.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 486,
+        "w": 864,
+        "h": 486
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 864,
+        "h": 486
+      },
+      "sourceSize": {
+        "w": 864,
+        "h": 486
+      },
+      "duration": 900
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "First_Watch.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1728,
+      "h": 972
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Day",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Dusk",
+        "from": 1,
+        "to": 1,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Night",
+        "from": 2,
+        "to": 2,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Dawn",
+        "from": 3,
+        "to": 3,
+        "direction": "forward",
+        "color": "#a8abceff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Sky",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a8abceff"
+      },
+      {
+        "name": "02  Sun and moon",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "03  Sail clouds",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e4d1bcff"
+      },
+      {
+        "name": "04  Headlands",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#8386b2ff"
+      },
+      {
+        "name": "05  Woodland",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "06  Grove",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#266c77ff"
+      },
+      {
+        "name": "07  Trees",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "08  Bank",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#cd9052ff"
+      },
+      {
+        "name": "09  Highwater Keep",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#b49784ff"
+      },
+      {
+        "name": "10  Bell",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "11  West lantern",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "12  Palisade",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a75a3eff"
+      },
+      {
+        "name": "13  Plants",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#93a755ff"
+      },
+      {
+        "name": "14  Contact shadows",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#22223aff"
+      },
+      {
+        "name": "15  Dawn King",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ed6648ff"
+      },
+      {
+        "name": "16  Tide Queen",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "17  Archer",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "18  Builder",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "19  Reef hooks",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#dc8995ff"
+      },
+      {
+        "name": "20  Loot",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffed90ff"
+      },
+      {
+        "name": "21  Window glow",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d9862cff"
+      },
+      {
+        "name": "22  Running water",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "23  Foreground",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#266c77ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "First_Watch",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 864,
+              "h": 486
+            },
+            "pivot": {
+              "x": 432,
+              "y": 370
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

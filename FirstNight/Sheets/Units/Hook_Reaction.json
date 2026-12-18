@@ -1,0 +1,447 @@
+{
+  "frames": [
+    {
+      "filename": "Hook_Reaction 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 55
+    },
+    {
+      "filename": "Hook_Reaction 1.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 60
+    },
+    {
+      "filename": "Hook_Reaction 2.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 55
+    },
+    {
+      "filename": "Hook_Reaction 3.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 65
+    },
+    {
+      "filename": "Hook_Reaction 4.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Hook_Reaction 5.aseprite",
+      "frame": {
+        "x": 440,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hook_Reaction 6.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 60
+    },
+    {
+      "filename": "Hook_Reaction 7.aseprite",
+      "frame": {
+        "x": 616,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 70
+    },
+    {
+      "filename": "Hook_Reaction 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 65
+    },
+    {
+      "filename": "Hook_Reaction 9.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 70
+    },
+    {
+      "filename": "Hook_Reaction 10.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hook_Reaction 11.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hook_Reaction 12.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hook_Reaction 13.aseprite",
+      "frame": {
+        "x": 440,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hook_Reaction 14.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 75
+    },
+    {
+      "filename": "Hook_Reaction 15.aseprite",
+      "frame": {
+        "x": 616,
+        "y": 60,
+        "w": 88,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 60
+      },
+      "duration": 80
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Hook_Reaction.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 704,
+      "h": 120
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Hurt",
+        "from": 0,
+        "to": 5,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Withdraw",
+        "from": 6,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Far legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#205163ff"
+      },
+      {
+        "name": "02  Carapace",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#8386b2ff"
+      },
+      {
+        "name": "03  Near legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#266c77ff"
+      },
+      {
+        "name": "04  Belt and claw",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      },
+      {
+        "name": "05  Recoiling mask",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "06  Hook",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "07  Shards",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#dc8995ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Hook_Reaction",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 88,
+              "h": 60
+            },
+            "pivot": {
+              "x": 44,
+              "y": 56
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

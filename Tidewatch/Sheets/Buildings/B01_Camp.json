@@ -1,0 +1,258 @@
+{
+  "frames": [
+    {
+      "filename": "B01_Camp 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 112
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B01_Camp 1.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 112
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B01_Camp 2.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 112
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B01_Camp 3.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 112
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B01_Camp 4.aseprite",
+      "frame": {
+        "x": 704,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 112
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B01_Camp 5.aseprite",
+      "frame": {
+        "x": 880,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 112
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B01_Camp 6.aseprite",
+      "frame": {
+        "x": 1056,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 112
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B01_Camp 7.aseprite",
+      "frame": {
+        "x": 1232,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 112
+      },
+      "duration": 150
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "B01_Camp.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1408,
+      "h": 112
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Loop",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Rear stakes & bed",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#844637ff"
+      },
+      {
+        "name": "02  Canvas shelter",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#cd9052ff"
+      },
+      {
+        "name": "03  Road ribbon",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "04  Camp stores",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "05  Embers & tent lamp",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "06  Hearth stones",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#74616bff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "B01_Camp",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 176,
+              "h": 112
+            },
+            "pivot": {
+              "x": 88,
+              "y": 108
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

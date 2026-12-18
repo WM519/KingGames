@@ -1,0 +1,870 @@
+{
+  "frames": [
+    {
+      "filename": "Inlet 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 1.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 2.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 3.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 4.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 5.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 6.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 96,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 7.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 96,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 8.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 96,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 9.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 96,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 10.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 96,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 11.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 96,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 12.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 13.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 192,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 14.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 192,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 15.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 192,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 16.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 192,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 17.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 192,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 18.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 288,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 19.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 288,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 20.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 288,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 21.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 288,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 22.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 288,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 23.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 288,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 24.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 384,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 25.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 384,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 26.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 384,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 27.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 384,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 28.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 384,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 29.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 384,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 30.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 480,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 31.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 480,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 32.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 480,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 33.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 480,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 34.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 480,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Inlet 35.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 480,
+        "w": 256,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 96
+      },
+      "duration": 115
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Inlet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1536,
+      "h": 576
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Day",
+        "from": 0,
+        "to": 11,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Dusk",
+        "from": 12,
+        "to": 23,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Night",
+        "from": 24,
+        "to": 35,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Water depth",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "02  Small waves",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "03  Reflected light",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Inlet",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 256,
+              "h": 96
+            },
+            "pivot": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

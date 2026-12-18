@@ -1,0 +1,464 @@
+{
+  "frames": [
+    {
+      "filename": "Fox_Shrine 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Fox_Shrine 1.aseprite",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 126
+    },
+    {
+      "filename": "Fox_Shrine 2.aseprite",
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 126
+    },
+    {
+      "filename": "Fox_Shrine 3.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 126
+    },
+    {
+      "filename": "Fox_Shrine 4.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 126
+    },
+    {
+      "filename": "Fox_Shrine 5.aseprite",
+      "frame": {
+        "x": 960,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 126
+    },
+    {
+      "filename": "Fox_Shrine 6.aseprite",
+      "frame": {
+        "x": 1152,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 126
+    },
+    {
+      "filename": "Fox_Shrine 7.aseprite",
+      "frame": {
+        "x": 1344,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 126
+    },
+    {
+      "filename": "Fox_Shrine 8.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 126
+    },
+    {
+      "filename": "Fox_Shrine 9.aseprite",
+      "frame": {
+        "x": 1728,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Fox_Shrine 10.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Fox_Shrine 11.aseprite",
+      "frame": {
+        "x": 2112,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Fox_Shrine 12.aseprite",
+      "frame": {
+        "x": 2304,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Fox_Shrine 13.aseprite",
+      "frame": {
+        "x": 2496,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Fox_Shrine 14.aseprite",
+      "frame": {
+        "x": 2688,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Fox_Shrine 15.aseprite",
+      "frame": {
+        "x": 2880,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 136
+    },
+    {
+      "filename": "Fox_Shrine 16.aseprite",
+      "frame": {
+        "x": 3072,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "duration": 136
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Fox_Shrine.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 3264,
+      "h": 176
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Dormant",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Offering",
+        "from": 1,
+        "to": 8,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Awake",
+        "from": 9,
+        "to": 16,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Stepped dais",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#b49784ff"
+      },
+      {
+        "name": "02  Shrine back",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "03  Stone fox mask",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#59929aff"
+      },
+      {
+        "name": "04  Totem and offerings",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "05  Climbing vines",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#93a755ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Fox_Shrine",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 176
+            },
+            "pivot": {
+              "x": 96,
+              "y": 172
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

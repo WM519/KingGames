@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>暮潮王国 · 像素图鉴</title>
+<meta name="theme-color" content="#121426">
+<link rel="icon" type="image/png" href="@@CREST@@">
+<style>
+:root{color-scheme:dark;--night:#121426;--deck:#1c1d34;--tile:#252740;--line:#363953;--ink:#f9edd7;--gold:#ffce82;--soft:#b0aec8;--cool:#98d7c0;--serif:"STZhongsong","Songti SC","Noto Serif CJK SC",serif;--text:"Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif;--code:Consolas,"SFMono-Regular",monospace}
+*{box-sizing:border-box}
+body{background:var(--night);margin:0;font:15px/1.5 var(--text);color:var(--ink)}
+button,select,a{font:inherit;color:inherit}
+button,select{cursor:pointer;border:0;background:none;padding:0}
+button:disabled{opacity:.4;cursor:default}
+button,a,select{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--cool);outline-offset:3px}
+a{text-decoration:none}
+a:hover,button:hover{color:var(--gold)}
+button,select,.assetLink{transition:color .12s,background-color .12s,border-color .12s}
+svg{flex:none;vertical-align:middle;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none;stroke:currentColor;width:19px;height:19px}
+img,canvas{image-rendering:pixelated}
+[hidden]{display:none!important}
+h1,h2,p{margin:0}
+header{border-bottom:1px solid var(--line);background:#16172c}
+.header,.shell,footer{width:calc(100% - 76px);max-width:1520px;margin:auto}
+.header{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:16px}
+.brand{display:flex;gap:14px;align-items:center;white-space:nowrap}
+.brand img{width:38px;height:46px}
+.brand b{display:block;color:var(--ink);font:25px/1.18 var(--serif);letter-spacing:3px}
+.brand small{display:block;font:11px/1.4 var(--code);letter-spacing:3.6px;color:var(--gold);margin-top:5px}
+.tabs{display:flex;align-self:stretch;gap:clamp(20px,3.6vw,60px)}
+.tabs button{font-weight:600;font-size:16px;letter-spacing:1.5px;display:flex;align-items:center;gap:9px;color:var(--soft);position:relative;padding:0 6px}
+.tabs button.active,.tabs button:hover{color:var(--gold)}
+.tabs button.active:after{content:"";position:absolute;bottom:-1px;left:2px;right:2px;height:3px;background:currentColor}
+.tabs span{font:13px var(--code);letter-spacing:.5px;color:inherit;opacity:.8}
+#poster{display:flex;gap:9px;align-items:center;color:var(--soft);font-size:14px}
+#poster:hover{color:var(--gold)}
+.shell{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,31vw,478px);gap:clamp(18px,2vw,34px);margin-top:28px}
+.workspace{min-width:0}
+.stagewrap{border:1px solid #51465c;background:#16182a;position:relative}
+.stage{position:relative;width:100%;height:clamp(360px,48vh,565px);isolation:isolate;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.stage[data-bg="bank"]{background:#272541 url("@@BACK@@") no-repeat 70% bottom;background-size:cover;image-rendering:pixelated}
+.stage[data-bg="dark"]{background:#18192b}
+.stage[data-bg="chalk"]{background:#e4d6ba}
+.stage[data-bg="grid"]{background-color:#44445a;background-image:conic-gradient(#53536d 25%,#0000 0 50%,#53536d 0 75%,#0000 0);background-size:24px 24px}
+#holder{min-height:100%;min-width:100%;width:max-content;height:max-content;display:flex;justify-content:center;align-items:center}
+#art{display:block;position:relative;isolation:isolate;flex-shrink:0}
+#sprite{display:block;width:100%;height:100%;position:relative;z-index:1}
+.stage[data-bg="bank"] #holder{align-items:end}
+.stage[data-bg="bank"] #art:before{content:"";position:absolute;bottom:var(--offset);width:66%;left:17%;height:9px;background:#2b1e3e80;box-shadow:0 0 0 2px #34203e55;clip-path:polygon(8% 0,90% 0,90% 24%,100% 24%,100% 73%,80% 73%,80% 100%,14% 100%,14% 77%,0 77%,0 18%,8% 18%)}
+#axis{position:absolute;left:0;right:0;top:var(--base);height:1px;background:#9affdb;box-shadow:0 1px #173846;z-index:2;pointer-events:none}
+#axis:after{content:"";position:absolute;left:50%;height:13px;width:13px;top:0;transform:translate(-50%,-50%);border:2px solid #a3ffdf;box-shadow:0 0 0 1px #142636;border-radius:100%}
+#axis:before{content:"";position:absolute;width:1px;height:30px;background:#9affdb;left:50%;top:-15px}
+.viewtools,.group,.angle{display:flex;align-items:center}
+.viewtools{justify-content:space-between;background:var(--deck);padding:9px 14px;gap:14px;border-top:1px solid #57465c}
+.group{gap:12px}.angle{gap:4px}
+.bg{width:27px;height:24px;padding:2px;border:1px solid transparent;border-radius:5px}
+.bg i{display:block;height:100%;width:100%;border-radius:2px;border:1px solid #ffffff30}
+.bg.active{border-color:var(--gold)}
+#bank i{background:linear-gradient(#59457f,#e8797a 66%,#ffcc72 72%,#553653 85%)}
+#grid i{background:repeating-conic-gradient(#686682 0% 25%,#3d3d55 0% 50%) 50% / 12px 12px}
+#chalk i{background:#e4d6ba}#dark i{background:#121426}
+.tool{width:31px;height:30px;display:inline-flex;align-items:center;justify-content:center;border-radius:5px;color:var(--soft)}
+.tool.chosen{color:var(--gold);background:#4d3840}
+.tool:hover{background-color:#393951}
+.tool svg{width:18px;height:18px}
+.pivot{font:13px var(--code);color:var(--cool)}
+select{color:var(--soft);font-size:13px;border:1px solid #474960;padding:4px 6px;border-radius:5px;background:var(--deck)}
+select:hover{color:var(--gold)}
+#zoom{min-width:82px}
+.identity{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px}
+.nameLine{display:flex;align-items:center;gap:14px;flex-flow:row wrap}
+#name{font:30px/1.45 var(--serif);letter-spacing:2px;color:var(--ink)}
+#facts{font-size:13px;color:var(--soft);letter-spacing:.4px;white-space:nowrap}
+.taglist{display:flex;gap:6px;flex-wrap:wrap}
+.taglist button{color:var(--soft);padding:5px 14px;background:var(--tile);border-radius:5px;font-size:14px}
+.taglist button.active{color:#271c2c;background:var(--gold);font-weight:600}
+.taglist button:not(.active):hover{background:#383a58;color:var(--ink)}
+.playbar{display:flex;align-items:center;min-width:0;gap:9px;margin:14px 0;border-bottom:1px solid var(--line);padding-bottom:16px}
+.playbar .tool{flex:0 0 31px}
+#toggle{color:var(--ink);width:37px;height:37px;background:#303451;border-radius:50%;flex:0 0 37px;display:grid;place-items:center}
+#toggle:hover{color:var(--gold)}
+#toggle svg{width:18px;height:18px}
+#film{min-width:0;display:flex;gap:4px;align-items:stretch;flex:1;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#5f5571 var(--deck);padding:3px}
+.frame{border:1px solid #40415e;min-width:34px;min-height:46px;max-width:92px;flex:1 0 0%;display:flex;align-items:center;justify-content:center;background:#282a43;position:relative;border-radius:3px;overflow:hidden}
+.frame:hover{background:#3e3d5c}
+.frame.on{border-color:var(--gold);background:#51404a}
+.frame.on:after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--gold)}
+.frame canvas{position:absolute;max-width:96%;max-height:92%;object-fit:contain}
+#counter{display:flex;flex-direction:column;gap:2px;flex-shrink:0;font:14px var(--code);width:55px;align-items:center;color:var(--ink);font-variant-numeric:tabular-nums}
+#ms{font-size:11px;color:var(--soft)}
+#desc{color:#bfbdd2;font-size:14px;line-height:1.7;min-height:24px}
+.exports{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:15px}
+.exports .assetLink{line-height:1.4;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#22243c;border:1px solid #40435b;border-radius:6px;padding:9px 14px;font-size:13px;color:#d1d2df;white-space:nowrap}
+.exports .assetLink:hover{background:#31344d;color:var(--gold)}
+.exports .primary{background:#95d3ba;border-color:#95d3ba;color:#142132;font-weight:bold}
+.exports .primary:hover{background:#b1e8d2;color:#142132}
+.exports svg{width:16px;height:16px}
+#library{align-self:start;min-width:0}
+.listinfo{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:2px 0 16px}
+.listinfo h2{font:21px/1.3 var(--serif);letter-spacing:2px}
+.listinfo span{font:13px var(--text);color:var(--soft)}
+#collection{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.entry{display:flex;gap:9px;align-items:center;background:#202138;min-height:clamp(74px,10.7vh,110px);padding:8px 11px;border:1px solid #34364e;border-radius:7px;text-align:left;min-width:0;color:var(--ink)}
+.entry:hover{background:#2c2c48;border-color:#69617a}
+.entry.active{background:#393044;border-color:#f4bd75;color:var(--gold);box-shadow:inset 0 0 0 1px #f4bd7555}
+.entry .thumb{display:grid;place-items:center;width:42%;height:clamp(57px,8.3vh,86px);position:relative;flex:none}
+.thumb img{position:absolute;object-fit:contain;width:100%;height:100%}
+.entry strong{display:block;font-size:clamp(13px,1.06vw,16px);font-weight:500;white-space:nowrap}
+.entry small{display:block;font:12px var(--code);color:var(--soft);letter-spacing:.4px;white-space:nowrap;margin-top:5px}
+.entry.active small{color:#e6b58c}
+.scene .stage{height:auto;aspect-ratio:2}
+.scene .stage #holder{height:100%}
+.scene .stagewrap{background:#1a1931}
+.scene .identity{margin-top:17px}
+.scene .angle,.scene .viewtools,.scene #library{display:none}
+.shell.scene{grid-template-columns:minmax(0,1fr);max-width:1180px}
+#load{position:absolute;inset:0;display:grid;place-items:center;background:#262644aa;color:var(--ink)}
+footer{display:flex;justify-content:space-between;align-items:center;gap:22px;color:var(--soft);font-size:12px;margin-top:26px;margin-bottom:22px;padding-top:16px;border-top:1px solid var(--line)}
+kbd{font:12px/1.6 var(--code);padding:1px 5px;color:var(--ink);border:1px solid var(--line);background:var(--deck);border-radius:4px}
+@media(min-width:1700px){.stage{height:520px}.entry .thumb{height:85px}}
+@media(max-width:1200px){.header,.shell,footer{width:calc(100% - 48px)}.entry{padding:6px;gap:7px}.shell{grid-template-columns:minmax(0,1fr) 336px}.exports .assetLink{font-size:12px;padding:8px 11px}.playbar{gap:4px}#collection{gap:8px}.group{gap:8px}}
+@media(max-width:1000px){.header,.shell,footer{width:calc(100% - 38px)}.shell{grid-template-columns:100%;margin-top:20px;gap:28px}.stage{height:clamp(320px,48vh,490px)}.listinfo{border-top:1px solid var(--line);padding-top:18px}#collection{grid-template-columns:repeat(4,minmax(0,1fr))}.entry{min-height:82px}.entry strong{font-size:14px}.entry .thumb{height:68px}.tabs{gap:18px}.brand{gap:10px}#poster{font-size:13px}.header{min-height:74px}}
+@media(max-width:720px){.header{display:grid;grid-template-columns:1fr auto;gap:0;padding-top:13px}.brand b{font-size:21px}.brand img{width:30px;height:36px}.brand small{font-size:10px;margin-top:3px;letter-spacing:2.8px}.tabs{grid-row:2;grid-column:1/-1;justify-content:space-around;margin-top:9px}.tabs button{font-size:15px;min-height:43px}.header,.shell,footer{width:calc(100% - 26px)}.shell{margin-top:14px;gap:22px}.stage{height:clamp(258px,72vw,360px)}.stage[data-bg="bank"]{background-position:52% bottom}.entry strong{font-size:13px}#collection{grid-template-columns:repeat(3,minmax(0,1fr))}.entry{display:flex;flex-direction:column;gap:4px;padding:10px 3px 9px;text-align:center;min-height:112px}.entry .thumb{width:85%;height:66px}.entry small{display:none}#name{font-size:25px}.nameLine{gap:10px}#facts{font-size:12px}.taglist{flex-wrap:wrap;gap:5px}.taglist button{padding:5px 14px}.identity{margin-top:15px;gap:8px}.viewtools{padding:7px 9px;gap:4px}.group{gap:6px}.pivot{display:none}.playbar{display:grid;grid-template-columns:40px 36px 36px 1fr 56px 66px;gap:6px;padding-bottom:12px;margin:9px 0}.playbar #film{grid-row:1;grid-column:1/-1;padding:2px 0;gap:3px}.frame{min-width:31px;min-height:42px}.playbar #counter{grid-row:2;grid-column:5}#speed{grid-row:2;grid-column:6}.exports{gap:7px}.exports .assetLink{padding:8px 10px}#desc{font-size:13px}footer{flex-wrap:wrap;justify-content:center;gap:8px;text-align:center}.keys{display:none}}
+@media(max-width:380px){.group{gap:2px}.entry strong{font-size:12px}#facts{font-size:11px}.viewtools{padding:6px}.playbar{gap:3px}.bg{width:25px}#zoom{min-width:71px}.taglist button{padding:5px 10px}}
+@media(prefers-reduced-motion:reduce){*,*:after,*:before{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+ <symbol id="picture" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-4 3 2 4-5 5 6"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="frames" viewBox="0 0 24 24"><rect x="4" y="7" width="14" height="14" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v12M4 14h14m-7-7v14"/></symbol>
+ <symbol id="mirror" viewBox="0 0 24 24"><path d="M2 18h6V6zm20 0h-6V6zM12 3v3m0 4v4m0 4v3"/></symbol>
+ <symbol id="pivot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v6m0 8v6M2 12h6m8 0h6"/><circle cx="12" cy="12" r="1"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5 4h5v16H5zM14 4h5v16h-5z"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l12-8Z"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M6 5v14m12-13-8 6 8 6Z"/></symbol>
+ <symbol id="forward" viewBox="0 0 24 24"><path d="M18 5v14M6 6l8 6-8 6Z"/></symbol>
+ <symbol id="layers" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 4 9 5 9-5M3 16l9 5 9-5"/></symbol>
+</svg>
+<header>
+ <div class="header">
+  <div class="brand"><img alt="" src="@@CREST@@"><div><b>暮潮王国</b><small>TIDEWATCH</small></div></div>
+  <nav class="tabs" aria-label="素材类别">
+   <button data-group="Characters">人物<span>12</span></button>
+   <button data-group="Buildings">建筑<span>12</span></button>
+   <button data-group="Scene">场景</button>
+  </nav>
+  <a id="poster" target="_blank" href="Preview/Characters.png"><svg><use href="#picture"/></svg><span>查看总览图</span></a>
+ </div>
+</header>
+<main class="shell">
+ <section class="workspace" aria-label="动画查看器">
+  <div class="stagewrap">
+   <div class="stage" id="stage" data-bg="bank">
+    <div id="holder"><div id="art">
+     <canvas id="sprite" role="img" aria-label="像素动画"></canvas>
+     <div id="axis" hidden></div>
+    </div></div>
+   </div>
+   <div class="viewtools">
+    <div class="group" aria-label="背景">
+     <button class="bg active" id="bank" title="暮色河岸" aria-label="暮色河岸"><i></i></button>
+     <button class="bg" id="grid" title="透明网格" aria-label="透明网格"><i></i></button>
+     <button class="bg" id="chalk" title="浅色底" aria-label="浅色底"><i></i></button>
+     <button class="bg" id="dark" title="深色底" aria-label="深色底"><i></i></button>
+    </div>
+    <div class="group">
+     <span id="xy" class="pivot" hidden></span>
+     <button class="tool" id="anchor" title="显示定位点" aria-label="显示定位点" aria-pressed="false"><svg><use href="#pivot"/></svg></button>
+     <button class="tool" id="flip" title="水平翻转" aria-label="水平翻转" aria-pressed="false"><svg><use href="#mirror"/></svg></button>
+     <select id="zoom" aria-label="缩放" title="缩放"><option value="0">自适应</option><option value="1">1× 原图</option><option value="2">2×</option><option value="3">3×</option><option value="4">4×</option><option value="6">6×</option><option value="8">8×</option></select>
+    </div>
+   </div>
+   <div id="load" role="status" hidden>正在加载画布…</div>
+  </div>
+  <div class="identity">
+   <div class="nameLine"><h1 id="name"></h1><span id="facts"></span></div>
+   <div class="taglist" id="moves" aria-label="动作"></div>
+  </div>
+  <div class="playbar">
+   <button id="toggle" aria-label="暂停" title="暂停"><svg><use href="#pause"/></svg></button>
+   <button id="prev" class="tool" title="上一帧" aria-label="上一帧"><svg><use href="#back"/></svg></button>
+   <div id="film" aria-label="逐帧预览"></div>
+   <button id="next" class="tool" title="下一帧" aria-label="下一帧"><svg><use href="#forward"/></svg></button>
+   <span id="counter"><span id="position"></span><span id="ms"></span></span>
+   <select id="speed" title="播放速度" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+  </div>
+  <p id="desc"></p>
+  <div class="exports">
+   <a id="source" class="assetLink primary" download><svg><use href="#layers"/></svg>Aseprite 源文件</a>
+   <button class="assetLink" id="frameout"><svg><use href="#down"/></svg>单帧 PNG</button>
+   <button class="assetLink" id="stripout"><svg><use href="#down"/></svg>动作条 PNG</button>
+   <a class="assetLink" id="atlas" download><svg><use href="#frames"/></svg>整套图集</a>
+   <a class="assetLink" id="json" download>JSON</a>
+   <a class="assetLink" id="motion" href="Preview/Twilight.gif" download hidden><svg><use href="#down"/></svg>场景 GIF</a>
+  </div>
+ </section>
+ <aside id="library">
+  <div class="listinfo"><h2 id="shelf">人物名册</h2><span id="total"></span></div>
+  <div id="collection" aria-label="选择素材"></div>
+ </aside>
+</main>
+<footer><span>暮潮王国　·　原创像素素材　/　Aseprite 1.3</span><span class="keys"><kbd>←</kbd> <kbd>→</kbd> 逐帧查看　·　点击帧图暂停</span></footer>
+<noscript>请在浏览器里启用 JavaScript，或直接打开 Preview 目录里的 PNG 与 GIF。</noscript>
+<script>
+'use strict';
+const assets=@@DATA@@;
+const $=s=>document.getElementById(s);
+const all=s=>[...document.querySelectorAll(s)];
+const stage=$('stage'),art=$('art'),sprite=$('sprite'),film=$('film');
+const work=document.querySelector('main');
+const short=(val,max)=>String(val).padStart(String(max).length,'0');
+const lastPick={Characters:'01',Buildings:'B10',Scene:'Dusk'};
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let group='',rec=null,anim=null,texture=null,frame=0,playing=!reduced.matches;
+let background='bank',mirrored=false,showAxis=false,last=0,elapsed=0,loadSerial=0;
+const scene=()=>group==='Scene';
+function mark(el,on){el.classList.toggle('active',on);el.setAttribute('aria-pressed',String(on))}
+function indexGroup(){
+ $('library').hidden=scene(); work.classList.toggle('scene',scene());
+ for(const el of all('[data-group]'))mark(el,el.dataset.group===group);
+ $('poster').href='Preview/'+(scene()?'Twilight':group)+'.png';
+ $('poster').lastElementChild.textContent=scene()?'查看大图':'查看总览图';
+ $('shelf').textContent=group==='Characters'?'人物名册':'建筑图录';
+ const box=$('collection'); box.replaceChildren();
+ if(scene())return;
+ const items=assets.filter(a=>a.group===group);
+ $('total').textContent=items.length+(group==='Characters'?' 位':' 座')+' · '+items.reduce((n,a)=>n+a.n,0)+' 帧';
+ for(const item of items){
+  const b=document.createElement('button'); b.type='button';b.className='entry';b.dataset.id=item.code;
+  b.innerHTML='<span class="thumb"><img alt="" src="'+item.thumb+'"></span><span><strong>'+item.title+'</strong><small>'+item.w+' × '+item.h+'</small></span>';
+  b.addEventListener('click',()=>{choose(item); if(innerWidth<=1000)work.scrollIntoView({block:'start',behavior:reduced.matches?'instant':'smooth'})});
+  box.append(b);
+ }
+}
+function setPlaying(on){
+ playing=on;
+ $('toggle').firstElementChild.firstElementChild.setAttribute('href',on?'#pause':'#play');
+ $('toggle').title=on?'暂停':'播放';
+ $('toggle').setAttribute('aria-label',$('toggle').title);
+ last=0;
+}
+function size(reset=true){
+ if(!rec)return;
+ const w=stage.clientWidth,h=stage.clientHeight;
+ const scenic=scene();
+ const scale=Number($('zoom').value);
+ const fit=scenic?Math.min(w/rec.w,h/rec.h):Math.min((w-12)/rec.w,(h-6)/rec.h);
+ const mag=scenic?fit:(scale || (fit<1?fit:Math.floor(fit)));
+ const cw=Math.max(1,Math.floor(rec.w*mag)),ch=Math.max(1,Math.floor(rec.h*mag));
+ art.style.width=cw+'px';art.style.height=ch+'px';
+ const bank=background==='bank'&&!scenic;
+ const down=(rec.h-rec.pivot.y)*mag;
+ const foot=bank?Math.max(0,Math.min(h-ch,Math.round(h*.039-down))):0;
+ art.style.marginBottom=foot+'px';
+ art.style.setProperty('--offset',Math.round(down-3)+'px');
+ art.style.setProperty('--base',100*rec.pivot.y/rec.h+'%');
+ if(reset){stage.scrollLeft=(stage.scrollWidth-stage.clientWidth)/2;stage.scrollTop=stage.scrollHeight-stage.clientHeight}
+}
+function drawCell(canvas,f,flip=false){
+ if(!texture || !rec)return;
+ const ctx=canvas.getContext('2d');
+ ctx.setTransform(1,0,0,1,0,0);
+ ctx.imageSmoothingEnabled=false;
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+ if(flip)ctx.setTransform(-1,0,0,1,canvas.width,0);
+ const sx=(f%rec.cols)*rec.w, sy=Math.floor(f/rec.cols)*rec.h;
+ ctx.drawImage(texture,sx,sy,rec.w,rec.h,0,0,canvas.width,canvas.height);
+ ctx.setTransform(1,0,0,1,0,0);
+}
+function showFrame(){
+ if(!texture||!anim)return;
+ drawCell(sprite,frame,mirrored&&!scene());
+ const i=frame-anim.a, n=anim.b-anim.a+1;
+ $('position').textContent=short(i+1,n)+' / '+n;
+ $('ms').textContent=rec.ms[frame]+' ms';
+ for(const [j,el] of [...film.children].entries()){
+  el.classList.toggle('on',j===i);
+  if(i===j)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current');
+ }
+ const sel=film.children[i];
+ if(sel){
+  const s=sel.getBoundingClientRect(),f=film.getBoundingClientRect();
+  if(s.left<f.left || s.right>f.right)film.scrollLeft+=s.left-f.left-(f.width-s.width)/2;
+ }
+}
+function scrub(i){
+ setPlaying(false);frame=anim.a+((i-anim.a)%(anim.b-anim.a+1)+anim.b-anim.a+1)%(anim.b-anim.a+1);
+ elapsed=0;showFrame();
+}
+function clip(which){
+ if(!texture)return;
+ anim=which;frame=anim.a;last=0;elapsed=0;film.replaceChildren();film.scrollLeft=0;
+ for(const el of $('moves').children)mark(el,el.dataset.id===anim.key);
+ for(let i=anim.a;i<=anim.b;i++){
+  let b=document.createElement('button');b.type='button';b.className='frame';
+  b.setAttribute('aria-label','第 '+(i-anim.a+1)+' 帧');b.title='源帧 '+(i+1)+'　'+rec.ms[i]+' ms';
+  let c=document.createElement('canvas');
+  c.width=rec.w;c.height=rec.h;
+  drawCell(c,i,mirrored&&!scene());
+  b.append(c);b.onclick=()=>scrub(i);film.append(b);
+ }
+ showFrame();
+}
+
+function setBackground(bg){
+ background=bg;
+ stage.dataset.bg=scene()?'scene':bg;
+ for(const el of all('.bg'))mark(el,el.id===bg);
+ size();
+}
+function setAxis(on){
+ showAxis=on;
+ $('anchor').classList.toggle('chosen',on);$('anchor').setAttribute('aria-pressed',String(on));
+ $('axis').hidden=!on||scene();
+ $('xy').hidden=!on||scene();
+ $('xy').textContent='('+rec.pivot.x+', '+rec.pivot.y+')';
+}
+function reflect(){
+ if(scene())return;
+ mirrored=!mirrored;
+ $('flip').setAttribute('aria-pressed',String(mirrored));
+ $('flip').classList.toggle('chosen',mirrored);
+ [...film.children].forEach((b,i)=>drawCell(b.firstChild,anim.a+i,mirrored));
+ showFrame();
+}
+async function choose(item,changeHash=true){
+ if(!item)return;
+ const token=++loadSerial;
+ const change=item.group!==group;
+ rec=item;group=rec.group;lastPick[group]=rec.code;
+ if(change)indexGroup();
+ if(changeHash && location.hash!=='#'+rec.code){
+  try{history.replaceState(null,'','#'+rec.code)}catch{}
+ }
+ for(const b of all('.entry'))mark(b,b.dataset.id===rec.code);
+ $('load').hidden=false;$('load').textContent='正在载入画布…';
+ texture=null;anim=null;frame=0;elapsed=0;film.replaceChildren();
+ if(change){$('zoom').value='0';mirrored=false;$('flip').classList.remove('chosen');$('flip').setAttribute('aria-pressed','false')}
+ $('name').textContent=rec.title;
+ $('facts').textContent=rec.w+' × '+rec.h+' px　·　'+rec.layers+' 层　·　'+rec.n+' 帧';
+ $('desc').textContent=rec.about;$('source').href=rec.ase;
+ $('stripout').hidden=scene();$('atlas').hidden=scene();$('json').hidden=scene();$('motion').hidden=!scene();
+ if(!scene()){$('atlas').href=rec.sheet;$('json').href=rec.json}
+ const bar=$('moves');
+ bar.replaceChildren();
+ bar.hidden=rec.tags.length===1;
+ for(const a of rec.tags){
+  const b=document.createElement('button');b.textContent=a.title;b.type='button';b.dataset.id=a.key;
+  b.title=a.key+'　'+(a.b-a.a+1)+' 帧';
+  b.onclick=()=>{clip(a);setPlaying(!reduced.matches)};
+  bar.append(b);
+ }
+ sprite.width=rec.w;sprite.height=rec.h;sprite.setAttribute('aria-label',rec.title+' · 动画预览');
+ setAxis(showAxis);setBackground(background);
+ const im=new Image(); im.src=rec.data;
+ try{await im.decode()}catch{if(token===loadSerial)$('load').textContent='画布读取失败，请从素材包重新打开图鉴。';return}
+ if(token!==loadSerial)return;
+ texture=im;
+ $('load').hidden=true;
+ clip(rec.tags[0]);setPlaying(!reduced.matches);size();
+}
+function animate(now){
+ if(!texture||!anim||!playing||document.hidden){last=0;requestAnimationFrame(animate);return}
+ if(last){
+  elapsed+=Math.min(now-last,500)*Number($('speed').value);
+  const was=frame;
+  while(elapsed>=rec.ms[frame]){
+   elapsed-=rec.ms[frame];frame=frame===anim.b?anim.a:frame+1;
+  }
+  if(was!==frame)showFrame();
+ }
+ last=now;requestAnimationFrame(animate);
+}
+function eachFrame(strip){
+ if(!texture||!anim)return;
+ const lo=strip?anim.a:frame, hi=strip?anim.b:frame;
+ const out=document.createElement('canvas'),cell=document.createElement('canvas');
+ out.width=rec.w*(hi-lo+1);out.height=rec.h;cell.width=rec.w;cell.height=rec.h;
+ const ctx=out.getContext('2d');ctx.imageSmoothingEnabled=false;
+ for(let i=lo;i<=hi;i++){drawCell(cell,i,mirrored&&!scene());ctx.drawImage(cell,(i-lo)*rec.w,0)}
+ const filename=rec.id+'_'+anim.key+(strip?'':'_'+String(lo+1).padStart(2,'0'))+(mirrored&&!scene()?'_L':'')+'.png';
+ out.toBlob(blob=>{
+  if(!blob)return;
+  const el=document.createElement('a');
+  el.href=URL.createObjectURL(blob);el.download=filename;document.body.append(el);el.click();el.remove();
+  setTimeout(()=>URL.revokeObjectURL(el.href),8000);
+ },'image/png');
+}
+$('frameout').onclick=()=>eachFrame(false);$('stripout').onclick=()=>eachFrame(true);
+$('toggle').onclick=()=>setPlaying(!playing);
+$('prev').onclick=()=>{if(anim)scrub(frame-1)};
+$('next').onclick=()=>{if(anim)scrub(frame+1)};
+$('zoom').onchange=()=>size();$('anchor').onclick=()=>setAxis(!showAxis);$('flip').onclick=reflect;
+for(const b of all('.bg'))b.onclick=()=>setBackground(b.id);
+function code(c){return assets.find(i=>i.code===c)}
+for(const b of all('[data-group]'))b.onclick=()=>choose(code(lastPick[b.dataset.group]));
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.shiftKey||e.target.tagName==='SELECT'||!texture)return;
+ if(e.code==='Space' && !e.repeat && (e.target.tagName!=='BUTTON' || !e.target.matches(':focus-visible') || e.target.closest('#film'))){e.preventDefault();setPlaying(!playing)}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();scrub(frame+(e.key==='ArrowLeft'?-1:1))}
+});
+window.addEventListener('hashchange',()=>choose(code(location.hash.slice(1)),false));
+window.addEventListener('resize',()=>size());
+if('ResizeObserver' in window)new ResizeObserver(()=>size(false)).observe(stage);
+choose(code(location.hash.slice(1))||assets[0],false);
+requestAnimationFrame(animate);
+</script>
+</body>
+</html>
+

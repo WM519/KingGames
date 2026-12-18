@@ -1,0 +1,146 @@
+﻿批次,名称,标识,宽,高,帧数,原稿,运行图集或用途,原稿 SHA256
+首批,旅人营地,B01_Camp,176,112,8,Tidewatch/Aseprite/Buildings/B01_Camp.aseprite,Game/assets/sheets/B01_Camp.png,f736fdfce3a2e48a5649de096e8c77c6de8727e446ce5bda7f21a88c5d9c9e42
+首批,尖木栅墙,B02_Palisade,112,88,8,Tidewatch/Aseprite/Buildings/B02_Palisade.aseprite,Game/assets/sheets/B02_Palisade.png,738393ce4c10577055aca65443865dbe94dc205bc79b8806e73d05eeaba0bd05
+首批,石砌城墙,B03_Rampart,128,112,8,Tidewatch/Aseprite/Buildings/B03_Rampart.aseprite,Game/assets/sheets/B03_Rampart.png,b23d43c1020c9ec67919c00c6a532f88c35bf27f17c5958f36f3ba0b0bc0a761
+首批,林哨箭塔,B04_Watchtower,144,224,8,Tidewatch/Aseprite/Buildings/B04_Watchtower.aseprite,Game/assets/sheets/B04_Watchtower.png,4f3a0c0dbd921596b204a22e820714a0ca606a9857560b2f5611feff1556f80a
+首批,弓箭铺,B05_Bowyer,168,128,8,Tidewatch/Aseprite/Buildings/B05_Bowyer.aseprite,Game/assets/sheets/B05_Bowyer.png,e8f609bb72eb203c68a55d67d560b5b3265e8e181eaff78f7b0075cc68ea8745
+首批,铁匠铺,B06_Smithy,208,168,8,Tidewatch/Aseprite/Buildings/B06_Smithy.aseprite,Game/assets/sheets/B06_Smithy.png,538442e6ca10ba7f876c7d6d06c111446db792ac60bbe5e3931a16250ba94142
+首批,水车农庄,B07_Watermill_Farm,256,184,8,Tidewatch/Aseprite/Buildings/B07_Watermill_Farm.aseprite,Game/assets/sheets/B07_Watermill_Farm.png,415a8e014b0d2363a4260bc6134c484d839c2514173b18bc4e32645eef507853
+首批,风车磨坊,B08_Windmill,216,240,16,Tidewatch/Aseprite/Buildings/B08_Windmill.aseprite,Game/assets/sheets/B08_Windmill.png,a95f749450b8bb502874ea0d0667ca2291baddd0dc68431ea1682b413a4c59e1
+首批,钟楼议事厅,B09_Guildhall,256,240,8,Tidewatch/Aseprite/Buildings/B09_Guildhall.aseprite,Game/assets/sheets/B09_Guildhall.png,6ddd6474733f52280590ff2fc8668a0dff92610abfabebe07bf38e71a258b3c1
+首批,双塔王城,B10_Highwater_Keep,384,320,32,Tidewatch/Aseprite/Buildings/B10_Highwater_Keep.aseprite,Game/assets/sheets/B10_Highwater_Keep.png,b87504d25b56bd454b6b7c365fd33cce329789df113039d2931a263f7af387a8
+首批,潮港船坞,B11_Shipyard,288,208,8,Tidewatch/Aseprite/Buildings/B11_Shipyard.aseprite,Game/assets/sheets/B11_Shipyard.png,febca027079ea9cdf4de8bc437e2d8f15eed8310294b5d0da5046b6b42a67537
+首批,海岬灯塔,B12_Lighthouse,184,288,16,Tidewatch/Aseprite/Buildings/B12_Lighthouse.aseprite,Game/assets/sheets/B12_Lighthouse.png,8c9bb96adcd7a3ad3f855f2c2910fcfc1b1bb23a385a11c6244d58f68f6b9384
+首批,曙光国王,01_Dawn_King,112,88,36,Tidewatch/Aseprite/Characters/01_Dawn_King.aseprite,Game/assets/sheets/01_Dawn_King.png,cf83e94cfd37583ad72f6567716c60f6fe8e640a85b8b442e0d0359a6fa5c2e5
+首批,潮汐女王,02_Tide_Queen,112,88,36,Tidewatch/Aseprite/Characters/02_Tide_Queen.aseprite,Game/assets/sheets/02_Tide_Queen.png,42dbd922a6c54f647246306f66f5a805cb7c19408b3a992bfb8cb1423c5cabd8
+首批,林地弓手,03_Archer,72,64,24,Tidewatch/Aseprite/Characters/03_Archer.aseprite,Game/assets/sheets/03_Archer.png,aa85a72c8b62f9bd0027b56970b878dad0e4992da7f01d54378ebbd2f0b8d469
+首批,赤巾工匠,04_Builder,80,64,24,Tidewatch/Aseprite/Characters/04_Builder.aseprite,Game/assets/sheets/04_Builder.png,0dd1acfb908f801fe52950f9d6c6ff88e92a577ac5eabc7eded58fad183e128b
+首批,日徽骑士,05_Knight,96,72,24,Tidewatch/Aseprite/Characters/05_Knight.aseprite,Game/assets/sheets/05_Knight.png,365e970a06f195e489b8d41f6df97d3413f74bc9b0b8c219d78a93b54a4c0277
+首批,青旗枪兵,06_Pikeman,144,88,24,Tidewatch/Aseprite/Characters/06_Pikeman.aseprite,Game/assets/sheets/06_Pikeman.png,cb2f86233700b4778abe822fc6db84361826e302e0006f57028432db9df55096
+首批,麦田农夫,07_Farmer,96,64,24,Tidewatch/Aseprite/Characters/07_Farmer.aseprite,Game/assets/sheets/07_Farmer.png,e601c36ee132ff5fd5f8703a8604d5b9a63d154dee8f8574307ec1f72be1219c
+首批,行囊旅人,08_Wayfarer,64,64,24,Tidewatch/Aseprite/Characters/08_Wayfarer.aseprite,Game/assets/sheets/08_Wayfarer.png,b8f80afa5347aec68ba385c35533b0d176e2e49958463346a790e3ccb4dd26ec
+首批,王室司库,09_Treasurer,64,64,24,Tidewatch/Aseprite/Characters/09_Treasurer.aseprite,Game/assets/sheets/09_Treasurer.png,483894de7dc719a6cfa9fba55e7cd2cbcda52118da3f98fd4ac99ab124b6ddfa
+首批,提灯守夜人,10_Lantern_Keeper,88,72,24,Tidewatch/Aseprite/Characters/10_Lantern_Keeper.aseprite,Game/assets/sheets/10_Lantern_Keeper.png,7e7394f5393c3244ca04df3c1630ba508cdca97d37de6d031708fb941a48febe
+首批,驮驴行商,11_Caravan,128,64,24,Tidewatch/Aseprite/Characters/11_Caravan.aseprite,Game/assets/sheets/11_Caravan.png,ceadd96377d7bce6844402864bf247d6bb5761ff58085addc1c08f3a2d3ea97b
+首批,潮壳钩兵,12_Reef_Hook,88,60,24,Tidewatch/Aseprite/Characters/12_Reef_Hook.aseprite,Game/assets/sheets/12_Reef_Hook.png,48ca536679a94b2466cdf8c997a5e9055c58bcc77dc1d5e34c874366ace47379
+首批,暮潮河岸,Twilight,1024,512,16,Tidewatch/Aseprite/Twilight.aseprite,合景参考,2c548d1b07acf1d3090c4c8cc249c73a08103038e968800f2dd175e06067fa27
+扩展,首领 · 深湾螺王,Abyss_Regent,240,208,54,FirstNight/Aseprite/Adversaries/Abyss_Regent.aseprite,Game/assets/sheets/Abyss_Regent.png,a22b76a93dfd33678a420be6e983372cf373192355408c93662fbfbdd50cbefa
+扩展,攻城堡蟹,Bastion_Crab,160,96,46,FirstNight/Aseprite/Adversaries/Bastion_Crab.aseprite,Game/assets/sheets/Bastion_Crab.png,a0b6757bc33d41c333680e6af50dc0a2e74a57261a8e9be01db325aa6d6d016a
+扩展,拾金螺盗,Glimmer_Thief,72,48,46,FirstNight/Aseprite/Adversaries/Glimmer_Thief.aseprite,Game/assets/sheets/Glimmer_Thief.png,28266ad4aafa285c347b49dcaba0d8fa2b8e472b9bf229598a51f28a360af154
+扩展,浮光月鳐,Moonray,100,88,38,FirstNight/Aseprite/Adversaries/Moonray.aseprite,Game/assets/sheets/Moonray.png,552ad4f8a263464bf482e4143e5b4dc9a0ea040e391313f01cffaa4bdb9976df
+扩展,重甲扇贝卫,Shell_Warden,120,80,38,FirstNight/Aseprite/Adversaries/Shell_Warden.aseprite,Game/assets/sheets/Shell_Warden.png,beda3b0b85c6162318cc25908a88eaabfcd918d4c9c47abeeefbc2854b62a81d
+扩展,四季树,Calendar_Trees,160,200,4,FirstNight/Aseprite/Coast/Calendar_Trees.aseprite,Game/assets/sheets/Calendar_Trees.png,cc0423ccad1ca6eb98c2b0e5d9e3ed970959fab9faffe8c72b960d2a391a56d5
+扩展,潮岸道路,Causeway,128,32,6,FirstNight/Aseprite/Coast/Causeway.aseprite,Game/assets/sheets/Causeway.png,b3bb25851ab6152f54482cca13ab7784c2c0a4541dbdc9ed061f93319679f1f0
+扩展,天体与光晕,Celestial,240,240,4,FirstNight/Aseprite/Coast/Celestial.aseprite,Game/assets/sheets/Celestial.png,37ff9e4be2d13b3307fe292a7bb9e6fed519f86efe34e5e4771e81ffe91560b8
+扩展,海风云带,Cloudbank,1280,256,4,FirstNight/Aseprite/Coast/Cloudbank.aseprite,Game/assets/sheets/Cloudbank.png,f4b186a992d63c04425d2f1be09062fd8b8ded9eba9dd381e164c358d4cfaed3
+扩展,天光与星野,Firmament,864,386,4,FirstNight/Aseprite/Coast/Firmament.aseprite,Game/assets/sheets/Firmament.png,b4ae3b143eae4bc3ee3c8c5e5248511de68b4d503b5c2bcd1d32a018c7cc5346
+扩展,松林与村落,Firwood,1280,232,4,FirstNight/Aseprite/Coast/Firwood.aseprite,Game/assets/sheets/Firwood.png,365133360cd27f76d9152da3b6badd72e6d7cd484b9381660b15d43c67c1dfcc
+扩展,近岸林丛,Orchard,1024,176,4,FirstNight/Aseprite/Coast/Orchard.aseprite,Game/assets/sheets/Orchard.png,48a4696f1102e198a74e84a9f650a47113c58263bc75f6c5a89e934abb37f911
+扩展,雪峰远山,Pinnacles,1536,288,4,FirstNight/Aseprite/Coast/Pinnacles.aseprite,Game/assets/sheets/Pinnacles.png,afaf1f09e905a16683f690a7e5857c183cd8efa7690ed84e76693a5fef6e7c4d
+扩展,盐沼,Salt_Marsh,768,160,4,FirstNight/Aseprite/Coast/Salt_Marsh.aseprite,Game/assets/sheets/Salt_Marsh.png,d5adc95ca29fac5fdbb71f85fbaba636fa679f06b92a59520f2b12676547d9be
+扩展,盐岸路,Salt_Path,128,32,6,FirstNight/Aseprite/Coast/Salt_Path.aseprite,Game/assets/sheets/Salt_Path.png,27d87156b3d89becf62f7750755a91ee867cba30fa77ac5f35a223e55e1cfaa9
+扩展,四季道路,Season_Path,128,32,4,FirstNight/Aseprite/Coast/Season_Path.aseprite,Game/assets/sheets/Season_Path.png,e717622ff3ddc8c8f789ef47afeeca32816f5b1de16f277acb0b516320465f5e
+扩展,单株树木,Trees,160,200,6,FirstNight/Aseprite/Coast/Trees.aseprite,Game/assets/sheets/Trees.png,fe918f5f6a72a16e4375f76f88a930f1415fbc25a95d8b81efa1c610693ec37c
+扩展,路边小景,Verge,64,48,12,FirstNight/Aseprite/Coast/Verge.aseprite,Game/assets/sheets/Verge.png,f6dc343a120ecf04a8cfb0c332dc8ef1a1a878e0f86a0231f5f25fbba7980661
+扩展,竖版海报,Book_Poster,324,486,2,FirstNight/Aseprite/Covers/Book_Poster.aseprite,Game/assets/sheets/Book_Poster.png,826d8375112fe6ba271ae1440fdde3b7f68844fa25e569b0a935e262256ba870
+扩展,横版海报,Night_Poster,864,486,2,FirstNight/Aseprite/Covers/Night_Poster.aseprite,Game/assets/sheets/Night_Poster.png,a77cb20aacd65cd0bb1163b0d29f15c36b974b611ffe83126318a166d1210a6e
+扩展,方形海报,Square_Poster,486,486,2,FirstNight/Aseprite/Covers/Square_Poster.aseprite,Game/assets/sheets/Square_Poster.png,d7aab62366c5648fb2024def0237dbf9dc449368d4c7debac85c16c4e756c435
+扩展,岩背野猪,Bristleback,80,52,24,FirstNight/Aseprite/Critters/Bristleback.aseprite,Game/assets/sheets/Bristleback.png,9fd8e68183b2ece4a09564243bf1ec8c9ec59f3075cd92266df409d849fa11e2
+扩展,铜角花鹿,Copper_Hart,92,80,24,FirstNight/Aseprite/Critters/Copper_Hart.aseprite,Game/assets/sheets/Copper_Hart.png,bcbeda0abcad13ba2473f33d787f0f5549ce3a081309bd4837265105af242932
+扩展,雪耳野兔,Hare,44,36,24,FirstNight/Aseprite/Critters/Hare.aseprite,Game/assets/sheets/Hare.png,3fab311c00662c33dac982c6194981e960d4aec3d91b0544bdf992cf4c75adab
+扩展,六尾鱼群,Shoal,144,64,12,FirstNight/Aseprite/Critters/Shoal.aseprite,Game/assets/sheets/Shoal.png,88bb9b0867b96092eef748951cffb46b9633b9f6511f8ced19543d2d4fadc4d0
+扩展,银鳞鱼,Silverside,44,28,24,FirstNight/Aseprite/Critters/Silverside.aseprite,Game/assets/sheets/Silverside.png,7b18b300f8425a7abfdb48f153ac5fc43185382dba672332d1d8e6befbcbf759
+扩展,白额燕鸥,Tern,56,48,16,FirstNight/Aseprite/Critters/Tern.aseprite,Game/assets/sheets/Tern.png,025247aa1bd55a08ed0cae3b60c7902461aaa6eb8ceb85d6682ffefbeab209c9
+扩展,岸防烽火,Breakwater,96,96,9,FirstNight/Aseprite/Defense/Breakwater.aseprite,Game/assets/sheets/Breakwater.png,72c6922178ad40a5af28f990699b7e972496981dd93e241d9ef8ac33ac6803f7
+扩展,潮涡石门,Moonwell,176,136,16,FirstNight/Aseprite/Defense/Moonwell.aseprite,Game/assets/sheets/Moonwell.png,95f1c44a675167115f87bae0530169a452d16bcc2f2b3a4a1cf1d0d73908d1e9
+扩展,木墙五状态,Palisade,112,88,30,FirstNight/Aseprite/Defense/Palisade.aseprite,Game/assets/sheets/Palisade.png,939ea1796ce5a65e002e5cd642dff60187d46115a4ba837511fc4884d4e8325a
+扩展,石墙五状态,Rampart,128,112,25,FirstNight/Aseprite/Defense/Rampart.aseprite,Game/assets/sheets/Rampart.png,34161fe1f74ff7b880f0c64af08d2efc0552951f4a41601e83e94dbf914ebe87
+扩展,守潮钟,Tidebell,96,96,17,FirstNight/Aseprite/Defense/Tidebell.aseprite,Game/assets/sheets/Tidebell.png,879bd67d8c2d9dfce54f1365e9a8690441042d83337e3ca785e243058eec11bb
+扩展,箭塔驻军,Tower_Garrison,144,224,24,FirstNight/Aseprite/Defense/Tower_Garrison.aseprite,Game/assets/sheets/Tower_Garrison.png,776c4b8150fbea72ca1cfdefb491c101ae2b1bacaf234242bf92b3fb399a1e64
+扩展,箭塔前后景,Tower_Split,144,224,9,FirstNight/Aseprite/Defense/Tower_Split.aseprite,Game/assets/sheets/Tower_Split.png,7056fbec1911f49564c44b4eb7bd4994949efa37277bab288b618bda5262cf8c
+扩展,飞行箭矢,Arrow,32,8,4,FirstNight/Aseprite/FX/Arrow.aseprite,Game/assets/sheets/Arrow.png,40fafbbdf5f1965ab27350e676f0dd6445bff795d1446f43cc2470d6ba1f4a9c
+扩展,闪光,Burst,40,40,32,FirstNight/Aseprite/FX/Burst.aseprite,Game/assets/sheets/Burst.png,bdd42bb2f0a54bf0672618ad256910171b70f9556c9399b2e461f3ae99a736fa
+扩展,破碎飞屑,Debris,56,48,24,FirstNight/Aseprite/FX/Debris.aseprite,Game/assets/sheets/Debris.png,3513202ee39bed22cb8ed6adf537f7ec1fcaa8adb0c4a4eb3fe659277711d8c3
+扩展,蹄下特效,Footfall,48,32,16,FirstNight/Aseprite/FX/Footfall.aseprite,Game/assets/sheets/Footfall.png,20f846ee60aed6db688f29547fe42e414931eb19cb59dbf5689f4820c3ae5cf6
+扩展,光晕,Halo,112,112,24,FirstNight/Aseprite/FX/Halo.aseprite,Game/assets/sheets/Halo.png,83b048d31b5c4526c0e4ddae1b14e94b010a1d285b61e6b4f0a783a3f0f590d9
+扩展,投影,Shadows,128,24,4,FirstNight/Aseprite/FX/Shadows.aseprite,Game/assets/sheets/Shadows.png,caeb5e90c30fcfafd10b168e85456d81d049024660dc2ff3543107cc5010da5d
+扩展,群岛,Archipelago,128,96,6,FirstNight/Aseprite/Harbor/Archipelago.aseprite,Game/assets/sheets/Archipelago.png,6812176b05eb805e23b0f2016ffe38e57ed89da58abf13e4e933d6762e57a2bc
+扩展,海船,Corsair,288,208,24,FirstNight/Aseprite/Harbor/Corsair.aseprite,Game/assets/sheets/Corsair.png,4fe48b232f563746bafe3feaff157efe7ee2a428da88e37a9ac8423fe5e7e8a1
+扩展,码头,Quayside,128,80,6,FirstNight/Aseprite/Harbor/Quayside.aseprite,Game/assets/sheets/Quayside.png,35597c081c0855ba66ca1fa37ec8ce94a077800ae3030420727b05ccd5c82b9a
+扩展,海图,Sea_Chart,704,392,8,FirstNight/Aseprite/Harbor/Sea_Chart.aseprite,Game/assets/sheets/Sea_Chart.png,920f32b2b2f8ec779f04020a0e23b091726f06b04f2b2af4f656889e289df3c8
+扩展,船坞,Shipwright,288,208,11,FirstNight/Aseprite/Harbor/Shipwright.aseprite,Game/assets/sheets/Shipwright.png,ead36192041dfd34c84c3980f30cc6bf1b1889823bd1b11b0ef34c5c5bd8e169
+扩展,小舟,Skiff,136,80,24,FirstNight/Aseprite/Harbor/Skiff.aseprite,Game/assets/sheets/Skiff.png,ad37a29fa7f5f644e6ab0a57868d40fba1c56a3c9ab6e4c0561f36502bebbb70
+扩展,海标,Waymarks,40,40,16,FirstNight/Aseprite/Harbor/Waymarks.aseprite,Game/assets/sheets/Waymarks.png,16eab69ef34cde62128ba9ac3f3942d3639db67e20d194f08ac5699daed7fed5
+扩展,来袭方向,Alarm,40,32,16,FirstNight/Aseprite/HUD/Alarm.aseprite,Game/assets/sheets/Alarm.png,2d449675d12f6fecfe4341a5f5e3f81f547c48294c3abd5a956c9c20e2c40394
+扩展,支付槽,Cost,22,22,6,FirstNight/Aseprite/HUD/Cost.aseprite,Game/assets/sheets/Cost.png,623379222835c2454e46fecb8747e42ed84b85f43736b0c72f2d3a471f18747f
+扩展,守潮之夜题字,Night_Title,176,48,12,FirstNight/Aseprite/HUD/Night_Title.aseprite,Game/assets/sheets/Night_Title.png,9af55f6b571aa4fc6c210d95d9359a0733b7a4f07b0823fa38055edcfa644707
+扩展,结算徽章,Outcome,104,84,16,FirstNight/Aseprite/HUD/Outcome.aseprite,Game/assets/sheets/Outcome.png,6dac3854083fa58b5d20a487e07af925dfc9b9c700f70183ca78508ecea548d2
+扩展,对话底板,Panel,80,40,3,FirstNight/Aseprite/HUD/Panel.aseprite,Game/assets/sheets/Panel.png,9f527502c8d96fd7a7dbf7786642d71ae64daefce8de3e6b24aed158eea576be
+扩展,钱袋容量,Purse,40,40,5,FirstNight/Aseprite/HUD/Purse.aseprite,Game/assets/sheets/Purse.png,7a80b02616ced2865d0a9d62efb5fba66d4f5cf4ca6c1abc6083ece2c0006364
+扩展,操作徽记,Signals,24,24,12,FirstNight/Aseprite/HUD/Signals.aseprite,Game/assets/sheets/Signals.png,730fff9a514f166bd6cb3ee64f943a9d196ef617d703c2180ab5b427f7926cd6
+扩展,状态条,Bars,96,24,8,FirstNight/Aseprite/Interface/Bars.aseprite,Game/assets/sheets/Bars.png,5cffb65411a35ffdf0492ae29957747f6a096a7d640d6daaad460a9b464cbff8
+扩展,按钮,Buttons,144,48,5,FirstNight/Aseprite/Interface/Buttons.aseprite,Game/assets/sheets/Buttons.png,6379cd7e46e70a44d7b9c61144b9b75f5aa3b4d563d07445144290608e76a5b4
+扩展,双人徽章,Coop_Sigils,48,40,8,FirstNight/Aseprite/Interface/Coop_Sigils.aseprite,Game/assets/sheets/Coop_Sigils.png,389a87186ff6f0222eb48d7fe21d17f647d363378b0bf58504c16c8d53985d7c
+扩展,数字符号,Digits,16,20,16,FirstNight/Aseprite/Interface/Digits.aseprite,Game/assets/sheets/Digits.png,6ba08d3d2477bb35a78dcb5219fd4dd73abc372de985a1ae4c7ae6dbba1f0623
+扩展,手柄,Gamepad,40,36,16,FirstNight/Aseprite/Interface/Gamepad.aseprite,Game/assets/sheets/Gamepad.png,d6f97a287ee36e6df8733edec2e4fecffe2bc4e344cd033d39cd7e8cc6c08816
+扩展,键盘,Keyboard,40,32,16,FirstNight/Aseprite/Interface/Keyboard.aseprite,Game/assets/sheets/Keyboard.png,9dd16da43e5b5a2b27b309b9b17408da3d6bd88c8492a20eec049a4ca178be14
+扩展,菜单底板,Menu_Frame,272,224,3,FirstNight/Aseprite/Interface/Menu_Frame.aseprite,Game/assets/sheets/Menu_Frame.png,28d21392a8646622eabdd79c647a58b43b7efe374cd89270db692267e1a22e48
+扩展,鼠标,Mouse,32,40,4,FirstNight/Aseprite/Interface/Mouse.aseprite,Game/assets/sheets/Mouse.png,e11a1a820340d5ad386090bab110d03149c19038381c962a1778c3996ae783ec
+扩展,选择框,Selections,144,48,9,FirstNight/Aseprite/Interface/Selections.aseprite,Game/assets/sheets/Selections.png,d070a7be77c87ce6e795d7b7da0328c95941ed4fe752bea8615b2951b704f331
+扩展,开关,Toggles,64,32,8,FirstNight/Aseprite/Interface/Toggles.aseprite,Game/assets/sheets/Toggles.png,27b4bed8cd8cff8ec045aa4407c798fdbc622b42492295b478c03e26f88440f3
+扩展,双人布局,Twin_HUD,864,486,2,FirstNight/Aseprite/Interface/Twin_HUD.aseprite,Game/assets/sheets/Twin_HUD.png,3e247894a7b567724dbf32f1ee6abc5c03da6d711836fd401e5d0334578e38b0
+扩展,桤木伐木,Alder_Felling,160,200,12,FirstNight/Aseprite/Production/Alder_Felling.aseprite,Game/assets/sheets/Alder_Felling.png,302e89209db497219de4120451aa538d25eabeb007780fbcd6493bbeeb350a3c
+扩展,林海采集物,Forage,32,32,6,FirstNight/Aseprite/Production/Forage.aseprite,Game/assets/sheets/Forage.png,f74a7b050702b20ded0da420f0152560bf6bb3684e237afe2e03eaaa6704cd38
+扩展,青松伐木,Pine_Felling,160,200,12,FirstNight/Aseprite/Production/Pine_Felling.aseprite,Game/assets/sheets/Pine_Felling.png,e524326f3831b96d94dc9e9f2476c36e6b137560d1649c05f5b45568eb9cd5a1
+扩展,仓储物资,Supplies,56,48,8,FirstNight/Aseprite/Production/Supplies.aseprite,Game/assets/sheets/Supplies.png,c228a50e8a49ed04726e6a5b7894ef24c980a586a46aa637425c5171c2b71123
+扩展,麦田生长,Wheat,128,64,20,FirstNight/Aseprite/Production/Wheat.aseprite,Game/assets/sheets/Wheat.png,ef45bb739ae386bb0addb6011f0815d43f42b58de76122993979a4e345fc7dc9
+扩展,落地王冠,Crowns,32,28,16,FirstNight/Aseprite/Props/Crowns.aseprite,Game/assets/sheets/Crowns.png,f7df7eb0e953bd528712909d6eee717b6ab63988e3a15b2fc775cbe67a6724d7
+扩展,潮纹金币,Gold,16,16,16,FirstNight/Aseprite/Props/Gold.aseprite,Game/assets/sheets/Gold.png,372c6ff290fc5dc4f03ce3e59ea87db11ea93d28a842c9fc708a1feeba9f5802
+扩展,装备架,Tool_Rack,96,64,4,FirstNight/Aseprite/Props/Tool_Rack.aseprite,Game/assets/sheets/Tool_Rack.png,430fbe4eca9846e55cddac6c111be04c31246e6f474fbece77cc5146a61188d8
+扩展,职业装备,Tools,32,32,8,FirstNight/Aseprite/Props/Tools.aseprite,Game/assets/sheets/Tools.png,663eeb65895175794678a15a688dea7e1495bba2e71de27cae2cdf254785aaf3
+扩展,战利品,Treasures,24,24,4,FirstNight/Aseprite/Props/Treasures.aseprite,Game/assets/sheets/Treasures.png,9b33ab0a9668e8216fda8af378c01c4dd834481ae08e788d394d59d25cab2094
+扩展,灵狐国王,Fox_King,144,96,32,FirstNight/Aseprite/Relics/Fox_King.aseprite,Game/assets/sheets/Fox_King.png,f53d1d4614044061b5972dfcd4f64ff0e22799b8aa812dbe0d5795a18601697f
+扩展,灵狐女王,Fox_Queen,144,96,32,FirstNight/Aseprite/Relics/Fox_Queen.aseprite,Game/assets/sheets/Fox_Queen.png,7b97005cf883cadfe241f4953125c408072c94046ea30e16d3052be377b96136
+扩展,灵狐祠,Fox_Shrine,192,176,17,FirstNight/Aseprite/Relics/Fox_Shrine.aseprite,Game/assets/sheets/Fox_Shrine.png,da3a8a6b5d5bcf2ed2abc8381810c8b6d105de2266d2fddde21f2057931d709a
+扩展,狐火坐骑,Foxfire,144,96,32,FirstNight/Aseprite/Relics/Foxfire.aseprite,Game/assets/sheets/Foxfire.png,612620070b1435e4d02ea69f6f314eaacbbfde4773d4eb282fbb6302b7d30ad3
+扩展,信物,Keepsakes,40,40,8,FirstNight/Aseprite/Relics/Keepsakes.aseprite,Game/assets/sheets/Keepsakes.png,99a4a10645e0ff9d21c838a96bb350c8c9701114fe54ffe22f69ca0a93fec80b
+扩展,夜马,Night_Mare,112,88,24,FirstNight/Aseprite/Relics/Night_Mare.aseprite,Game/assets/sheets/Night_Mare.png,dbe1b8dd1cdf31151e4c027eb277fc320f936ac6e47e8303e9cad61fc87d47aa
+扩展,界石,Waystone,104,136,9,FirstNight/Aseprite/Relics/Waystone.aseprite,Game/assets/sheets/Waystone.png,26cf29be7c7ff402bba67881311d2151771b603d7ce258bcb294494ca3c70e63
+扩展,白鹿,White_Stag,112,88,24,FirstNight/Aseprite/Relics/White_Stag.aseprite,Game/assets/sheets/White_Stag.png,a46cdd56a7dc964fa513507f937d6b15528fd9bff9efbe5d589cc80ac981bf9a
+扩展,四时段合景,First_Watch,864,486,4,FirstNight/Aseprite/Scenes/First_Watch.aseprite,Game/assets/sheets/First_Watch.png,b8f23aa36c0a02c2f71be04f4c93cf832fd1d8ec9aea9104aa24de5858f5f777
+扩展,林地弓手 · 扩展,Archer_Fallback,72,64,16,FirstNight/Aseprite/Units/Archer_Fallback.aseprite,Game/assets/sheets/Archer_Fallback.png,04f7786849b9621ac15d3cdf8760d78e3cdcc48216d849df24f5801f0cb67c9d
+扩展,潮壳钩兵 · 扩展,Hook_Reaction,88,60,16,FirstNight/Aseprite/Units/Hook_Reaction.aseprite,Game/assets/sheets/Hook_Reaction.png,c75b09c1e451b1b755e54722bd11502258dfe33f26d0b3e9ee00c694a1cd8bc5
+扩展,曙光国王 · 扩展,King_Reaction,112,88,52,FirstNight/Aseprite/Units/King_Reaction.aseprite,Game/assets/sheets/King_Reaction.png,c2f494a9035f4af0a450a9f8c4ea8d33e54f135e101376a1887052e1bb6623d9
+扩展,日徽骑士 · 扩展,Knight_Arms,112,80,24,FirstNight/Aseprite/Units/Knight_Arms.aseprite,Game/assets/sheets/Knight_Arms.png,69d5c41af2d2e2dadf160c9479a895da7f7124d539ec21234663c54febcc9639
+扩展,战马 · 转身与恢复,Mare_Rest,112,88,36,FirstNight/Aseprite/Units/Mare_Rest.aseprite,Game/assets/sheets/Mare_Rest.png,517178dd17d5d7d29523543d28e8a326990c3bd7b2ed3bb9367d974b817f664f
+扩展,行商交货,Merchant_Delivery,128,64,16,FirstNight/Aseprite/Units/Merchant_Delivery.aseprite,Game/assets/sheets/Merchant_Delivery.png,fb8c5919c74f3fcf227f847bf78bae662dfee5941d13df6c749b63d07e84a81c
+扩展,青旗枪兵 · 扩展,Pike_Fallback,144,88,16,FirstNight/Aseprite/Units/Pike_Fallback.aseprite,Game/assets/sheets/Pike_Fallback.png,a747344cd0aea193e71d723243fb8ec5c7a916d2a713ebedcad0ce93a9cfe920
+扩展,潮汐女王 · 扩展,Queen_Reaction,112,88,52,FirstNight/Aseprite/Units/Queen_Reaction.aseprite,Game/assets/sheets/Queen_Reaction.png,cb98d8fc59924405c1a588fd39ebb97126fab0c34aad23baee3dee4f777377d4
+扩展,海岸村民,Settler,64,64,40,FirstNight/Aseprite/Units/Settler.aseprite,Game/assets/sheets/Settler.png,0950966a65c151a110cd795a5cdb689e299cb4dbf26a46a13121a681080bac5a
+扩展,白鹿 · 转身与恢复,Stag_Rest,112,88,36,FirstNight/Aseprite/Units/Stag_Rest.aseprite,Game/assets/sheets/Stag_Rest.png,14df945bd9d2ae29d390a87f7cea844eee9cad110ee96b668230497a16878239
+扩展,海湾,Inlet,256,96,36,FirstNight/Aseprite/Weather/Inlet.aseprite,Game/assets/sheets/Inlet.png,6e60b49742547c4b7b9bbf1c748735de316260a5f037d1eb9dddd1b48f68d1ff
+扩展,闪电,Lightning,192,240,8,FirstNight/Aseprite/Weather/Lightning.aseprite,Game/assets/sheets/Lightning.png,38d05f44018afd650b595287723ca5c4adf8c0da430b5633e0fde15f2777dff1
+扩展,水雾,Mist,384,128,16,FirstNight/Aseprite/Weather/Mist.aseprite,Game/assets/sheets/Mist.png,5b9c77171d2e19649ea5808ddfdeba6261d73e373cbcafc6db1eaf197d75a545
+扩展,飘落物,Petals,256,192,72,FirstNight/Aseprite/Weather/Petals.aseprite,Game/assets/sheets/Petals.png,fe0375d87300126854984a0366ee183790cdf8d71d14cafbab34577b6ad32ff5
+扩展,雨,Rain,256,192,12,FirstNight/Aseprite/Weather/Rain.aseprite,Game/assets/sheets/Rain.png,f839ac346f6ab4fb22cdf085876a65eb48966295d73786058e159892d4ab272c
+扩展,涟漪,Ripples,192,64,32,FirstNight/Aseprite/Weather/Ripples.aseprite,Game/assets/sheets/Ripples.png,36fc7101e56fb0e05cecc3c5aade77f8f7160d9af0d4fb2d3c5c903d26f7c6a4
+扩展,雪,Snow,256,192,24,FirstNight/Aseprite/Weather/Snow.aseprite,Game/assets/sheets/Snow.png,b4908e89e26e55d62c02f5670edf6cfbb234ab373cb9e7ad0939f90a175156d5
+扩展,弓坊积雪,Snow_Bowyer,168,128,2,FirstNight/Aseprite/Weather/Snow_Bowyer.aseprite,Game/assets/sheets/Snow_Bowyer.png,7e00e14a7d8a7d79048de78b61c15c727a096df7bec1454102246f39ea79d66d
+扩展,营地积雪,Snow_Camp,176,112,2,FirstNight/Aseprite/Weather/Snow_Camp.aseprite,Game/assets/sheets/Snow_Camp.png,a8fe053f2fa852b125a442e40593038aa2e1b777ddf963305bc6c04e466cb166
+扩展,海角积雪,Snow_Cape,184,288,2,FirstNight/Aseprite/Weather/Snow_Cape.aseprite,Game/assets/sheets/Snow_Cape.png,2c8f613a55db5bc88920f3eeac5a66123014981ee4c41587dae78481ba2a7152
+扩展,铁匠铺积雪,Snow_Forge,208,168,2,FirstNight/Aseprite/Weather/Snow_Forge.aseprite,Game/assets/sheets/Snow_Forge.png,f50ca1479d8329fdf63d10bddd2f6134fcb9bbe677a91ebfd7bf594fef258a91
+扩展,大厅积雪,Snow_Hall,256,240,2,FirstNight/Aseprite/Weather/Snow_Hall.aseprite,Game/assets/sheets/Snow_Hall.png,c1caadc510d2f9892f1c018feba1c792d8dcfe71df6c94a733e99dc04b3e60f0
+扩展,城堡积雪,Snow_Keep,384,320,2,FirstNight/Aseprite/Weather/Snow_Keep.aseprite,Game/assets/sheets/Snow_Keep.png,05120cefc36dac0377e27487ee4de5b3c4dabe155e5dee0fa04fa0d4956f2910
+扩展,小屋积雪,Snow_Lodge,256,184,2,FirstNight/Aseprite/Weather/Snow_Lodge.aseprite,Game/assets/sheets/Snow_Lodge.png,d83427f4e1f004ef64aa8a6de48a595b1e59fa689615888357689b2b7a5b667b
+扩展,磨坊积雪,Snow_Mill,216,240,2,FirstNight/Aseprite/Weather/Snow_Mill.aseprite,Game/assets/sheets/Snow_Mill.png,cd3970cb2afd467e19dd9355a5564a53c4efe19f9323da0846381758371cf685
+扩展,船台积雪,Snow_Slip,288,208,2,FirstNight/Aseprite/Weather/Snow_Slip.aseprite,Game/assets/sheets/Snow_Slip.png,bd1bd35acb75bea6e0af61e804be553186498955f100b4b2fb50717eb24647fd
+扩展,石墙积雪,Snow_Stone,128,112,2,FirstNight/Aseprite/Weather/Snow_Stone.aseprite,Game/assets/sheets/Snow_Stone.png,58dcaae52c4329fc9ee0c9a3fccab98e5c058daae3de0964dc7fbad091ee3aa8
+扩展,箭塔积雪,Snow_Tower,144,224,2,FirstNight/Aseprite/Weather/Snow_Tower.aseprite,Game/assets/sheets/Snow_Tower.png,87221d1e04415222097d127a39a33acef1bcd2fb6199e67cf840f7da70579124
+扩展,木墙积雪,Snow_Wood,112,88,2,FirstNight/Aseprite/Weather/Snow_Wood.aseprite,Game/assets/sheets/Snow_Wood.png,d29bec27f2e2a6acffedae89765527d5ae44fe005b8f485c2ba5495195ec3e71
+扩展,风,Wind,160,64,16,FirstNight/Aseprite/Weather/Wind.aseprite,Game/assets/sheets/Wind.png,70bcb1fe9d469ab9d5b8e05e619b8bc6d8e509c1dbb8aa3fc066c7eda951f0a8
+补绘 P0,工匠受击及后撤,Builder_Fallback,80,64,14,Workshop/runtime/p0/Aseprite/Actors/Builder_Fallback.aseprite,Game/assets/sheets/Builder_Fallback.png,dab100eb9a0168b58f52d7b980361780939c961d2e07a1d1a2a95a90bf4facb8
+补绘 P0,村民领取弓箭,Settler_Bow,64,64,8,Workshop/runtime/p0/Aseprite/Actors/Settler_Bow.aseprite,Game/assets/sheets/Settler_Bow.png,cca52ba83c6337885492d58bc841c497f1c20e023a1ed180c221f458b11c8d2d
+补绘 P0,潮钟损伤与修复,Bell_Events,96,96,18,Workshop/runtime/p0/Aseprite/Sites/Bell_Events.aseprite,Game/assets/sheets/Bell_Events.png,48f0f4043c84487d3232680ba6831197e27d76b0ec8b63b853709831d4827b49
+试玩 0.1.1,曙光国王疾驰与抛币,King_Ride,112,88,38,Workshop/runtime/v011/Aseprite/Actors/King_Ride.aseprite,Game/assets/sheets/King_Ride.png,785085359ee7a63493b6f0215ac47fc92f71e778e044033d52cde0af31fcb8fb
+试玩 0.1.1,潮汐女王疾驰与抛币,Queen_Ride,112,88,38,Workshop/runtime/v011/Aseprite/Actors/Queen_Ride.aseprite,Game/assets/sheets/Queen_Ride.png,fbc716931fbe83c04245c37af7ceefbfa7e8499ac1a586b47ec53ecff1e9eaf7
+试玩 0.1.1,潮纹钱袋与叠币,Tide_Pouch,80,76,10,Workshop/runtime/v011/Aseprite/UI/Tide_Pouch.aseprite,Game/assets/sheets/Tide_Pouch.png,c789a04a98017e7e0075c81da44cf614113ac348b6b7b177bdbcf065a8d8dcba

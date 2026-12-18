@@ -1,0 +1,1656 @@
+{
+  "frames": [
+    {
+      "filename": "Petals 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 1.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 2.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 3.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 4.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 5.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 6.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 7.aseprite",
+      "frame": {
+        "x": 1792,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 9.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 10.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 11.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 12.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 13.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 14.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 15.aseprite",
+      "frame": {
+        "x": 1792,
+        "y": 192,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 17.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 18.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 19.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 20.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 21.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 22.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 23.aseprite",
+      "frame": {
+        "x": 1792,
+        "y": 384,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 116
+    },
+    {
+      "filename": "Petals 24.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 25.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 26.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 27.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 28.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 29.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 30.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 31.aseprite",
+      "frame": {
+        "x": 1792,
+        "y": 576,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 32.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 768,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 33.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 768,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 34.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 768,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 35.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 768,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 36.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 768,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 37.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 768,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 38.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 768,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 39.aseprite",
+      "frame": {
+        "x": 1792,
+        "y": 768,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 40.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 960,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 41.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 960,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 42.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 960,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 43.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 960,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 44.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 960,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 45.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 960,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 46.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 960,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 47.aseprite",
+      "frame": {
+        "x": 1792,
+        "y": 960,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 110
+    },
+    {
+      "filename": "Petals 48.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1152,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 49.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 1152,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 50.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 1152,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 51.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 1152,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 52.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 1152,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 53.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 1152,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 54.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 1152,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 55.aseprite",
+      "frame": {
+        "x": 1792,
+        "y": 1152,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 56.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1344,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 57.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 1344,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 58.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 1344,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 59.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 1344,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 60.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 1344,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 61.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 1344,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 62.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 1344,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 63.aseprite",
+      "frame": {
+        "x": 1792,
+        "y": 1344,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 64.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1536,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 65.aseprite",
+      "frame": {
+        "x": 256,
+        "y": 1536,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 66.aseprite",
+      "frame": {
+        "x": 512,
+        "y": 1536,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 67.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 1536,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 68.aseprite",
+      "frame": {
+        "x": 1024,
+        "y": 1536,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 69.aseprite",
+      "frame": {
+        "x": 1280,
+        "y": 1536,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 70.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 1536,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Petals 71.aseprite",
+      "frame": {
+        "x": 1792,
+        "y": 1536,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "duration": 120
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Petals.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 1728
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Fall",
+        "from": 0,
+        "to": 23,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Petal",
+        "from": 24,
+        "to": 47,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Firefly",
+        "from": 48,
+        "to": 71,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Far drift",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f5a9a2ff"
+      },
+      {
+        "name": "02  Near drift",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Petals",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 256,
+              "h": 192
+            },
+            "pivot": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

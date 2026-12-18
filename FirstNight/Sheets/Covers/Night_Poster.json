@@ -1,0 +1,121 @@
+{
+  "frames": [
+    {
+      "filename": "Night_Poster 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 864,
+        "h": 486
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 864,
+        "h": 486
+      },
+      "sourceSize": {
+        "w": 864,
+        "h": 486
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Night_Poster 1.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 864,
+        "h": 486
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 864,
+        "h": 486
+      },
+      "sourceSize": {
+        "w": 864,
+        "h": 486
+      },
+      "duration": 400
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Night_Poster.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1728,
+      "h": 486
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Title",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Clean",
+        "from": 1,
+        "to": 1,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Night panorama",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#266c77ff"
+      },
+      {
+        "name": "02  Midnight vignette",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#205163ff"
+      },
+      {
+        "name": "03  Gold lettering",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "04  Filigree",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Night_Poster",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 864,
+              "h": 486
+            },
+            "pivot": {
+              "x": 432,
+              "y": 243
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

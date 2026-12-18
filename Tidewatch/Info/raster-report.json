@@ -1,0 +1,1065 @@
+{
+  "ok": true,
+  "assets": [
+    {
+      "path": "PNG/Characters/01_Dawn_King.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 112,
+      "height": 88,
+      "bytes": 4306,
+      "color_count": 36,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 6881,
+      "content_bounds": [
+        6,
+        9,
+        99,
+        84
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/02_Tide_Queen.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 112,
+      "height": 88,
+      "bytes": 5119,
+      "color_count": 43,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 7023,
+      "content_bounds": [
+        9,
+        5,
+        99,
+        84
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/01_Dawn_King.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1344,
+      "height": 264,
+      "bytes": 40592,
+      "color_count": 36,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 249216,
+      "content_bounds": [
+        6,
+        7,
+        1341,
+        260
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/02_Tide_Queen.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1344,
+      "height": 264,
+      "bytes": 44677,
+      "color_count": 43,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 253953,
+      "content_bounds": [
+        9,
+        4,
+        1341,
+        260
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/03_Archer.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 72,
+      "height": 64,
+      "bytes": 2146,
+      "color_count": 41,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3637,
+      "content_bounds": [
+        14,
+        11,
+        64,
+        60
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/03_Archer.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 576,
+      "height": 192,
+      "bytes": 14836,
+      "color_count": 42,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 87315,
+      "content_bounds": [
+        14,
+        9,
+        568,
+        188
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/04_Builder.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 80,
+      "height": 64,
+      "bytes": 1756,
+      "color_count": 34,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4226,
+      "content_bounds": [
+        23,
+        15,
+        63,
+        60
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/04_Builder.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 192,
+      "bytes": 14603,
+      "color_count": 34,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 101799,
+      "content_bounds": [
+        23,
+        14,
+        624,
+        188
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/05_Knight.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 96,
+      "height": 72,
+      "bytes": 2428,
+      "color_count": 26,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 5679,
+      "content_bounds": [
+        23,
+        15,
+        71,
+        68
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/05_Knight.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 768,
+      "height": 216,
+      "bytes": 18511,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 136426,
+      "content_bounds": [
+        23,
+        13,
+        748,
+        212
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/06_Pikeman.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 144,
+      "height": 88,
+      "bytes": 2279,
+      "color_count": 33,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 11526,
+      "content_bounds": [
+        48,
+        11,
+        91,
+        84
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/06_Pikeman.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1152,
+      "height": 264,
+      "bytes": 19480,
+      "color_count": 33,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 277759,
+      "content_bounds": [
+        48,
+        10,
+        1118,
+        260
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/07_Farmer.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 96,
+      "height": 64,
+      "bytes": 2438,
+      "color_count": 39,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4989,
+      "content_bounds": [
+        26,
+        14,
+        88,
+        60
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/07_Farmer.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 768,
+      "height": 192,
+      "bytes": 19065,
+      "color_count": 40,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 120336,
+      "content_bounds": [
+        26,
+        13,
+        760,
+        188
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/08_Wayfarer.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 1912,
+      "color_count": 34,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3177,
+      "content_bounds": [
+        5,
+        15,
+        46,
+        60
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/09_Treasurer.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 1611,
+      "color_count": 36,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3259,
+      "content_bounds": [
+        16,
+        11,
+        46,
+        60
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/08_Wayfarer.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 192,
+      "bytes": 12564,
+      "color_count": 34,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 76172,
+      "content_bounds": [
+        5,
+        13,
+        494,
+        188
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/09_Treasurer.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 192,
+      "bytes": 10531,
+      "color_count": 37,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 77941,
+      "content_bounds": [
+        16,
+        9,
+        495,
+        188
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/10_Lantern_Keeper.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 72,
+      "bytes": 2292,
+      "color_count": 34,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 5105,
+      "content_bounds": [
+        19,
+        20,
+        73,
+        68
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/10_Lantern_Keeper.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 704,
+      "height": 216,
+      "bytes": 17459,
+      "color_count": 35,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 122190,
+      "content_bounds": [
+        19,
+        19,
+        694,
+        212
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/11_Caravan.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 64,
+      "bytes": 4205,
+      "color_count": 60,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 5475,
+      "content_bounds": [
+        11,
+        9,
+        114,
+        60
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/11_Caravan.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1024,
+      "height": 192,
+      "bytes": 26541,
+      "color_count": 60,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 131718,
+      "content_bounds": [
+        11,
+        7,
+        1010,
+        188
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Characters/12_Reef_Hook.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 60,
+      "bytes": 2471,
+      "color_count": 42,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3442,
+      "content_bounds": [
+        5,
+        7,
+        74,
+        56
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Characters/12_Reef_Hook.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 704,
+      "height": 180,
+      "bytes": 16170,
+      "color_count": 42,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 82752,
+      "content_bounds": [
+        5,
+        6,
+        691,
+        176
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B01_Camp.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 176,
+      "height": 112,
+      "bytes": 6270,
+      "color_count": 57,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 12883,
+      "content_bounds": [
+        6,
+        18,
+        163,
+        108
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B01_Camp.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1408,
+      "height": 112,
+      "bytes": 12577,
+      "color_count": 57,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 103001,
+      "content_bounds": [
+        6,
+        18,
+        1395,
+        108
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B02_Palisade.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 112,
+      "height": 88,
+      "bytes": 5371,
+      "color_count": 48,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3799,
+      "content_bounds": [
+        5,
+        8,
+        110,
+        84
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B02_Palisade.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 896,
+      "height": 88,
+      "bytes": 8902,
+      "color_count": 48,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 30392,
+      "content_bounds": [
+        5,
+        8,
+        894,
+        84
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B03_Rampart.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 112,
+      "bytes": 7059,
+      "color_count": 50,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 5063,
+      "content_bounds": [
+        6,
+        12,
+        121,
+        108
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B03_Rampart.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1024,
+      "height": 112,
+      "bytes": 12431,
+      "color_count": 50,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 40504,
+      "content_bounds": [
+        6,
+        12,
+        1017,
+        108
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B04_Watchtower.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 144,
+      "height": 224,
+      "bytes": 10971,
+      "color_count": 69,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 18894,
+      "content_bounds": [
+        8,
+        6,
+        135,
+        220
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B04_Watchtower.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1152,
+      "height": 224,
+      "bytes": 20854,
+      "color_count": 69,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 151152,
+      "content_bounds": [
+        8,
+        6,
+        1143,
+        220
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B05_Bowyer.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 168,
+      "height": 128,
+      "bytes": 9916,
+      "color_count": 63,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 9099,
+      "content_bounds": [
+        6,
+        5,
+        163,
+        124
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B05_Bowyer.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1344,
+      "height": 128,
+      "bytes": 15931,
+      "color_count": 63,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 72791,
+      "content_bounds": [
+        6,
+        5,
+        1339,
+        124
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B06_Smithy.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 208,
+      "height": 168,
+      "bytes": 13583,
+      "color_count": 68,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 15241,
+      "content_bounds": [
+        6,
+        7,
+        197,
+        164
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B06_Smithy.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1664,
+      "height": 168,
+      "bytes": 26237,
+      "color_count": 69,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 121911,
+      "content_bounds": [
+        6,
+        4,
+        1653,
+        164
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B07_Watermill_Farm.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 184,
+      "bytes": 23151,
+      "color_count": 69,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 23688,
+      "content_bounds": [
+        8,
+        11,
+        248,
+        180
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B07_Watermill_Farm.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 2048,
+      "height": 184,
+      "bytes": 60617,
+      "color_count": 69,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 189230,
+      "content_bounds": [
+        8,
+        8,
+        2040,
+        180
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B08_Windmill.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 216,
+      "height": 240,
+      "bytes": 22508,
+      "color_count": 81,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 28698,
+      "content_bounds": [
+        4,
+        8,
+        206,
+        236
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B08_Windmill.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1728,
+      "height": 480,
+      "bytes": 188472,
+      "color_count": 81,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 455670,
+      "content_bounds": [
+        4,
+        8,
+        1718,
+        476
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B09_Guildhall.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 240,
+      "bytes": 22182,
+      "color_count": 75,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 27713,
+      "content_bounds": [
+        11,
+        5,
+        243,
+        236
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B09_Guildhall.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 2048,
+      "height": 240,
+      "bytes": 40640,
+      "color_count": 75,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 221718,
+      "content_bounds": [
+        11,
+        5,
+        2035,
+        236
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B10_Highwater_Keep.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 384,
+      "height": 320,
+      "bytes": 47429,
+      "color_count": 79,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 44721,
+      "content_bounds": [
+        7,
+        6,
+        377,
+        316
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B10_Highwater_Keep.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 3072,
+      "height": 1280,
+      "bytes": 365746,
+      "color_count": 79,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1545226,
+      "content_bounds": [
+        7,
+        6,
+        3065,
+        1276
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B11_Shipyard.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 288,
+      "height": 208,
+      "bytes": 16671,
+      "color_count": 57,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 29133,
+      "content_bounds": [
+        6,
+        5,
+        276,
+        204
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B11_Shipyard.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 2304,
+      "height": 208,
+      "bytes": 36467,
+      "color_count": 57,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 232903,
+      "content_bounds": [
+        6,
+        5,
+        2292,
+        204
+      ],
+      "problems": []
+    },
+    {
+      "path": "PNG/Buildings/B12_Lighthouse.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 184,
+      "height": 288,
+      "bytes": 15269,
+      "color_count": 71,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 29583,
+      "content_bounds": [
+        8,
+        5,
+        177,
+        284
+      ],
+      "problems": []
+    },
+    {
+      "path": "Sheets/Buildings/B12_Lighthouse.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1472,
+      "height": 576,
+      "bytes": 59399,
+      "color_count": 72,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 473328,
+      "content_bounds": [
+        8,
+        5,
+        1465,
+        572
+      ],
+      "problems": []
+    },
+    {
+      "path": "Preview/Characters.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1856,
+      "height": 1208,
+      "bytes": 126494,
+      "color_count": 1097,
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1856,
+        1208
+      ],
+      "problems": []
+    },
+    {
+      "path": "Preview/Buildings.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 2240,
+      "height": 2370,
+      "bytes": 347363,
+      "color_count": 1112,
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        2240,
+        2370
+      ],
+      "problems": []
+    },
+    {
+      "path": "Preview/Twilight.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 382622,
+      "color_count": 18216,
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        2048,
+        1024
+      ],
+      "problems": []
+    },
+    {
+      "path": "Preview/Twilight_native.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1024,
+      "height": 512,
+      "bytes": 355483,
+      "color_count": 18216,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1024,
+        512
+      ],
+      "problems": []
+    },
+    {
+      "path": "Preview/Twilight.gif",
+      "format": "GIF",
+      "mode": "P",
+      "width": 1024,
+      "height": 512,
+      "bytes": 2379918,
+      "color_count": 251,
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1024,
+        512
+      ],
+      "problems": []
+    }
+  ]
+}

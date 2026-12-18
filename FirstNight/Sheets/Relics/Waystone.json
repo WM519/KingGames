@@ -1,0 +1,269 @@
+{
+  "frames": [
+    {
+      "filename": "Waystone 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 136
+      },
+      "duration": 400
+    },
+    {
+      "filename": "Waystone 1.aseprite",
+      "frame": {
+        "x": 104,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 136
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Waystone 2.aseprite",
+      "frame": {
+        "x": 208,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 136
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Waystone 3.aseprite",
+      "frame": {
+        "x": 312,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 136
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Waystone 4.aseprite",
+      "frame": {
+        "x": 416,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 136
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Waystone 5.aseprite",
+      "frame": {
+        "x": 520,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 136
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Waystone 6.aseprite",
+      "frame": {
+        "x": 624,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 136
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Waystone 7.aseprite",
+      "frame": {
+        "x": 728,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 136
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Waystone 8.aseprite",
+      "frame": {
+        "x": 832,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 136
+      },
+      "duration": 142
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Waystone.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 936,
+      "h": 136
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Sealed",
+        "from": 0,
+        "to": 0,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Kindled",
+        "from": 1,
+        "to": 8,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Granite",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "02  Lens",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "03  Ivy",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#436854ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Waystone",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 104,
+              "h": 136
+            },
+            "pivot": {
+              "x": 52,
+              "y": 132
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

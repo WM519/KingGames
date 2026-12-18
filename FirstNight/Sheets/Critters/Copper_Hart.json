@@ -1,0 +1,624 @@
+{
+  "frames": [
+    {
+      "filename": "Copper_Hart 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 155
+    },
+    {
+      "filename": "Copper_Hart 1.aseprite",
+      "frame": {
+        "x": 92,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 155
+    },
+    {
+      "filename": "Copper_Hart 2.aseprite",
+      "frame": {
+        "x": 184,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 155
+    },
+    {
+      "filename": "Copper_Hart 3.aseprite",
+      "frame": {
+        "x": 276,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 155
+    },
+    {
+      "filename": "Copper_Hart 4.aseprite",
+      "frame": {
+        "x": 368,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 155
+    },
+    {
+      "filename": "Copper_Hart 5.aseprite",
+      "frame": {
+        "x": 460,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 155
+    },
+    {
+      "filename": "Copper_Hart 6.aseprite",
+      "frame": {
+        "x": 552,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 155
+    },
+    {
+      "filename": "Copper_Hart 7.aseprite",
+      "frame": {
+        "x": 644,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 155
+    },
+    {
+      "filename": "Copper_Hart 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 80,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Copper_Hart 9.aseprite",
+      "frame": {
+        "x": 92,
+        "y": 80,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Copper_Hart 10.aseprite",
+      "frame": {
+        "x": 184,
+        "y": 80,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Copper_Hart 11.aseprite",
+      "frame": {
+        "x": 276,
+        "y": 80,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Copper_Hart 12.aseprite",
+      "frame": {
+        "x": 368,
+        "y": 80,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Copper_Hart 13.aseprite",
+      "frame": {
+        "x": 460,
+        "y": 80,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Copper_Hart 14.aseprite",
+      "frame": {
+        "x": 552,
+        "y": 80,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Copper_Hart 15.aseprite",
+      "frame": {
+        "x": 644,
+        "y": 80,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 150
+    },
+    {
+      "filename": "Copper_Hart 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 160,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Copper_Hart 17.aseprite",
+      "frame": {
+        "x": 92,
+        "y": 160,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Copper_Hart 18.aseprite",
+      "frame": {
+        "x": 184,
+        "y": 160,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Copper_Hart 19.aseprite",
+      "frame": {
+        "x": 276,
+        "y": 160,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Copper_Hart 20.aseprite",
+      "frame": {
+        "x": 368,
+        "y": 160,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Copper_Hart 21.aseprite",
+      "frame": {
+        "x": 460,
+        "y": 160,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Copper_Hart 22.aseprite",
+      "frame": {
+        "x": 552,
+        "y": 160,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 82
+    },
+    {
+      "filename": "Copper_Hart 23.aseprite",
+      "frame": {
+        "x": 644,
+        "y": 160,
+        "w": 92,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 80
+      },
+      "duration": 82
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Copper_Hart.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 736,
+      "h": 240
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Watch",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Graze",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Bound",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Far hooves",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#683437ff"
+      },
+      {
+        "name": "02  Rump & coat",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a75a3eff"
+      },
+      {
+        "name": "03  Foreground legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "04  Neck & breast",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e5b162ff"
+      },
+      {
+        "name": "05  Antler crown",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#cd9052ff"
+      },
+      {
+        "name": "06  Ears and muzzle",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e4d1bcff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Copper_Hart",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 92,
+              "h": 80
+            },
+            "pivot": {
+              "x": 46,
+              "y": 76
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

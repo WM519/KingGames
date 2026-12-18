@@ -1,0 +1,352 @@
+{
+  "frames": [
+    {
+      "filename": "Shoal 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 1.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 2.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 3.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 4.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 5.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 6.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 7.aseprite",
+      "frame": {
+        "x": 144,
+        "y": 64,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 8.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 64,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 9.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 64,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 10.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 64,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    },
+    {
+      "filename": "Shoal 11.aseprite",
+      "frame": {
+        "x": 720,
+        "y": 64,
+        "w": 144,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 64
+      },
+      "duration": 120
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Shoal.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 864,
+      "h": 128
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "School",
+        "from": 0,
+        "to": 11,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Fish",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "02  Fish",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "03  Fish",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "04  Fish",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "05  Fish",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "06  Fish",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "07  Bubbles",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#7bc7adff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Shoal",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 144,
+              "h": 64
+            },
+            "pivot": {
+              "x": 72,
+              "y": 32
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "frames": [
+    {
+      "filename": "Moonwell 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 200
+    },
+    {
+      "filename": "Moonwell 1.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 200
+    },
+    {
+      "filename": "Moonwell 2.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 200
+    },
+    {
+      "filename": "Moonwell 3.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 200
+    },
+    {
+      "filename": "Moonwell 4.aseprite",
+      "frame": {
+        "x": 704,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 200
+    },
+    {
+      "filename": "Moonwell 5.aseprite",
+      "frame": {
+        "x": 880,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 200
+    },
+    {
+      "filename": "Moonwell 6.aseprite",
+      "frame": {
+        "x": 1056,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 200
+    },
+    {
+      "filename": "Moonwell 7.aseprite",
+      "frame": {
+        "x": 1232,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 200
+    },
+    {
+      "filename": "Moonwell 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 136,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonwell 9.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 136,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonwell 10.aseprite",
+      "frame": {
+        "x": 352,
+        "y": 136,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonwell 11.aseprite",
+      "frame": {
+        "x": 528,
+        "y": 136,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonwell 12.aseprite",
+      "frame": {
+        "x": 704,
+        "y": 136,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonwell 13.aseprite",
+      "frame": {
+        "x": 880,
+        "y": 136,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonwell 14.aseprite",
+      "frame": {
+        "x": 1056,
+        "y": 136,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 115
+    },
+    {
+      "filename": "Moonwell 15.aseprite",
+      "frame": {
+        "x": 1232,
+        "y": 136,
+        "w": 176,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 136
+      },
+      "duration": 115
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Moonwell.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1408,
+      "h": 272
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Quiet",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Open",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Grotto",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#30304eff"
+      },
+      {
+        "name": "02  Rotating rift",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#8386b2ff"
+      },
+      {
+        "name": "03  Storm basalt",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#3a5e76ff"
+      },
+      {
+        "name": "04  Runes",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c27085ff"
+      },
+      {
+        "name": "05  Coral & wrack",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#2c504bff"
+      },
+      {
+        "name": "06  Tide foam",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Moonwell",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 176,
+              "h": 136
+            },
+            "pivot": {
+              "x": 88,
+              "y": 132
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,837 @@
+{
+  "frames": [
+    {
+      "filename": "B10_Highwater_Keep 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 1.aseprite",
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 2.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 3.aseprite",
+      "frame": {
+        "x": 1152,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 4.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 5.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 6.aseprite",
+      "frame": {
+        "x": 2304,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 7.aseprite",
+      "frame": {
+        "x": 2688,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 320,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 9.aseprite",
+      "frame": {
+        "x": 384,
+        "y": 320,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 10.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 320,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 11.aseprite",
+      "frame": {
+        "x": 1152,
+        "y": 320,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 12.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 320,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 13.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 320,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 14.aseprite",
+      "frame": {
+        "x": 2304,
+        "y": 320,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 15.aseprite",
+      "frame": {
+        "x": 2688,
+        "y": 320,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 640,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 17.aseprite",
+      "frame": {
+        "x": 384,
+        "y": 640,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 18.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 640,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 19.aseprite",
+      "frame": {
+        "x": 1152,
+        "y": 640,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 20.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 640,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 21.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 640,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 22.aseprite",
+      "frame": {
+        "x": 2304,
+        "y": 640,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 23.aseprite",
+      "frame": {
+        "x": 2688,
+        "y": 640,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B10_Highwater_Keep 24.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 960,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 25.aseprite",
+      "frame": {
+        "x": 384,
+        "y": 960,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 26.aseprite",
+      "frame": {
+        "x": 768,
+        "y": 960,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 27.aseprite",
+      "frame": {
+        "x": 1152,
+        "y": 960,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 28.aseprite",
+      "frame": {
+        "x": 1536,
+        "y": 960,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 29.aseprite",
+      "frame": {
+        "x": 1920,
+        "y": 960,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 30.aseprite",
+      "frame": {
+        "x": 2304,
+        "y": 960,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    },
+    {
+      "filename": "B10_Highwater_Keep 31.aseprite",
+      "frame": {
+        "x": 2688,
+        "y": 960,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "duration": 110
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "B10_Highwater_Keep.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 3072,
+      "h": 1280
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Closed",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Raise",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Open",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Lower",
+        "from": 24,
+        "to": 31,
+        "direction": "forward",
+        "color": "#a8abceff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Spires",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "02  Dawn banner",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ed6648ff"
+      },
+      {
+        "name": "03  High hall",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#b49784ff"
+      },
+      {
+        "name": "04  Curtain walls",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#947d79ff"
+      },
+      {
+        "name": "05  Iron portcullis",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#566588ff"
+      },
+      {
+        "name": "06  Clear gate arch",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d3b794ff"
+      },
+      {
+        "name": "07  Gatehouse",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "08  Sea towers",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#59929aff"
+      },
+      {
+        "name": "09  Turret pennants",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "10  Ivy & stonecrop",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#688457ff"
+      },
+      {
+        "name": "11  Gate fires",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "B10_Highwater_Keep",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 384,
+              "h": 320
+            },
+            "pivot": {
+              "x": 192,
+              "y": 316
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

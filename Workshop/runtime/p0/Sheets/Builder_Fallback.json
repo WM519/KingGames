@@ -1,0 +1,150 @@
+{ "frames": [
+   {
+    "filename": "Builder_Fallback 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 65
+   },
+   {
+    "filename": "Builder_Fallback 1.aseprite",
+    "frame": { "x": 80, "y": 0, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 65
+   },
+   {
+    "filename": "Builder_Fallback 2.aseprite",
+    "frame": { "x": 160, "y": 0, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 65
+   },
+   {
+    "filename": "Builder_Fallback 3.aseprite",
+    "frame": { "x": 240, "y": 0, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 65
+   },
+   {
+    "filename": "Builder_Fallback 4.aseprite",
+    "frame": { "x": 320, "y": 0, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 65
+   },
+   {
+    "filename": "Builder_Fallback 5.aseprite",
+    "frame": { "x": 400, "y": 0, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 65
+   },
+   {
+    "filename": "Builder_Fallback 6.aseprite",
+    "frame": { "x": 480, "y": 0, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 90
+   },
+   {
+    "filename": "Builder_Fallback 7.aseprite",
+    "frame": { "x": 0, "y": 64, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 90
+   },
+   {
+    "filename": "Builder_Fallback 8.aseprite",
+    "frame": { "x": 80, "y": 64, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 90
+   },
+   {
+    "filename": "Builder_Fallback 9.aseprite",
+    "frame": { "x": 160, "y": 64, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 90
+   },
+   {
+    "filename": "Builder_Fallback 10.aseprite",
+    "frame": { "x": 240, "y": 64, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 90
+   },
+   {
+    "filename": "Builder_Fallback 11.aseprite",
+    "frame": { "x": 320, "y": 64, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 90
+   },
+   {
+    "filename": "Builder_Fallback 12.aseprite",
+    "frame": { "x": 400, "y": 64, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 90
+   },
+   {
+    "filename": "Builder_Fallback 13.aseprite",
+    "frame": { "x": 480, "y": 64, "w": 80, "h": 64 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 64 },
+    "sourceSize": { "w": 80, "h": 64 },
+    "duration": 90
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3-rc4-dev",
+  "image": "Builder_Fallback.png",
+  "format": "RGBA8888",
+  "size": { "w": 560, "h": 128 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Hurt", "from": 0, "to": 5, "direction": "forward", "color": "#4ba69aff" },
+   { "name": "Retreat", "from": 6, "to": 13, "direction": "forward", "color": "#f4ad32ff" }
+  ],
+  "layers": [
+   { "name": "Legs", "opacity": 255, "blendMode": "normal", "color": "#7992acff" },
+   { "name": "Apron and scarf", "opacity": 255, "blendMode": "normal", "color": "#d94843ff" },
+   { "name": "Hammer", "opacity": 255, "blendMode": "normal", "color": "#c37c4bff" },
+   { "name": "Debris", "opacity": 255, "blendMode": "normal", "color": "#ffd458ff" }
+  ],
+  "slices": [
+   { "name": "Builder_Fallback", "keys": [{ "frame": 0, "bounds": {"x": 0, "y": 0, "w": 80, "h": 64 }, "pivot": {"x": 40, "y": 60 } }] }
+  ]
+ }
+}

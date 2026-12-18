@@ -1,0 +1,612 @@
+{
+  "frames": [
+    {
+      "filename": "Hare 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Hare 1.aseprite",
+      "frame": {
+        "x": 44,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Hare 2.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Hare 3.aseprite",
+      "frame": {
+        "x": 132,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Hare 4.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Hare 5.aseprite",
+      "frame": {
+        "x": 220,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Hare 6.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Hare 7.aseprite",
+      "frame": {
+        "x": 308,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Hare 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 36,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Hare 9.aseprite",
+      "frame": {
+        "x": 44,
+        "y": 36,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Hare 10.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 36,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Hare 11.aseprite",
+      "frame": {
+        "x": 132,
+        "y": 36,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Hare 12.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 36,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Hare 13.aseprite",
+      "frame": {
+        "x": 220,
+        "y": 36,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Hare 14.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 36,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Hare 15.aseprite",
+      "frame": {
+        "x": 308,
+        "y": 36,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Hare 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 72,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hare 17.aseprite",
+      "frame": {
+        "x": 44,
+        "y": 72,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hare 18.aseprite",
+      "frame": {
+        "x": 88,
+        "y": 72,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hare 19.aseprite",
+      "frame": {
+        "x": 132,
+        "y": 72,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hare 20.aseprite",
+      "frame": {
+        "x": 176,
+        "y": 72,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hare 21.aseprite",
+      "frame": {
+        "x": 220,
+        "y": 72,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hare 22.aseprite",
+      "frame": {
+        "x": 264,
+        "y": 72,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 80
+    },
+    {
+      "filename": "Hare 23.aseprite",
+      "frame": {
+        "x": 308,
+        "y": 72,
+        "w": 44,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 36
+      },
+      "duration": 80
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Hare.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 352,
+      "h": 108
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Graze",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "Listen",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Bound",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Far paws",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#817082ff"
+      },
+      {
+        "name": "02  Winter coat",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c4afb0ff"
+      },
+      {
+        "name": "03  Muzzle & ears",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e4d1bcff"
+      },
+      {
+        "name": "04  Near paws",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#d3b794ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Hare",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 44,
+              "h": 36
+            },
+            "pivot": {
+              "x": 22,
+              "y": 32
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

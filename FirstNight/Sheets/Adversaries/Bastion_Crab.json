@@ -1,0 +1,1135 @@
+{
+  "frames": [
+    {
+      "filename": "Bastion_Crab 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bastion_Crab 1.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bastion_Crab 2.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 96,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bastion_Crab 3.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 96,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bastion_Crab 4.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bastion_Crab 5.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 192,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bastion_Crab 6.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 288,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bastion_Crab 7.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 288,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 145
+    },
+    {
+      "filename": "Bastion_Crab 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 384,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Bastion_Crab 9.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 384,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Bastion_Crab 10.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 480,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Bastion_Crab 11.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 480,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Bastion_Crab 12.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 576,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Bastion_Crab 13.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 576,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Bastion_Crab 14.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 672,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Bastion_Crab 15.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 672,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 142
+    },
+    {
+      "filename": "Bastion_Crab 16.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 768,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 127
+    },
+    {
+      "filename": "Bastion_Crab 17.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 768,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 127
+    },
+    {
+      "filename": "Bastion_Crab 18.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 864,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 127
+    },
+    {
+      "filename": "Bastion_Crab 19.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 864,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 127
+    },
+    {
+      "filename": "Bastion_Crab 20.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 960,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 127
+    },
+    {
+      "filename": "Bastion_Crab 21.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 960,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 127
+    },
+    {
+      "filename": "Bastion_Crab 22.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1056,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 127
+    },
+    {
+      "filename": "Bastion_Crab 23.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 1056,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 127
+    },
+    {
+      "filename": "Bastion_Crab 24.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1152,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 155
+    },
+    {
+      "filename": "Bastion_Crab 25.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 1152,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 130
+    },
+    {
+      "filename": "Bastion_Crab 26.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1248,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Bastion_Crab 27.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 1248,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 165
+    },
+    {
+      "filename": "Bastion_Crab 28.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1344,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 85
+    },
+    {
+      "filename": "Bastion_Crab 29.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 1344,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Bastion_Crab 30.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1440,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 135
+    },
+    {
+      "filename": "Bastion_Crab 31.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 1440,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 225
+    },
+    {
+      "filename": "Bastion_Crab 32.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1536,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Bastion_Crab 33.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 1536,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Bastion_Crab 34.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1632,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Bastion_Crab 35.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 1632,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Bastion_Crab 36.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1728,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Bastion_Crab 37.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 1728,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 78
+    },
+    {
+      "filename": "Bastion_Crab 38.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1824,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Bastion_Crab 39.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 1824,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Bastion_Crab 40.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 1920,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Bastion_Crab 41.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 1920,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Bastion_Crab 42.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 2016,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Bastion_Crab 43.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 2016,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Bastion_Crab 44.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 2112,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 95
+    },
+    {
+      "filename": "Bastion_Crab 45.aseprite",
+      "frame": {
+        "x": 160,
+        "y": 2112,
+        "w": 160,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 96
+      },
+      "duration": 95
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "Bastion_Crab.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 320,
+      "h": 2208
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "March",
+        "from": 8,
+        "to": 15,
+        "direction": "forward",
+        "color": "#f4ad32ff"
+      },
+      {
+        "name": "Brace",
+        "from": 16,
+        "to": 23,
+        "direction": "forward",
+        "color": "#d94843ff"
+      },
+      {
+        "name": "Crush",
+        "from": 24,
+        "to": 31,
+        "direction": "forward",
+        "color": "#a8abceff"
+      },
+      {
+        "name": "Hurt",
+        "from": 32,
+        "to": 37,
+        "direction": "forward",
+        "color": "#93a755ff"
+      },
+      {
+        "name": "Fall",
+        "from": 38,
+        "to": 45,
+        "direction": "forward",
+        "color": "#e1a55eff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Crab legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#205163ff"
+      },
+      {
+        "name": "02  Lower armour",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "03  Near legs",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      },
+      {
+        "name": "04  Castle shell",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#74616bff"
+      },
+      {
+        "name": "05  Tusk and visor",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#328789ff"
+      },
+      {
+        "name": "06  Battering beam",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#a75a3eff"
+      },
+      {
+        "name": "07  Sundering",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ff9161ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "Bastion_Crab",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 160,
+              "h": 96
+            },
+            "pivot": {
+              "x": 80,
+              "y": 92
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

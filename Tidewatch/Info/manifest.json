@@ -1,0 +1,3871 @@
+{
+  "schema_version": 1,
+  "project": "Tidewatch / 暮潮王国",
+  "created_at": "2026-12-17",
+  "art_direction_brief": "README.md",
+  "source_record": "Info/Provenance.md",
+  "palette": "Info/Tidewatch.gpl",
+  "assets": [
+    {
+      "id": "01_Dawn_King",
+      "role": "曙光国王",
+      "type": "Characters",
+      "path": "PNG/Characters/01_Dawn_King.png",
+      "files": {
+        "ase": "Aseprite/Characters/01_Dawn_King.aseprite",
+        "png": "PNG/Characters/01_Dawn_King.png",
+        "sheet": "Sheets/Characters/01_Dawn_King.png",
+        "json": "Sheets/Characters/01_Dawn_King.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "112x88",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 12,
+        "anchor": {
+          "x": 56,
+          "y": 84
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 36,
+        "layers": [
+          {
+            "name": "01  Far legs",
+            "zh": "远侧马腿",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 18
+          },
+          {
+            "name": "02  Tail & wisps",
+            "zh": "马尾",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 31
+          },
+          {
+            "name": "03  Near legs",
+            "zh": "近侧马腿",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 18
+          },
+          {
+            "name": "04  Midnight mare",
+            "zh": "夜色战马",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 30
+          },
+          {
+            "name": "05  Head & forelock",
+            "zh": "马头与额鬃",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 28
+          },
+          {
+            "name": "06  Saddle & reins",
+            "zh": "马鞍与缰绳",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 24
+          },
+          {
+            "name": "07  Mantle",
+            "zh": "披风",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 36
+          },
+          {
+            "name": "08  Rider & boots",
+            "zh": "骑手与靴",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 14
+          },
+          {
+            "name": "09  Face & hair",
+            "zh": "脸与头发",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 24
+          },
+          {
+            "name": "10  Crown",
+            "zh": "王冠",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 25
+          },
+          {
+            "name": "11  Offering hand",
+            "zh": "投币手臂",
+            "visible": true,
+            "cels": 12,
+            "unique_images": 12
+          },
+          {
+            "name": "12  Coin",
+            "zh": "金币",
+            "visible": true,
+            "cels": 10,
+            "unique_images": 10
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          105,
+          90,
+          90,
+          100,
+          80,
+          75,
+          80,
+          85,
+          90,
+          85,
+          80,
+          90
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Gallop",
+            "title": "疾驰",
+            "a": 16,
+            "b": 23
+          },
+          {
+            "key": "Give",
+            "title": "投币",
+            "a": 24,
+            "b": 35
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "cf83e94cfd37583ad72f6567716c60f6fe8e640a85b8b442e0d0359a6fa5c2e5",
+          "png": "adbd5899840f5d640e380f4b92929e934142a8a04556625ac48469de1e4a2d52",
+          "sheet": "c01b8a6da0ce5af13c030b804a3976fe393fcf8daf3caccc929565c02b3a7509",
+          "json": "c6a3a5fe157c90cab87df63b95705ccb57f1e8b92a60736e9d80645e4b3667fe"
+        }
+      }
+    },
+    {
+      "id": "02_Tide_Queen",
+      "role": "潮汐女王",
+      "type": "Characters",
+      "path": "PNG/Characters/02_Tide_Queen.png",
+      "files": {
+        "ase": "Aseprite/Characters/02_Tide_Queen.aseprite",
+        "png": "PNG/Characters/02_Tide_Queen.png",
+        "sheet": "Sheets/Characters/02_Tide_Queen.png",
+        "json": "Sheets/Characters/02_Tide_Queen.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "112x88",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 12,
+        "anchor": {
+          "x": 56,
+          "y": 84
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 36,
+        "layers": [
+          {
+            "name": "01  Far legs",
+            "zh": "远侧鹿腿",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 18
+          },
+          {
+            "name": "02  Tail",
+            "zh": "鹿尾",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 31
+          },
+          {
+            "name": "03  Near legs",
+            "zh": "近侧鹿腿",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 18
+          },
+          {
+            "name": "04  Ivory stag",
+            "zh": "白鹿",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 24
+          },
+          {
+            "name": "05  Head & antlers",
+            "zh": "鹿头与角",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 28
+          },
+          {
+            "name": "06  Saddle & reins",
+            "zh": "鞍与缰绳",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 24
+          },
+          {
+            "name": "07  Mantle",
+            "zh": "披风",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 36
+          },
+          {
+            "name": "08  Rider & boots",
+            "zh": "骑手与靴",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 14
+          },
+          {
+            "name": "09  Face & hair",
+            "zh": "脸与头发",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 33
+          },
+          {
+            "name": "10  Crown",
+            "zh": "王冠",
+            "visible": true,
+            "cels": 36,
+            "unique_images": 27
+          },
+          {
+            "name": "11  Offering hand",
+            "zh": "投币手臂",
+            "visible": true,
+            "cels": 12,
+            "unique_images": 12
+          },
+          {
+            "name": "12  Coin",
+            "zh": "金币",
+            "visible": true,
+            "cels": 10,
+            "unique_images": 10
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          105,
+          90,
+          90,
+          100,
+          80,
+          75,
+          80,
+          85,
+          90,
+          85,
+          80,
+          90
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Gallop",
+            "title": "疾驰",
+            "a": 16,
+            "b": 23
+          },
+          {
+            "key": "Give",
+            "title": "投币",
+            "a": 24,
+            "b": 35
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "42dbd922a6c54f647246306f66f5a805cb7c19408b3a992bfb8cb1423c5cabd8",
+          "png": "7c27fc858d4dbc8cdb74b61242aa68431822c52cf22371f284a1a7b1cad3e88f",
+          "sheet": "9a01cfb686335c3eb5d8fa4ea7e422c5ad882bcc152e08d37d067c5a985c520c",
+          "json": "34d583fcb79e11abc08f9e99c69bb786d59333ba69cc9d08eae3d3ede38e6d6e"
+        }
+      }
+    },
+    {
+      "id": "03_Archer",
+      "role": "林地弓手",
+      "type": "Characters",
+      "path": "PNG/Characters/03_Archer.png",
+      "files": {
+        "ase": "Aseprite/Characters/03_Archer.aseprite",
+        "png": "PNG/Characters/03_Archer.png",
+        "sheet": "Sheets/Characters/03_Archer.png",
+        "json": "Sheets/Characters/03_Archer.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "72x64",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 36,
+          "y": 60
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 24,
+        "layers": [
+          {
+            "name": "01  Boots & stride",
+            "zh": "靴与步伐",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 12
+          },
+          {
+            "name": "02  Quiver",
+            "zh": "箭筒",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 17
+          },
+          {
+            "name": "03  Cloak & tunic",
+            "zh": "披肩与上衣",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 17
+          },
+          {
+            "name": "04  Hood & feather",
+            "zh": "兜帽与翎羽",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 17
+          },
+          {
+            "name": "05  Bow & shaft",
+            "zh": "弓箭",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 18
+          },
+          {
+            "name": "06  Bow arm",
+            "zh": "拉弓手臂",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 18
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          130,
+          100,
+          100,
+          150,
+          140,
+          180,
+          75,
+          140
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Shoot",
+            "title": "射箭",
+            "a": 16,
+            "b": 23
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "aa85a72c8b62f9bd0027b56970b878dad0e4992da7f01d54378ebbd2f0b8d469",
+          "png": "ea24dce3f46ebb231ff7cd4dc44a74845c03faa553a4ae4607854a9ab75a1034",
+          "sheet": "7afa3b2b5275eb434e91cbb49dd7010758a2bc552ada56d708f12fff73cd5f8a",
+          "json": "ee22e5079c05657554eb774e011af658621d6df8ebd8face5cf3e1fc259a1eaf"
+        }
+      }
+    },
+    {
+      "id": "04_Builder",
+      "role": "赤巾工匠",
+      "type": "Characters",
+      "path": "PNG/Characters/04_Builder.png",
+      "files": {
+        "ase": "Aseprite/Characters/04_Builder.aseprite",
+        "png": "PNG/Characters/04_Builder.png",
+        "sheet": "Sheets/Characters/04_Builder.png",
+        "json": "Sheets/Characters/04_Builder.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "80x64",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 40,
+          "y": 60
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 24,
+        "layers": [
+          {
+            "name": "01  Boots & stride",
+            "zh": "靴与步伐",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 18
+          },
+          {
+            "name": "02  Folded sleeve",
+            "zh": "后侧衣袖",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 17
+          },
+          {
+            "name": "03  Work apron",
+            "zh": "工匠围裙",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 17
+          },
+          {
+            "name": "04  Beard & kerchief",
+            "zh": "胡须与头巾",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 22
+          },
+          {
+            "name": "05  Sledgehammer",
+            "zh": "大锤",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          },
+          {
+            "name": "06  Hammer arm",
+            "zh": "挥锤手臂",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          120,
+          100,
+          160,
+          100,
+          70,
+          80,
+          140,
+          120
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Strike",
+            "title": "挥锤",
+            "a": 16,
+            "b": 23
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "0dd1acfb908f801fe52950f9d6c6ff88e92a577ac5eabc7eded58fad183e128b",
+          "png": "a435f95a14d51da8c671052c689f104e94925a66f7075ba5406233e72ffa2502",
+          "sheet": "4e4fdafeafce00d30a61a0776560b904e9c6927b26ba6f1b6ddb4fbfc68a9a5c",
+          "json": "3acd283debafd3d4f690db0604539b92c82c8421d84e9f05637490afe80b0db1"
+        }
+      }
+    },
+    {
+      "id": "05_Knight",
+      "role": "日徽骑士",
+      "type": "Characters",
+      "path": "PNG/Characters/05_Knight.png",
+      "files": {
+        "ase": "Aseprite/Characters/05_Knight.aseprite",
+        "png": "PNG/Characters/05_Knight.png",
+        "sheet": "Sheets/Characters/05_Knight.png",
+        "json": "Sheets/Characters/05_Knight.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "96x72",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 48,
+          "y": 68
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 24,
+        "layers": [
+          {
+            "name": "01  Boots & stride",
+            "zh": "靴与步伐",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 16
+          },
+          {
+            "name": "02  Crimson mantle",
+            "zh": "红披风",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 22
+          },
+          {
+            "name": "03  Broadsword",
+            "zh": "阔剑",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 21
+          },
+          {
+            "name": "04  Plate & surcoat",
+            "zh": "板甲与外袍",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 15
+          },
+          {
+            "name": "05  Helm & panache",
+            "zh": "头盔与盔缨",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          },
+          {
+            "name": "06  Sun shield",
+            "zh": "日徽盾牌",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          100,
+          95,
+          90,
+          120,
+          210,
+          220,
+          135,
+          110
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Guard",
+            "title": "举盾",
+            "a": 16,
+            "b": 23
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "365e970a06f195e489b8d41f6df97d3413f74bc9b0b8c219d78a93b54a4c0277",
+          "png": "b8d780d23261671b5fee5e9f6a1717f1710cf749024290cb028e63a4a6dea5a1",
+          "sheet": "4f9443f096d171fc3e4af8406464f307e8102bdab3fcf58211133c107e1394ca",
+          "json": "4a8f87fb13ce7cfbb0790987cefcbd8ec5f75500cf27bd82cbbd78bf98f34cde"
+        }
+      }
+    },
+    {
+      "id": "06_Pikeman",
+      "role": "青旗枪兵",
+      "type": "Characters",
+      "path": "PNG/Characters/06_Pikeman.png",
+      "files": {
+        "ase": "Aseprite/Characters/06_Pikeman.aseprite",
+        "png": "PNG/Characters/06_Pikeman.png",
+        "sheet": "Sheets/Characters/06_Pikeman.png",
+        "json": "Sheets/Characters/06_Pikeman.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "144x88",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 72,
+          "y": 84
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 24,
+        "layers": [
+          {
+            "name": "01  Boots & stride",
+            "zh": "靴与步伐",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 17
+          },
+          {
+            "name": "02  Brigandine",
+            "zh": "铆钉甲",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          },
+          {
+            "name": "03  Kettle helm",
+            "zh": "宽檐盔",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 20
+          },
+          {
+            "name": "04  Ash pike",
+            "zh": "长枪与旗",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 21
+          },
+          {
+            "name": "05  Grip & vambrace",
+            "zh": "手掌与护臂",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          100,
+          100,
+          120,
+          130,
+          80,
+          100,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Thrust",
+            "title": "突刺",
+            "a": 16,
+            "b": 23
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "cb2f86233700b4778abe822fc6db84361826e302e0006f57028432db9df55096",
+          "png": "41a756786a41dd6ecd83f84134d674479bc1f970eae6a7863fdba6753f077281",
+          "sheet": "3b5656b404accfccaf6d778edc95b4327c8aa3996268be63d8500253cb9c80e1",
+          "json": "7426c9bdb7e9e272b5265cf3ce8fd3efdc0bb883472dbd4121cf4cfe8ab46b39"
+        }
+      }
+    },
+    {
+      "id": "07_Farmer",
+      "role": "麦田农夫",
+      "type": "Characters",
+      "path": "PNG/Characters/07_Farmer.png",
+      "files": {
+        "ase": "Aseprite/Characters/07_Farmer.aseprite",
+        "png": "PNG/Characters/07_Farmer.png",
+        "sheet": "Sheets/Characters/07_Farmer.png",
+        "json": "Sheets/Characters/07_Farmer.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "96x64",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 48,
+          "y": 60
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 24,
+        "layers": [
+          {
+            "name": "01  Boots & stride",
+            "zh": "靴与步伐",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 16
+          },
+          {
+            "name": "02  Rye basket",
+            "zh": "麦篓",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 18
+          },
+          {
+            "name": "03  Skirt & apron",
+            "zh": "裙摆与围裙",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 15
+          },
+          {
+            "name": "04  Straw hat & braid",
+            "zh": "草帽与发辫",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 20
+          },
+          {
+            "name": "05  Scythe",
+            "zh": "镰刀与手臂",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          120,
+          120,
+          110,
+          90,
+          85,
+          110,
+          120,
+          140
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Reap",
+            "title": "收割",
+            "a": 16,
+            "b": 23
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "e601c36ee132ff5fd5f8703a8604d5b9a63d154dee8f8574307ec1f72be1219c",
+          "png": "72a20fe2db9939c261913b380fb29762b3085092566311f142f66cb1e479c803",
+          "sheet": "1ad2f92043387fce67fee0140bbf684d77e4018c1eacdb993df8779535299ee1",
+          "json": "deaf833eac0b897bf4e950132f55a338befd271d5e28fa78703fd3e41cba6f3a"
+        }
+      }
+    },
+    {
+      "id": "08_Wayfarer",
+      "role": "行囊旅人",
+      "type": "Characters",
+      "path": "PNG/Characters/08_Wayfarer.png",
+      "files": {
+        "ase": "Aseprite/Characters/08_Wayfarer.aseprite",
+        "png": "PNG/Characters/08_Wayfarer.png",
+        "sheet": "Sheets/Characters/08_Wayfarer.png",
+        "json": "Sheets/Characters/08_Wayfarer.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "64x64",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 32,
+          "y": 60
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 24,
+        "layers": [
+          {
+            "name": "01  Boots & stride",
+            "zh": "靴与步伐",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 16
+          },
+          {
+            "name": "02  Bindle",
+            "zh": "行囊",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 22
+          },
+          {
+            "name": "03  Patched jerkin",
+            "zh": "补丁短衣",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 15
+          },
+          {
+            "name": "04  Hair & neckerchief",
+            "zh": "头发与领巾",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 15
+          },
+          {
+            "name": "05  Shoulder grip",
+            "zh": "握杆的手",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 15
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          140,
+          120,
+          115,
+          150,
+          200,
+          240,
+          150,
+          120
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Ask",
+            "title": "伸手",
+            "a": 16,
+            "b": 23
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "b8f80afa5347aec68ba385c35533b0d176e2e49958463346a790e3ccb4dd26ec",
+          "png": "14cdd00875eae953cdc8cf11214469fc389461c1d68b9ece8cb1ba09c1babfd9",
+          "sheet": "e596ae4c129f1f2eb01e730a27bb4e7352190f8e2fcfd5f1c57c68ce1d150b42",
+          "json": "b62c5037c51a407771aa51bb95f96452e791ad2f8059476ef6da1f6b5fe8b9fb"
+        }
+      }
+    },
+    {
+      "id": "09_Treasurer",
+      "role": "王室司库",
+      "type": "Characters",
+      "path": "PNG/Characters/09_Treasurer.png",
+      "files": {
+        "ase": "Aseprite/Characters/09_Treasurer.aseprite",
+        "png": "PNG/Characters/09_Treasurer.png",
+        "sheet": "Sheets/Characters/09_Treasurer.png",
+        "json": "Sheets/Characters/09_Treasurer.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "64x64",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 32,
+          "y": 60
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 24,
+        "layers": [
+          {
+            "name": "01  Boots & stride",
+            "zh": "靴与步伐",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 16
+          },
+          {
+            "name": "02  Coin purse & hand",
+            "zh": "金币与手",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          },
+          {
+            "name": "03  Brocade coat",
+            "zh": "织锦外衣",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 15
+          },
+          {
+            "name": "04  Velvet cap & beard",
+            "zh": "绒帽与胡须",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 20
+          },
+          {
+            "name": "05  Ledger",
+            "zh": "账本",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 15
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          130,
+          110,
+          90,
+          100,
+          125,
+          105,
+          100,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Coin",
+            "title": "抛币",
+            "a": 16,
+            "b": 23
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "483894de7dc719a6cfa9fba55e7cd2cbcda52118da3f98fd4ac99ab124b6ddfa",
+          "png": "eb32f10f94e10deb155b26382746c01c877e2a3e7f181f8f0f2ec241cd8bcd93",
+          "sheet": "33ec94948d7ea9a9d67de1711bb01f757f2f13300b4bc34272e69605cfc27089",
+          "json": "5dabf024e7cdc9263a28f13167a8a8044e6523609709093ac84fbc490d514f43"
+        }
+      }
+    },
+    {
+      "id": "10_Lantern_Keeper",
+      "role": "提灯守夜人",
+      "type": "Characters",
+      "path": "PNG/Characters/10_Lantern_Keeper.png",
+      "files": {
+        "ase": "Aseprite/Characters/10_Lantern_Keeper.aseprite",
+        "png": "PNG/Characters/10_Lantern_Keeper.png",
+        "sheet": "Sheets/Characters/10_Lantern_Keeper.png",
+        "json": "Sheets/Characters/10_Lantern_Keeper.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "88x72",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 44,
+          "y": 68
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 24,
+        "layers": [
+          {
+            "name": "01  Boots & stride",
+            "zh": "靴与步伐",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 12
+          },
+          {
+            "name": "02  Indigo train",
+            "zh": "靛蓝裙裾",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 22
+          },
+          {
+            "name": "03  Robe & braid",
+            "zh": "长袍与饰带",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 11
+          },
+          {
+            "name": "04  Cowl & silvery locks",
+            "zh": "兜帽与银发",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          },
+          {
+            "name": "05  Crook",
+            "zh": "弯头灯杖",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 18
+          },
+          {
+            "name": "06  Lamp & fireflies",
+            "zh": "风灯与萤火",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 24
+          },
+          {
+            "name": "07  Reaching hand",
+            "zh": "伸出的手",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 17
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          160,
+          130,
+          120,
+          175,
+          200,
+          180,
+          125,
+          130
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Kindle",
+            "title": "举灯",
+            "a": 16,
+            "b": 23
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "7e7394f5393c3244ca04df3c1630ba508cdca97d37de6d031708fb941a48febe",
+          "png": "d8acb02155053305a367887f3fd7f2e438e1548346d9c7fff415cdb942d6116e",
+          "sheet": "8345577cf3a33f57e94b7b9c5484654599d002f7b5e91e31ea4eb55e237d242a",
+          "json": "b3528a00ba2329ceace43369a7382f7b48d3bd90db22f5a94b3895c9f4306ea1"
+        }
+      }
+    },
+    {
+      "id": "11_Caravan",
+      "role": "驮驴行商",
+      "type": "Characters",
+      "path": "PNG/Characters/11_Caravan.png",
+      "files": {
+        "ase": "Aseprite/Characters/11_Caravan.aseprite",
+        "png": "PNG/Characters/11_Caravan.png",
+        "sheet": "Sheets/Characters/11_Caravan.png",
+        "json": "Sheets/Characters/11_Caravan.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "128x64",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 64,
+          "y": 60
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 24,
+        "layers": [
+          {
+            "name": "01  Boots & stride",
+            "zh": "行商步伐",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 12
+          },
+          {
+            "name": "01  Far hooves",
+            "zh": "远侧驴腿",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 10
+          },
+          {
+            "name": "02  Tail & coat",
+            "zh": "驴尾与身体",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 14
+          },
+          {
+            "name": "03  Near hooves",
+            "zh": "近侧驴腿",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 10
+          },
+          {
+            "name": "04  Velvet ears",
+            "zh": "驴头与长耳",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 20
+          },
+          {
+            "name": "05  Luggage",
+            "zh": "驮载货物",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 5
+          },
+          {
+            "name": "06  Lead rope",
+            "zh": "缰绳",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 15
+          },
+          {
+            "name": "07  Travelling merchant",
+            "zh": "行商服饰与头部",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 17
+          },
+          {
+            "name": "08  Greeting",
+            "zh": "招手",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 18
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          130,
+          130,
+          130,
+          130,
+          130,
+          130,
+          130,
+          130
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Walk",
+            "title": "行走",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Greet",
+            "title": "招手",
+            "a": 16,
+            "b": 23
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "ceadd96377d7bce6844402864bf247d6bb5761ff58085addc1c08f3a2d3ea97b",
+          "png": "31fc73afcacf55105f5437174662e1405f255b2c9df7c58533622c9b029727a0",
+          "sheet": "4dae7d57cea579acd999d8e9fafe42c01847a3f751daefc34c2d2673a2e1502d",
+          "json": "f8d568030859d020682e3517559ab1cb4584e8285cbbc87a15aaa52d4e63ec39"
+        }
+      }
+    },
+    {
+      "id": "12_Reef_Hook",
+      "role": "潮壳钩兵",
+      "type": "Characters",
+      "path": "PNG/Characters/12_Reef_Hook.png",
+      "files": {
+        "ase": "Aseprite/Characters/12_Reef_Hook.aseprite",
+        "png": "PNG/Characters/12_Reef_Hook.png",
+        "sheet": "Sheets/Characters/12_Reef_Hook.png",
+        "json": "Sheets/Characters/12_Reef_Hook.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "88x60",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 44,
+          "y": 56
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 24,
+        "layers": [
+          {
+            "name": "01  Far legs",
+            "zh": "远侧步足",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          },
+          {
+            "name": "02  Whelk shell",
+            "zh": "螺壳",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 18
+          },
+          {
+            "name": "03  Near legs",
+            "zh": "近侧步足",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 19
+          },
+          {
+            "name": "04  Claw & belt",
+            "zh": "前螯与腰带",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 18
+          },
+          {
+            "name": "05  Coral mask",
+            "zh": "珊瑚面具",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 21
+          },
+          {
+            "name": "06  Brass hook",
+            "zh": "铜钩",
+            "visible": true,
+            "cels": 24,
+            "unique_images": 18
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          95,
+          95,
+          95,
+          95,
+          95,
+          95,
+          95,
+          95,
+          110,
+          90,
+          120,
+          85,
+          75,
+          90,
+          90,
+          160
+        ],
+        "tags_0_based": [
+          {
+            "key": "Idle",
+            "title": "待机",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Skitter",
+            "title": "疾行",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Hook",
+            "title": "挥钩",
+            "a": 16,
+            "b": 23
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "48ca536679a94b2466cdf8c997a5e9055c58bcc77dc1d5e34c874366ace47379",
+          "png": "134a22446aea0aa83269a783719f4e27415f7eb2167ea9abd38766faae262da2",
+          "sheet": "fb8bafb2b1e0fea6b4cc294d932e0a0d0f8a23904cad7ac4be1fb4e68d98518c",
+          "json": "e27e2dfa91aa0369880e93a7c5db598e7c2c73d595688e78ad04d1f422e5ee49"
+        }
+      }
+    },
+    {
+      "id": "B01_Camp",
+      "role": "旅人营地",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B01_Camp.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B01_Camp.aseprite",
+        "png": "PNG/Buildings/B01_Camp.png",
+        "sheet": "Sheets/Buildings/B01_Camp.png",
+        "json": "Sheets/Buildings/B01_Camp.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "176x112",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 88,
+          "y": 108
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 8,
+        "layers": [
+          {
+            "name": "01  Rear stakes & bed",
+            "zh": "帐杆与铺盖",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Canvas shelter",
+            "zh": "帐篷",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Road ribbon",
+            "zh": "飘带",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "04  Camp stores",
+            "zh": "营地物资",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "05  Embers & tent lamp",
+            "zh": "篝火与帐灯",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "06  Hearth stones",
+            "zh": "灶石与锅架",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Loop",
+            "title": "循环",
+            "a": 0,
+            "b": 7
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "f736fdfce3a2e48a5649de096e8c77c6de8727e446ce5bda7f21a88c5d9c9e42",
+          "png": "27e3636d2f48fa6636c93e7c8c05c7a791c68dd1975c9ca77104a2b1223985fc",
+          "sheet": "670b489d8e0d40ea4288851521c3782913ef34a04c1a00d9f682b12a2d47f7f1",
+          "json": "ed2207b899c3e50bb13a67fdd3123b638d872bc43da3026d885fcbc667ad204a"
+        }
+      }
+    },
+    {
+      "id": "B02_Palisade",
+      "role": "尖木栅墙",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B02_Palisade.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B02_Palisade.aseprite",
+        "png": "PNG/Buildings/B02_Palisade.png",
+        "sheet": "Sheets/Buildings/B02_Palisade.png",
+        "json": "Sheets/Buildings/B02_Palisade.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "112x88",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 56,
+          "y": 84
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 8,
+        "layers": [
+          {
+            "name": "01  Sharpened cedar",
+            "zh": "尖木桩",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Lashings & braces",
+            "zh": "绳结与斜撑",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Outpost sign",
+            "zh": "守军旗帜",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "04  Thistles",
+            "zh": "野草",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "05  Ember torch",
+            "zh": "火把",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Loop",
+            "title": "循环",
+            "a": 0,
+            "b": 7
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "738393ce4c10577055aca65443865dbe94dc205bc79b8806e73d05eeaba0bd05",
+          "png": "35ce9d20143c72524fc46a110dcc72f3bbc339948a1d72503633dbf6fa030e22",
+          "sheet": "7f2a651bd71c51212bb760433d0937aed2894ad0ce96ff9376c0be1ac5c47c4f",
+          "json": "da6ee1647d2f3073829d1e61d30e0cb8ecf795963725166dc463eaee1391faea"
+        }
+      }
+    },
+    {
+      "id": "B03_Rampart",
+      "role": "石砌城墙",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B03_Rampart.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B03_Rampart.aseprite",
+        "png": "PNG/Buildings/B03_Rampart.png",
+        "sheet": "Sheets/Buildings/B03_Rampart.png",
+        "json": "Sheets/Buildings/B03_Rampart.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "128x112",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 64,
+          "y": 108
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 8,
+        "layers": [
+          {
+            "name": "01  Coursed stone",
+            "zh": "石块墙面",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Battlements",
+            "zh": "城垛",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Royal banner",
+            "zh": "王室旗帜",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "04  Ivy & rubble",
+            "zh": "藤蔓与碎石",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "05  Sconces",
+            "zh": "火把",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Loop",
+            "title": "循环",
+            "a": 0,
+            "b": 7
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "b23d43c1020c9ec67919c00c6a532f88c35bf27f17c5958f36f3ba0b0bc0a761",
+          "png": "4326e4c55b8ea780f023235e87e1c4d2d5ec8c460baae955023fabc472a9e6f7",
+          "sheet": "5565047a50a950813a87e350046ccd5658af17814f4ada1d75cb53984abb90e8",
+          "json": "27db1ab31e45918b10ce6625bb3c7fabc77cb9a1604276d376f4440e5135177c"
+        }
+      }
+    },
+    {
+      "id": "B04_Watchtower",
+      "role": "林哨箭塔",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B04_Watchtower.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B04_Watchtower.aseprite",
+        "png": "PNG/Buildings/B04_Watchtower.png",
+        "sheet": "Sheets/Buildings/B04_Watchtower.png",
+        "json": "Sheets/Buildings/B04_Watchtower.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "144x224",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 72,
+          "y": 220
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 8,
+        "layers": [
+          {
+            "name": "01  Rear trusses",
+            "zh": "背面支架",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Stone footings",
+            "zh": "石基",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Frame & braces",
+            "zh": "梁柱与梯子",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "Archer • optional",
+            "zh": "驻守弓手（可选）",
+            "visible": false,
+            "cels": 8,
+            "unique_images": 6
+          },
+          {
+            "name": "04  Parapet",
+            "zh": "护栏",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "05  Sun standard",
+            "zh": "日徽旗",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "06  Eaves & shutters",
+            "zh": "檐口",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "07  Curved slate roof",
+            "zh": "青瓦屋顶",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "08  Forked pennant",
+            "zh": "燕尾旗",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "09  Moss & wildflowers",
+            "zh": "苔藓与野花",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "10  Watch light",
+            "zh": "塔灯",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 6
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Loop",
+            "title": "循环",
+            "a": 0,
+            "b": 7
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "4f3a0c0dbd921596b204a22e820714a0ca606a9857560b2f5611feff1556f80a",
+          "png": "3b3554d47cd106b6af33ba6ef90ea7e9c1d2e13fadcbe790f72d036217a99d90",
+          "sheet": "2edae6e24d3fdb9f39f1c36dca5c4fe78bd084b351d79d48df4b2c5ef99477c9",
+          "json": "9c8bcff6bd3a9446d6aab511906410f70d203555befda584627775c3d89cc6d2"
+        }
+      }
+    },
+    {
+      "id": "B05_Bowyer",
+      "role": "弓箭铺",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B05_Bowyer.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B05_Bowyer.aseprite",
+        "png": "PNG/Buildings/B05_Bowyer.png",
+        "sheet": "Sheets/Buildings/B05_Bowyer.png",
+        "json": "Sheets/Buildings/B05_Bowyer.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "168x128",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 84,
+          "y": 124
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 8,
+        "layers": [
+          {
+            "name": "01  Timber & lime",
+            "zh": "木架灰墙",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Bowyer racks",
+            "zh": "挂弓与柜台",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Slates & dormer",
+            "zh": "瓦顶与老虎窗",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "04  Striped awning",
+            "zh": "条纹遮棚",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "05  Arrows & target",
+            "zh": "箭筒与靶子",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "06  Sorrel & ivy",
+            "zh": "植物与藤蔓",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "07  Lantern",
+            "zh": "吊灯",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 6
+          },
+          {
+            "name": "08  Weather cock",
+            "zh": "箭形风向标",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 3
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Loop",
+            "title": "循环",
+            "a": 0,
+            "b": 7
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "e8f609bb72eb203c68a55d67d560b5b3265e8e181eaff78f7b0075cc68ea8745",
+          "png": "a9f409a3f396e721d30709a596d7e665332e93a143bb099fd90dc8118ed9aac8",
+          "sheet": "71f5bfdb8eaecca0abd070052350ad8af20ff542537e746102a303ebd34bc1ff",
+          "json": "e323b1d4ce0278590b56c2bab4904445bff2cd776936d5b08257375239863f34"
+        }
+      }
+    },
+    {
+      "id": "B06_Smithy",
+      "role": "铁匠铺",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B06_Smithy.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B06_Smithy.aseprite",
+        "png": "PNG/Buildings/B06_Smithy.png",
+        "sheet": "Sheets/Buildings/B06_Smithy.png",
+        "json": "Sheets/Buildings/B06_Smithy.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "208x168",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 104,
+          "y": 164
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 8,
+        "layers": [
+          {
+            "name": "01  Furnace smoke",
+            "zh": "烟雾",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "02  Cottage frame",
+            "zh": "木架与工具",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Fired tiles",
+            "zh": "红瓦顶",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "04  Forge chimney",
+            "zh": "烟囱与锻炉",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "05  Live coals",
+            "zh": "炉火",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "06  Hammer sign",
+            "zh": "锤形招牌",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "07  Anvil & blades",
+            "zh": "铁砧与刀剑",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "Smith • optional",
+            "zh": "工匠与火星（可选）",
+            "visible": false,
+            "cels": 8,
+            "unique_images": 8
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Loop",
+            "title": "循环",
+            "a": 0,
+            "b": 7
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "538442e6ca10ba7f876c7d6d06c111446db792ac60bbe5e3931a16250ba94142",
+          "png": "83e72aca1e4515e5916f5a5e716ca2931b92cefca06bcbe9147637af915bab5d",
+          "sheet": "ba156e04c549ac0bb823e8d716cf14832e3ce5fdddc325dd2dafd6ea00973327",
+          "json": "c8415cfd8b4bab1d6e26d8970f3b9323f631eeb2aa445d92ea73e74ef1d14a1f"
+        }
+      }
+    },
+    {
+      "id": "B07_Watermill_Farm",
+      "role": "水车农庄",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B07_Watermill_Farm.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B07_Watermill_Farm.aseprite",
+        "png": "PNG/Buildings/B07_Watermill_Farm.png",
+        "sheet": "Sheets/Buildings/B07_Watermill_Farm.png",
+        "json": "Sheets/Buildings/B07_Watermill_Farm.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "256x184",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 128,
+          "y": 180
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 8,
+        "layers": [
+          {
+            "name": "01  Cooking smoke",
+            "zh": "炊烟",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "02  Millrace & chimney",
+            "zh": "水槽与烟囱",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Flowing water",
+            "zh": "水流",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "04  Farmhouse",
+            "zh": "农屋",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "05  Thatched roof",
+            "zh": "茅草屋顶",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "06  Grapevine & orchard",
+            "zh": "藤蔓与果园",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "07  Wheel",
+            "zh": "水轮",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "08  Axle & rails",
+            "zh": "轮轴与支架",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "09  Foam",
+            "zh": "水花",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "10  Wheat",
+            "zh": "麦穗",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "11  Fence & riverbank",
+            "zh": "栅栏与河岸",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "12  Door light",
+            "zh": "门灯",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 5
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Loop",
+            "title": "循环",
+            "a": 0,
+            "b": 7
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "415a8e014b0d2363a4260bc6134c484d839c2514173b18bc4e32645eef507853",
+          "png": "6ac0298164310a2883a2bef75a52c89cd06c5a37a157d3702250c654b4b0e535",
+          "sheet": "e8b7a7aeddd61695939270cd5aa9461965b44a216ae424fa1afe693395f1ba76",
+          "json": "dcbe35a3d5064f1fd0ceaa7ab01ab39ab6420f7c429ac645c66d3373823b5408"
+        }
+      }
+    },
+    {
+      "id": "B08_Windmill",
+      "role": "风车磨坊",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B08_Windmill.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B08_Windmill.aseprite",
+        "png": "PNG/Buildings/B08_Windmill.png",
+        "sheet": "Sheets/Buildings/B08_Windmill.png",
+        "json": "Sheets/Buildings/B08_Windmill.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "216x240",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 108,
+          "y": 236
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 16,
+        "layers": [
+          {
+            "name": "01  Stone base",
+            "zh": "石基",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Limewashed mill",
+            "zh": "灰泥塔身",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Cap & finial",
+            "zh": "屋顶与顶饰",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "04  Mill pennant",
+            "zh": "磨坊旗",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "05  Balcony",
+            "zh": "阳台",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "06  Wheat field",
+            "zh": "麦田",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "07  Flour sacks",
+            "zh": "面粉袋",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "08  Canvas sails",
+            "zh": "风帆",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "09  Porch lantern",
+            "zh": "门廊灯",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 9
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Turn",
+            "title": "转动",
+            "a": 0,
+            "b": 15
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "a95f749450b8bb502874ea0d0667ca2291baddd0dc68431ea1682b413a4c59e1",
+          "png": "80463fca3e37f2c6c19e2ee7e4151519f275d7e0e07cde38a3fe46c26af862b4",
+          "sheet": "348e8c6ce0fdae3571fee02f6bd9767682b24ba84e2d55b669255dfd65140d71",
+          "json": "3d7ce2301da1fd49143da3588c4e885576a78e49b273aa3440abbf881eb516d9"
+        }
+      }
+    },
+    {
+      "id": "B09_Guildhall",
+      "role": "钟楼议事厅",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B09_Guildhall.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B09_Guildhall.aseprite",
+        "png": "PNG/Buildings/B09_Guildhall.png",
+        "sheet": "Sheets/Buildings/B09_Guildhall.png",
+        "json": "Sheets/Buildings/B09_Guildhall.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "256x240",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 128,
+          "y": 236
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 8,
+        "layers": [
+          {
+            "name": "01  Roof wings",
+            "zh": "侧厅与屋顶",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Timber gables",
+            "zh": "山墙",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Belfry",
+            "zh": "钟楼",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "04  Tolling bell",
+            "zh": "铜钟",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "05  Astronomical dial",
+            "zh": "钟面",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "06  Entry & steps",
+            "zh": "大门与台阶",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "07  Banners",
+            "zh": "旗帜",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "08  Balcony planters",
+            "zh": "阳台花箱",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "09  Lamps",
+            "zh": "灯光",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 7
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Loop",
+            "title": "循环",
+            "a": 0,
+            "b": 7
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "6ddd6474733f52280590ff2fc8668a0dff92610abfabebe07bf38e71a258b3c1",
+          "png": "186bfe6a518a5eb6c71f5b058e207f841a6b2f7f15ad3bb7c3a80bb457010150",
+          "sheet": "6bca3a706f243f52f1a27a8ff59d29c59b95ffbc0f84f1cec0b2510e2af319df",
+          "json": "a03259d19c38bfb3bb566526e41c0b199d3b8c1150a7af1744e60efe8bf65775"
+        }
+      }
+    },
+    {
+      "id": "B10_Highwater_Keep",
+      "role": "双塔王城",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B10_Highwater_Keep.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B10_Highwater_Keep.aseprite",
+        "png": "PNG/Buildings/B10_Highwater_Keep.png",
+        "sheet": "Sheets/Buildings/B10_Highwater_Keep.png",
+        "json": "Sheets/Buildings/B10_Highwater_Keep.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "384x320",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 192,
+          "y": 316
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 32,
+        "layers": [
+          {
+            "name": "01  Spires",
+            "zh": "尖塔",
+            "visible": true,
+            "cels": 32,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Dawn banner",
+            "zh": "主旗",
+            "visible": true,
+            "cels": 32,
+            "unique_images": 32
+          },
+          {
+            "name": "03  High hall",
+            "zh": "主厅",
+            "visible": true,
+            "cels": 32,
+            "unique_images": 1
+          },
+          {
+            "name": "04  Curtain walls",
+            "zh": "外墙",
+            "visible": true,
+            "cels": 32,
+            "unique_images": 1
+          },
+          {
+            "name": "05  Iron portcullis",
+            "zh": "铁闸",
+            "visible": true,
+            "cels": 22,
+            "unique_images": 14
+          },
+          {
+            "name": "06  Clear gate arch",
+            "zh": "拱门",
+            "visible": true,
+            "cels": 32,
+            "unique_images": 1
+          },
+          {
+            "name": "07  Gatehouse",
+            "zh": "门楼与徽章",
+            "visible": true,
+            "cels": 32,
+            "unique_images": 1
+          },
+          {
+            "name": "08  Sea towers",
+            "zh": "两侧高塔",
+            "visible": true,
+            "cels": 32,
+            "unique_images": 1
+          },
+          {
+            "name": "09  Turret pennants",
+            "zh": "塔旗",
+            "visible": true,
+            "cels": 32,
+            "unique_images": 32
+          },
+          {
+            "name": "10  Ivy & stonecrop",
+            "zh": "院墙藤蔓",
+            "visible": true,
+            "cels": 32,
+            "unique_images": 1
+          },
+          {
+            "name": "11  Gate fires",
+            "zh": "火把与吊灯",
+            "visible": true,
+            "cels": 32,
+            "unique_images": 32
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110,
+          110
+        ],
+        "tags_0_based": [
+          {
+            "key": "Closed",
+            "title": "闭闸",
+            "a": 0,
+            "b": 7
+          },
+          {
+            "key": "Raise",
+            "title": "升闸",
+            "a": 8,
+            "b": 15
+          },
+          {
+            "key": "Open",
+            "title": "开门",
+            "a": 16,
+            "b": 23
+          },
+          {
+            "key": "Lower",
+            "title": "落闸",
+            "a": 24,
+            "b": 31
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "b87504d25b56bd454b6b7c365fd33cce329789df113039d2931a263f7af387a8",
+          "png": "9a00aecafe5631258c07118e2d443a408770905a6b6687cbe3685590155665b9",
+          "sheet": "f92f07b78c82f3728de7e80a27ea9664975b0874d1dbcae13f7b4705a5caad60",
+          "json": "c526ee4fa6af9ba5e47ff88bb907c0cf156104d3fff3a41fe3d192ea15ab93d1"
+        }
+      }
+    },
+    {
+      "id": "B11_Shipyard",
+      "role": "潮港船坞",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B11_Shipyard.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B11_Shipyard.aseprite",
+        "png": "PNG/Buildings/B11_Shipyard.png",
+        "sheet": "Sheets/Buildings/B11_Shipyard.png",
+        "json": "Sheets/Buildings/B11_Shipyard.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "288x208",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 144,
+          "y": 204
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 8,
+        "layers": [
+          {
+            "name": "01  Wooden slip",
+            "zh": "船台",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Treadwheel crane",
+            "zh": "起重机",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Spars & stays",
+            "zh": "桅杆与索具",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "04  Wind-filled mainsail",
+            "zh": "鼓起的主帆",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 6
+          },
+          {
+            "name": "05  Yard & sail ties",
+            "zh": "横桁与帆索",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "06  Sea pennant",
+            "zh": "海旗",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 8
+          },
+          {
+            "name": "07  Riveted hull",
+            "zh": "船壳与盾牌",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "08  Front scaffolding",
+            "zh": "脚手架",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 1
+          },
+          {
+            "name": "09  Running lights",
+            "zh": "航灯",
+            "visible": true,
+            "cels": 8,
+            "unique_images": 6
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Loop",
+            "title": "循环",
+            "a": 0,
+            "b": 7
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "febca027079ea9cdf4de8bc437e2d8f15eed8310294b5d0da5046b6b42a67537",
+          "png": "3d20328e453b5533f0bf8e4cd0482e7022cee1c95c3a4de226b72ca9b9fc31e8",
+          "sheet": "06108468bb8e5c5871ff5b65007ad17b9c9ab409f60e92113dd58556a70334f3",
+          "json": "78a342076ad29f46c58016b469764ffc47926e9773ab029c716058bab2d12ee7"
+        }
+      }
+    },
+    {
+      "id": "B12_Lighthouse",
+      "role": "海岬灯塔",
+      "type": "Buildings",
+      "path": "PNG/Buildings/B12_Lighthouse.png",
+      "files": {
+        "ase": "Aseprite/Buildings/B12_Lighthouse.aseprite",
+        "png": "PNG/Buildings/B12_Lighthouse.png",
+        "sheet": "Sheets/Buildings/B12_Lighthouse.png",
+        "json": "Sheets/Buildings/B12_Lighthouse.json"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "184x288",
+        "alpha": true,
+        "color_mode": "RGBA",
+        "sheet_columns": 8,
+        "anchor": {
+          "x": 92,
+          "y": 284
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 16,
+        "layers": [
+          {
+            "name": "01  Keeper hut",
+            "zh": "守塔人小屋",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Painted stone",
+            "zh": "彩绘塔身",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "03  Balcony & roof",
+            "zh": "阳台与屋顶",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "04  Beacon lens",
+            "zh": "扫光透镜",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "05  Glass & rail",
+            "zh": "窗格与栏杆",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "06  Warning pennant",
+            "zh": "信号旗",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "07  Coastal ivy",
+            "zh": "藤蔓",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "08  Double lamps",
+            "zh": "双灯",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 13
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "key": "Beacon",
+            "title": "扫光",
+            "a": 0,
+            "b": 15
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "shared ground line"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": true,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "8c9bb96adcd7a3ad3f855f2c2910fcfc1b1bb23a385a11c6244d58f68f6b9384",
+          "png": "ea0d845ad562441b6e755b5fa511f851f6ffa517e8f1a06b3b64e1aa7641db0d",
+          "sheet": "b377e2e6a547513534b8c95324e9ee7d81898aff199341c87f30d042f52c7fa4",
+          "json": "4aaa01d5e37c5a46108f987d640ff0d319202cb7b112ed7a9be8ae11e3362045"
+        }
+      }
+    },
+    {
+      "id": "Twilight",
+      "role": "暮潮河岸",
+      "type": "Scene",
+      "path": "Preview/Twilight_native.png",
+      "files": {
+        "ase": "Aseprite/Twilight.aseprite",
+        "png": "Preview/Twilight_native.png",
+        "gif": "Preview/Twilight.gif",
+        "large": "Preview/Twilight.png"
+      },
+      "status": "checked",
+      "technical": {
+        "dimensions": "1024x512",
+        "alpha": false,
+        "color_mode": "RGBA",
+        "sheet_columns": null,
+        "anchor": {
+          "x": 512,
+          "y": 380
+        },
+        "anchor_origin": "top-left, pixel coordinates",
+        "frames": 16,
+        "layers": [
+          {
+            "name": "01  Amber sky",
+            "zh": "暮色天空",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "02  Stars",
+            "zh": "星光",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "03  Sundisc",
+            "zh": "日轮",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "04  High clouds",
+            "zh": "高云",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "05  Coast range",
+            "zh": "远山",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "06  Valley pines",
+            "zh": "山谷松林",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "07  Village roofs",
+            "zh": "远村屋顶",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "08  Dark pines",
+            "zh": "暗色松林",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "09  Martins",
+            "zh": "飞燕",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "10  Alder thickets",
+            "zh": "河谷林木",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "11  Goldenwater bank",
+            "zh": "金色岸线",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "12  Sail mill",
+            "zh": "风车磨坊",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "13  Highwater Keep",
+            "zh": "双塔王城",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "14  Hill orchard",
+            "zh": "果园与木栏",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "15  Ground shadows",
+            "zh": "地面投影",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "16  Harvester",
+            "zh": "麦田农夫",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 13
+          },
+          {
+            "name": "17  The Dawn King",
+            "zh": "曙光国王",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "18  The Tide Queen",
+            "zh": "潮汐女王",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "19  Guard of the east",
+            "zh": "日徽骑士",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "20  Treasury",
+            "zh": "王室司库",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 10
+          },
+          {
+            "name": "21  Lamp bearer",
+            "zh": "提灯守夜人",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "22  Archer",
+            "zh": "林地弓手",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 12
+          },
+          {
+            "name": "23  Harbour guard",
+            "zh": "青旗枪兵",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 11
+          },
+          {
+            "name": "24  Shore grasses",
+            "zh": "岸边草叶",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "25  Alder arch",
+            "zh": "桤木树冠",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          },
+          {
+            "name": "26  Porch lights",
+            "zh": "暖光",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "27  Drift & fireflies",
+            "zh": "飘叶与萤火",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "28  Ripples",
+            "zh": "水面倒影",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 16
+          },
+          {
+            "name": "29  Reeds & lilies",
+            "zh": "芦苇与睡莲",
+            "visible": true,
+            "cels": 16,
+            "unique_images": 1
+          }
+        ],
+        "duration_ms": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "tags_0_based": [
+          {
+            "title": "黄昏",
+            "key": "Dusk",
+            "a": 0,
+            "b": 15
+          }
+        ],
+        "filtering": "nearest",
+        "mipmaps": false,
+        "collision": "not supplied"
+      },
+      "visual_locks": [
+        "side view",
+        "integer pixels",
+        "top left light",
+        "landscape"
+      ],
+      "source": {
+        "kind": "AI-assisted original pixel art",
+        "url_or_tool": "Aseprite 1.3-rc4-dev, Lua 5.4, Codex",
+        "creator": "Codex for this workspace",
+        "created_at": "2026-12-17",
+        "license": "Original work for this project. No third-party game asset licence is conveyed. See Info/Provenance.md.",
+        "attribution": "No third-party art incorporated.",
+        "prompt_or_source_record": "Info/Provenance.md"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "godot_4_8_headless_readback": false,
+        "reopened_in_aseprite": true,
+        "technical_checks_passed": true,
+        "approved_by": "Codex technical review",
+        "sha256": {
+          "ase": "2c548d1b07acf1d3090c4c8cc249c73a08103038e968800f2dd175e06067fa27",
+          "png": "2be260882cf883023c7d6ced6c0559ec0c46c18b954b2d7379519b42dad61b40",
+          "gif": "a4a97b13a7d3651b7068cf952646f7546c5086a891885b72723cad3b085f1a4e",
+          "large": "eaa76677d72abf8349eb540847d3636775ed6e031162ef5447e52294e5bc7803"
+        }
+      }
+    }
+  ]
+}

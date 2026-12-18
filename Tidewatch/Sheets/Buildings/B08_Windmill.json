@@ -1,0 +1,452 @@
+{
+  "frames": [
+    {
+      "filename": "B08_Windmill 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 1.aseprite",
+      "frame": {
+        "x": 216,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 2.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 3.aseprite",
+      "frame": {
+        "x": 648,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 4.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 5.aseprite",
+      "frame": {
+        "x": 1080,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 6.aseprite",
+      "frame": {
+        "x": 1296,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 7.aseprite",
+      "frame": {
+        "x": 1512,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 8.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 240,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 9.aseprite",
+      "frame": {
+        "x": 216,
+        "y": 240,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 10.aseprite",
+      "frame": {
+        "x": 432,
+        "y": 240,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 11.aseprite",
+      "frame": {
+        "x": 648,
+        "y": 240,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 12.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 240,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 13.aseprite",
+      "frame": {
+        "x": 1080,
+        "y": 240,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 14.aseprite",
+      "frame": {
+        "x": 1296,
+        "y": 240,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B08_Windmill 15.aseprite",
+      "frame": {
+        "x": 1512,
+        "y": 240,
+        "w": 216,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 216,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 216,
+        "h": 240
+      },
+      "duration": 150
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "B08_Windmill.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1728,
+      "h": 480
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Turn",
+        "from": 0,
+        "to": 15,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Stone base",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#b49784ff"
+      },
+      {
+        "name": "02  Limewashed mill",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e4d1bcff"
+      },
+      {
+        "name": "03  Cap & finial",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#46758aff"
+      },
+      {
+        "name": "04  Mill pennant",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "05  Balcony",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "06  Wheat field",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      },
+      {
+        "name": "07  Flour sacks",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#93a755ff"
+      },
+      {
+        "name": "08  Canvas sails",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e4d1bcff"
+      },
+      {
+        "name": "09  Porch lantern",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#f4ad32ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "B08_Windmill",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 216,
+              "h": 240
+            },
+            "pivot": {
+              "x": 108,
+              "y": 236
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

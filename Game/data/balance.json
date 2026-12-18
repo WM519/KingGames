@@ -1,0 +1,23 @@
+{
+  "starting_gold": 4, "capacity": 20, "income": 4,
+  "road_coins": [746, 971, 1170, 1390, 1589, 1814],
+  "price": {"builder": 2, "archer": 2, "build": 2, "repair": 1},
+  "wall_hp": 7, "bell_hp": 3, "crown_seconds": 7,
+  "walk_speed": 137, "run_speed": 226, "run_seconds": 6,
+  "day_seconds": 90, "dusk_seconds": 5.5, "dawn_seconds": 3.0,
+  "heroes": {
+    "King": {"radius": 204, "damage": 2, "cooldown": 4.8, "push": 78, "slow": 0},
+    "Queen": {"radius": 234, "damage": 1, "cooldown": 4.4, "push": 28, "slow": 4.5}
+  },
+  "bow": {"range": 368, "speed": 550, "reload": 0.25},
+  "foes": {
+    "hook": {"sprite":"12_Reef_Hook", "move":"Skitter", "strike":"Hook", "fall":"Withdraw", "hit_at":0.405, "swing":0.82, "hp":3, "speed":66, "damage":1},
+    "thief": {"sprite":"Glimmer_Thief", "move":"Run", "strike":"Lift", "fall":"Sink", "hit_at":0.36, "swing":0.72, "hp":2, "speed":102, "damage":1},
+    "warden": {"sprite":"Shell_Warden", "move":"March", "strike":"Ram", "fall":"Crumble", "hit_at":0.59, "swing":1.18, "hp":7, "speed":58, "damage":2}
+  },
+  "nights": [
+    [[0,1,"hook"], [4,-1,"hook"], [7,1,"hook"]],
+    [[0,-1,"hook"], [1,1,"hook"], [2,-1,"thief"], [5,1,"thief"], [6,-1,"hook"]],
+    [[0,1,"warden"], [1,1,"hook"], [2,-1,"warden"], [3,-1,"hook"], [5,1,"hook"], [5,-1,"thief"], [6,1,"thief"], [7,-1,"hook"]]
+  ]
+}

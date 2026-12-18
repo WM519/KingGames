@@ -1,0 +1,276 @@
+{
+  "frames": [
+    {
+      "filename": "B11_Shipyard 0.aseprite",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B11_Shipyard 1.aseprite",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B11_Shipyard 2.aseprite",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B11_Shipyard 3.aseprite",
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B11_Shipyard 4.aseprite",
+      "frame": {
+        "x": 1152,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B11_Shipyard 5.aseprite",
+      "frame": {
+        "x": 1440,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B11_Shipyard 6.aseprite",
+      "frame": {
+        "x": 1728,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 150
+    },
+    {
+      "filename": "B11_Shipyard 7.aseprite",
+      "frame": {
+        "x": 2016,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 208
+      },
+      "sourceSize": {
+        "w": 288,
+        "h": 208
+      },
+      "duration": 150
+    }
+  ],
+  "meta": {
+    "app": "https://www.aseprite.org/",
+    "version": "1.3-rc4-dev",
+    "image": "B11_Shipyard.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2304,
+      "h": 208
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "Loop",
+        "from": 0,
+        "to": 7,
+        "direction": "forward",
+        "color": "#4ba69aff"
+      }
+    ],
+    "layers": [
+      {
+        "name": "01  Wooden slip",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#844637ff"
+      },
+      {
+        "name": "02  Treadwheel crane",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "03  Spars & stays",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#c37c4bff"
+      },
+      {
+        "name": "04  Wind-filled mainsail",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e4d1bcff"
+      },
+      {
+        "name": "05  Yard & sail ties",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#e1a55eff"
+      },
+      {
+        "name": "06  Sea pennant",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#4ba69aff"
+      },
+      {
+        "name": "07  Riveted hull",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#9e5841ff"
+      },
+      {
+        "name": "08  Front scaffolding",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#9e5841ff"
+      },
+      {
+        "name": "09  Running lights",
+        "opacity": 255,
+        "blendMode": "normal",
+        "color": "#ffd458ff"
+      }
+    ],
+    "slices": [
+      {
+        "name": "B11_Shipyard",
+        "keys": [
+          {
+            "frame": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "w": 288,
+              "h": 208
+            },
+            "pivot": {
+              "x": 144,
+              "y": 204
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
