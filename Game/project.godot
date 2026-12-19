@@ -4,7 +4,7 @@ config_version=5
 [application]
 config/name="Tidewatch"
 config/name_localized={"zh_CN":"暮潮王国 · 守潮之夜"}
-config/version="0.1.1"
+config/version="0.1.2"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="Tidewatch/FirstNight"
 run/main_scene="res://main.tscn"

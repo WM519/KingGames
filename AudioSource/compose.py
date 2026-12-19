@@ -41,7 +41,10 @@ def note(m):
 def write_ogg(dest,x):
     try:
         import soundfile as sf
-        sf.write(dest,x,SR,format='OGG',subtype='VORBIS')
+        # Bound the size of each Vorbis encode call on Windows.
+        with sf.SoundFile(dest, 'w', samplerate=SR,channels=x.shape[1],format='OGG',subtype='VORBIS') as stream:
+            for start in range(0,len(x),2048):
+                stream.write(x[start:start+2048])
         return
     except ImportError:
         pass
@@ -315,22 +318,105 @@ def purse_foley():
         x[-len(q):]+=gain*(hit(q,f,.036)+.42*hit(q,2.21*f,.022))*env(q,.0006,.017)
     output('pouch_1',x*env(t,.001,.04),.34)
 
+def coast_foley():
+    """Short, distinct signals for the six new interactions."""
+    global rng
+    rng=np.random.default_rng(122063)
+    for key,pitches,duration,spacing,level in (
+            ('gather',[74,81,86],.65,.075,.39),
+            ('lantern',[50,62,69,74],2.37,.138,.51),
+            ('return_tide',[81,76,74,62],1.06,.092,.43),
+            ('full',[59,59],.325,.115,.34),
+            ('refund',[79,83,86],.42,.051,.34)):
+        t=seconds(duration)
+        x=np.zeros_like(t)
+        for j,pitch in enumerate(pitches):
+            q=t[t>=j*spacing]-j*spacing
+            f=note(pitch)
+            if key=='lantern':
+                y=bronze(q,f)*(.98-.11*j)
+            elif key=='full':
+                y=(hit(q,f,.042)+.4*hit(q,1.92*f,.032)+.7*noise(q,120,800)*np.exp(-43*q))*env(q,.002,.03)
+            else:
+                y=soft_pluck(q,f)*np.exp(-1.6*q/duration)
+            x[-len(q):]+=y
+        if key=='return_tide':
+            x+=noise(t,190,3500)*np.sin(np.pi*(t/duration)**.68)**2*2.25
+        if key=='gather':
+            x+=noise(t,352,4800)*np.exp(-15*t)*1.65
+        if key=='lantern':
+            x=room(x,.18,.64)
+        output(key+'_1',x,level)
+    # Two short grass tears and a quiet breath, deliberately free of metallic overtones.
+    t=seconds(.77)
+    x=noise(t,98,760)*.3*env(t,.31,.46)
+    for when in (0.,.175,.405):
+        q=t[t>=when]-when
+        x[-len(q):]+=(noise(q,650,5500)+.21*hit(q,180,.06))*env(q,.025,.07)*np.exp(-16*q)
+    output('graze_1',x,.36)
+
+def shore_ambience():
+    """Two independent stereo beds. Cross-fade these beneath the existing surf."""
+    global rng
+    rng=np.random.default_rng(122540)
+    for grove in (True,False):
+        t=seconds(18.6)
+        x=np.zeros((len(t),2))
+        for k in range(2):
+            wind=.68+.17*np.sin(t*1.71+.55*k)+.15*np.sin(t*.91+.28*k)
+            x[:,k]=wind*(.51*noise(t,180,820)+.16*noise(t,1700,4800))
+        rise=ease(np.linspace(0.,1.,round(.6*SR)))[:,None]
+        x[:len(rise)]=x[:len(rise)]*np.sqrt(rise)+x[-len(rise):]*np.sqrt(1.-rise)
+        x=x[:-len(rise)]
+        if grove:
+            # Thrush calls alternating between the two tree lines.
+            for mark,pan,freq in ((.7,-.7,2020),(4.,.65,1650),(10.6,-.35,1810),(15.3,.42,2060)):
+                for offset in (0.,.21,.49):
+                    u=seconds(rng.uniform(.12,.24))
+                    freq*=rng.uniform(.92,1.18)
+                    chirp=dyn(u,freq*.82,freq*1.21)*env(u,.034,.11)
+                    add(x,chirp,mark+offset,.26,pan)
+        else:
+            # A loose mast line and a far-off buoy sounding over the swell.
+            for mark in (.3,2.7,5.8,12.2,15.7):
+                u=seconds(.41)
+                creak=dyn(u,320,149)*noise(u,290,1500)*env(u,.06,.28)
+                add(x,creak,mark,.47,rng.uniform(-.8,.8))
+            for mark in (4.2,12.8):
+                u=seconds(2.7)
+                add(x,bronze(u,note(67)),mark,.22,-.45)
+                add(x,bronze(u,note(62)),mark+.48,.15,-.45)
+        output('grove' if grove else 'harbour',x,.41,True)
+
+def update_catalog(name,rows):
+    path=ROOT/(name+'.csv')
+    previous=[]
+    if path.exists():
+        with path.open('r',newline='') as f:
+            previous=list(csv.reader(f))[1:]
+    updated={v[0].replace(chr(92),'/') for v in rows}
+    with path.open('w',newline='') as f:
+        cw=csv.writer(f)
+        cw.writerow(['file','seconds','peak_dbfs','rms_dbfs'])
+        cw.writerows(row for row in previous if row[0].replace(chr(92),'/') not in updated)
+        cw.writerows(rows)
+
 if __name__=='__main__':
-    if '--purse-only' in sys.argv:
-        purse_foley()
-        with (ROOT/'sfx.csv').open('r',newline='') as f:
-            previous=list(csv.reader(f))
-        with (ROOT/'sfx.csv').open('w',newline='') as f:
-            cw=csv.writer(f)
-            cw.writerows(row for row in previous if row[0] not in {x[0] for x in log})
-            cw.writerows(log)
-        print(len(log),'purse assets')
-        sys.exit(0)
-    if '--sfx-only' not in sys.argv:
-        for name in ('menu','day','dusk','night'):score(name)
+    partial='--purse-only' in sys.argv or '--coast-only' in sys.argv
+    if not partial and '--sfx-only' not in sys.argv:
+        for name in ('menu','day','dusk','night'):
+            score(name)
         sea()
-    effects()
-    purse_foley()
-    with (ROOT/('sfx.csv' if '--sfx-only' in sys.argv else 'catalog.csv')).open('w',newline='') as f:
-        cw=csv.writer(f);cw.writerow(['file','seconds','peak_dbfs','rms_dbfs']);cw.writerows(log)
+    if not partial:
+        effects()
+    if '--coast-only' not in sys.argv:
+        purse_foley()
+    if '--purse-only' not in sys.argv:
+        coast_foley()
+        if '--sfx-only' not in sys.argv:
+            shore_ambience()
+    for group in ('sfx','music'):
+        rows=[v for v in log if Path(v[0]).parts[0]==group]
+        if rows:
+            update_catalog(group,rows)
     print(len(log),'audio assets')

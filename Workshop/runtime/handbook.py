@@ -8,7 +8,7 @@ assert len(chapters)==15
 nav=[]
 contents=[]
 parse=mistune.create_markdown(plugins=['table'])
-pictures={'00':'title','02':'recruit','04':'day','05':'heroes','06':'spell','07':'options','08':'dusk','09':'pause','13':'night'}
+pictures={'00':'cape','02':'recruit','04':'day','05':'chart','06':'spell','07':'options','08':'port','09':'pause','13':'lights'}
 for i,path in enumerate(chapters):
     number,name=path.stem.split('_',1)
     assert int(number)==i
@@ -36,7 +36,7 @@ h1,th,strong{color:var(--gold)}h1{font-size:clamp(23px,3vw,32px)}h2{margin-top:3
 .scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 13px;vertical-align:top;border-bottom:1px solid var(--edge)}
 th{background:#1a3245;white-space:nowrap}tr:nth-child(even){background:#0f1d30}td:first-child{min-width:5em}code{font-family:Consolas,monospace;overflow-wrap:anywhere;color:#b0dbfd}pre{background:#07101b;padding:18px;border-left:3px solid var(--edge)}
 .top{font-size:14px}li{margin:6px 0}@media(max-width:930px){body{display:block}nav{position:relative;max-height:none}nav a{display:inline-block}main{padding:0 18px}}@media print{body{display:block;color:#151e26;background:#fff}nav,.top{display:none}section{break-before:page}section:first-child{break-before:avoid}h1,h2,th,strong,a,code{color:#152834}pre,th,tr:nth-child(even){background:#f0f3f5}img{max-width:60%}tr{break-inside:avoid}}
-</style></head><body id="top"><nav><div>暮潮王国</div><small>制作手册　V1.1　/　单人试玩</small>"""
+</style></head><body id="top"><nav><div>暮潮王国</div><small>制作手册　V1.1　/　试玩 0.1.2</small>"""
 footer="""</main><script>
 const n=[...document.querySelectorAll('nav a')],s=[...document.querySelectorAll('main section')];
 function locate(){let v=s.filter(e=>e.getBoundingClientRect().top<150).length-1;n.forEach((a,i)=>a.classList.toggle('active',i===Math.max(0,v)))}document.addEventListener('scroll',locate,{passive:true});locate();
@@ -47,4 +47,3 @@ for link in re.findall('(?:href|src)="([^"]+)"',page):
     else: assert (base/unquote(link)).exists(),link
 (base/'index.html').write_text(page,encoding='utf8')
 print('Handbook:',len(chapters),'chapters, all links OK')
-

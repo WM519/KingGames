@@ -1,13 +1,27 @@
 {
   "island": "highwater",
-  "width": 2560, "ground": 370,
+  "left": -2560, "width": 7680, "ground": 370, "inset": 100,
   "sites": [
+    {"id":"west_light","x":-2310,"kind":"beacon","side":-1,"name":"落霞岬"},
+    {"id":"old_mill","x":-1490,"kind":"rest","side":-1,"name":"溪谷水磨"},
+    {"id":"timber_yard","x":-970,"kind":"plot","side":-1,"fallback":"Verge","index":11},
+    {"id":"resin","x":-480,"kind":"gather","side":-1,"name":"鹿鸣林","item":"松脂"},
+    {"id":"west_rift","x":120,"kind":"rift","side":-1},
     {"id":"west_palisade","x":640,"kind":"wall"},
     {"id":"academy","x":858,"kind":"reserve","module":"learning","fallback":"Verge","index":7},
     {"id":"forge","x":1096,"kind":"smith"},
-    {"id":"tidebell","x":1280,"kind":"bell"},
+    {"id":"tidebell","x":1280,"kind":"bell","name":"高水城"},
     {"id":"archery","x":1464,"kind":"bowyer"},
     {"id":"library","x":1702,"kind":"reserve","module":"learning","fallback":"Verge","index":8},
-    {"id":"east_palisade","x":1920,"kind":"wall"}
+    {"id":"east_palisade","x":1920,"kind":"wall"},
+    {"id":"east_rift","x":2440,"kind":"rift","side":1},
+    {"id":"crystal","x":3040,"kind":"gather","side":1,"name":"白盐滩","item":"盐晶"},
+    {"id":"saltworks","x":3530,"kind":"plot","side":1,"fallback":"Verge","index":10},
+    {"id":"windmill","x":4050,"kind":"rest","side":1,"name":"逐风麦田"},
+    {"id":"east_light","x":4870,"kind":"beacon","side":1,"name":"白帆港"}
+  ],
+  "zones":[
+    [-2560,"落霞岬"],[-1840,"溪谷水磨"],[-1070,"鹿鸣林"],[120,"西岸防线"],
+    [810,"高水城"],[1750,"东岸防线"],[2440,"白盐滩"],[3630,"逐风麦田"],[4400,"白帆港"]
   ]
 }

@@ -144,3 +144,11 @@
 试玩 0.1.1,曙光国王疾驰与抛币,King_Ride,112,88,38,Workshop/runtime/v011/Aseprite/Actors/King_Ride.aseprite,Game/assets/sheets/King_Ride.png,785085359ee7a63493b6f0215ac47fc92f71e778e044033d52cde0af31fcb8fb
 试玩 0.1.1,潮汐女王疾驰与抛币,Queen_Ride,112,88,38,Workshop/runtime/v011/Aseprite/Actors/Queen_Ride.aseprite,Game/assets/sheets/Queen_Ride.png,fbc716931fbe83c04245c37af7ceefbfa7e8499ac1a586b47ec53ecff1e9eaf7
 试玩 0.1.1,潮纹钱袋与叠币,Tide_Pouch,80,76,10,Workshop/runtime/v011/Aseprite/UI/Tide_Pouch.aseprite,Game/assets/sheets/Tide_Pouch.png,c789a04a98017e7e0075c81da44cf614113ac348b6b7b177bdbcf065a8d8dcba
+试玩 0.1.2,航灯与海图地标,Chart_Marks,44,48,12,Workshop/runtime/v012/Aseprite/UI/Chart_Marks.aseprite,Game/assets/sheets/Chart_Marks.png,f4a49cd273c2b8669358b0dc4b9b6af0d10a58933ee0f7728952d6b17009c94c
+试玩 0.1.2,高水岛海图,Highwater_Chart,744,204,1,Workshop/runtime/v012/Aseprite/UI/Highwater_Chart.aseprite,Game/assets/sheets/Highwater_Chart.png,de598ff750f756e1f5b978eaea6581595623c4377853c3b3ba645c826165df49
+试玩 0.1.2,逐风麦田远景,Amber_Fields,1024,152,4,Workshop/runtime/v012/Aseprite/World/Amber_Fields.aseprite,Game/assets/sheets/Amber_Fields.png,b79b0ebc936a1d439fe23902a5938382426f5fee8955c15a5076c89c63b96b8c
+试玩 0.1.2,港灯与灯室,Harbour_Light,144,208,14,Workshop/runtime/v012/Aseprite/World/Harbour_Light.aseprite,Game/assets/sheets/Harbour_Light.png,287489258d73f133dae5de1fb1b50feaea32403a99ac81027d705ba8362af394
+试玩 0.1.2,外海与断桥,Outer_Sea,1792,244,4,Workshop/runtime/v012/Aseprite/World/Outer_Sea.aseprite,Game/assets/sheets/Outer_Sea.png,c8575bf061337b3131d57dad415b0b91107301d912c701a098a77e17c7602e09
+试玩 0.1.2,芦苇与海岸花丛,Sea_Grass,96,48,24,Workshop/runtime/v012/Aseprite/World/Sea_Grass.aseprite,Game/assets/sheets/Sea_Grass.png,00cfb5eaa734f1a0f594b18b335a369955789b1b76305186ff21291334d0f515
+试玩 0.1.2,松脂树与盐晶,Shore_Find,136,160,18,Workshop/runtime/v012/Aseprite/World/Shore_Find.aseprite,Game/assets/sheets/Shore_Find.png,adc32047e9c6f34e5b92f2a4339cff4efb2d72a06866c9faa92c61a40b2ef91d
+试玩 0.1.2,潮隙,Tide_Cleft,176,144,13,Workshop/runtime/v012/Aseprite/World/Tide_Cleft.aseprite,Game/assets/sheets/Tide_Cleft.png,77bfae30850928217366c1bed82f6c5e23f80f82e2c7634a2c539e0ac82b74a1

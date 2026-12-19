@@ -26,3 +26,9 @@
 5. `make_gallery.py` 生成离线图鉴。`finish.py` 写入图层、动作表和素材清单，核对图鉴数据。`docs.py` 写入中文说明，`package.py` 打包并从解压副本再次检查。
 
 运行脚本会重新生成对应输出。若只调整某一个角色，直接用 Aseprite 打开 [单体源文件](../Tidewatch/Aseprite/Characters) 并另存即可。
+
+## V0.1.2 双岸航灯
+
+从工作区根目录运行 `python Workshop/runtime/coast.py` 可以在 Aseprite 中重建八份海岸与海图源稿。绘图逻辑在 [coast.lua](runtime/coast.lua)，已交付的[分层源稿](runtime/v012/Aseprite)可以直接打开。重建会覆盖同名文件，修改过的画稿请先另存。
+
+将运行图集同步到 Godot 使用 `python Workshop/runtime/atlas.py`。使用 `python Workshop/runtime/inventory.py` 核对源稿与图集，使用 `python Workshop/runtime/handbook.py` 更新中文手册。[Windows 构建步骤](../Docs/01_开发软件与环境.md)包含临时目录、启动、存档、三夜验证和本机安装。

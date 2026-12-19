@@ -38,6 +38,41 @@ func press(code:int,pad:=false) -> void:
 		await process_frame
 	await process_frame
 
+func chart() -> void:
+	var s=game.sim
+	await press(KEY_M)
+	page("chart")
+	var frozen:float=s.time
+	var camera:float=game.world.camera_left
+	await press(KEY_RIGHT)
+	expect(game.ui._focus=="east_route","map focus follows the eastern route")
+	await press(KEY_Q)
+	expect(s.time==frozen and game.world.camera_left==camera and s.player.gold==4,"chart freezes time, camera and gameplay input")
+	await press(KEY_ENTER)
+	page("playing")
+	expect(game.route==1 and game.guidance().x==s.Island.x("crystal") and not game.audio._paused,"route sends rider to salt")
+	await press(JOY_BUTTON_BACK,true)
+	page("chart")
+	await press(JOY_BUTTON_DPAD_LEFT,true)
+	await press(JOY_BUTTON_A,true)
+	expect(game.route==-1 and game.ui.screen=="playing" and game.guidance().x==s.Island.x("resin"),"controller west route")
+	var rect:Rect2=game.ui._map_button.get_global_rect()
+	for down in [true,false]:
+		var event:=InputEventMouseButton.new()
+		event.position=rect.get_center()
+		event.button_index=MOUSE_BUTTON_LEFT
+		event.pressed=down
+		root.push_input(event,true)
+		await process_frame
+	await process_frame
+	page("chart")
+	await press(KEY_ESCAPE)
+	page("playing")
+	expect(not game.audio._paused and game.route==-1,"dismiss without changing route")
+	game.action("chart")
+	game.action("west_route")
+	expect(game.route==0 and game.guidance().x==s.forge,"cancel and restore town objective")
+
 func _create() -> void:
 	game=Session.new()
 	game.store=Storage.new(sandbox)
@@ -57,6 +92,7 @@ func _run() -> void:
 	await press(KEY_ENTER)
 	page("playing")
 	expect(game.sim.player.hero=="Queen","keyboard hero select")
+	await chart()
 	await press(KEY_SPACE)
 	expect(game.sim.player.ward>0,"keyboard skill")
 	await press(KEY_ESCAPE)
@@ -65,8 +101,13 @@ func _run() -> void:
 	await press(KEY_DOWN)
 	await press(KEY_ENTER)
 	page("options")
-	await press(KEY_LEFT)
-	expect(game.options.mix.Master<.85,"slider")
+	game.ui.buttons[0].value=50
+	expect(game.options.mix.Master==.5,"volume slider")
+	game.ui._hud_slider.value=115
+	game.action("hints")
+	expect(not game.options.hints and game.ui._focus=="hints","toggle hints with focus")
+	var target:Rect2=game.ui.Chart.mini_rect(1.15)
+	expect(Rect2(0,0,864,486).encloses(target),"scaled click target")
 	game.action("keys")
 	page("keys")
 	await press(KEY_ENTER)
@@ -78,6 +119,7 @@ func _run() -> void:
 	expect(game.sim.time==paused,"nested pause")
 	await press(KEY_ESCAPE)
 	page("playing")
+	expect(game.ui._map_button.get_global_rect()==target,"HUD click area tracks scale")
 	var x:float=game.sim.player.x
 	var k:=InputEventKey.new()
 	k.keycode=KEY_Q
@@ -135,7 +177,7 @@ func _run() -> void:
 	await process_frame
 	_create()
 	await process_frame
-	expect(game.options.keys.west==KEY_Q and game.options.mix.Master<.85,"restart preferences")
+	expect(game.options.keys.west==KEY_Q and game.options.mix.Master==.5 and not game.options.hints and game.options.hud_scale==115,"restart preferences")
 	expect(game.slots[0].hero=="Queen" and game.slots[1].hero=="King","slot isolation")
 	var e:=InputEventMouseButton.new()
 	e.position=game.ui.buttons[0].get_global_rect().get_center()

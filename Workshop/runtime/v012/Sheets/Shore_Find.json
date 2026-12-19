@@ -1,0 +1,187 @@
+{ "frames": [
+   {
+    "filename": "Shore_Find 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 1.aseprite",
+    "frame": { "x": 136, "y": 0, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 2.aseprite",
+    "frame": { "x": 272, "y": 0, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 3.aseprite",
+    "frame": { "x": 408, "y": 0, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 4.aseprite",
+    "frame": { "x": 544, "y": 0, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 5.aseprite",
+    "frame": { "x": 680, "y": 0, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 6.aseprite",
+    "frame": { "x": 0, "y": 160, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 7.aseprite",
+    "frame": { "x": 136, "y": 160, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 8.aseprite",
+    "frame": { "x": 272, "y": 160, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 400
+   },
+   {
+    "filename": "Shore_Find 9.aseprite",
+    "frame": { "x": 408, "y": 160, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 10.aseprite",
+    "frame": { "x": 544, "y": 160, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 11.aseprite",
+    "frame": { "x": 680, "y": 160, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 12.aseprite",
+    "frame": { "x": 0, "y": 320, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 13.aseprite",
+    "frame": { "x": 136, "y": 320, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 14.aseprite",
+    "frame": { "x": 272, "y": 320, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 15.aseprite",
+    "frame": { "x": 408, "y": 320, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 16.aseprite",
+    "frame": { "x": 544, "y": 320, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 120
+   },
+   {
+    "filename": "Shore_Find 17.aseprite",
+    "frame": { "x": 680, "y": 320, "w": 136, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 136, "h": 160 },
+    "sourceSize": { "w": 136, "h": 160 },
+    "duration": 400
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3-rc4-dev",
+  "image": "Shore_Find.png",
+  "format": "RGBA8888",
+  "size": { "w": 816, "h": 480 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Resin", "from": 0, "to": 7, "direction": "forward", "color": "#4ba69aff" },
+   { "name": "Tapped", "from": 8, "to": 8, "direction": "forward", "color": "#f4ad32ff" },
+   { "name": "Salt", "from": 9, "to": 16, "direction": "forward", "color": "#d94843ff" },
+   { "name": "Quarried", "from": 17, "to": 17, "direction": "forward", "color": "#a8abceff" }
+  ],
+  "layers": [
+   { "name": "01  Fieldwork", "opacity": 255, "blendMode": "normal", "color": "#436854ff" },
+   { "name": "02  Resin and salt", "opacity": 255, "blendMode": "normal", "color": "#ffd458ff" },
+   { "name": "03  Glints", "opacity": 255, "blendMode": "normal", "color": "#fffaccff" }
+  ],
+  "slices": [
+   { "name": "Shore_Find", "keys": [{ "frame": 0, "bounds": {"x": 0, "y": 0, "w": 136, "h": 160 }, "pivot": {"x": 68, "y": 156 } }] }
+  ]
+ }
+}

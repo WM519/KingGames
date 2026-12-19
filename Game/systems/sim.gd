@@ -2,6 +2,7 @@ extends RefCounted
 ## Authoritative simulation, in unscaled island pixels and seconds. No scene or input dependencies.
 signal gold_received(amount: int, origin: Vector2, dawn: bool)
 
+const Patrol = preload("res://systems/patrol.gd")
 const Island = preload("res://world/island.gd")
 var home := Island.x("tidebell")
 const G := 370.0
@@ -34,6 +35,8 @@ var crown: Dictionary
 var fx: Array
 var sounds: Array
 
+var patrol:Patrol
+var _over_coin := false
 var _notice_timer: float
 var _footstep: float
 var _next_enemy: int
@@ -46,6 +49,8 @@ func _init() -> void:
 
 func reset(hero: String) -> void:
 	phase = "day"
+	patrol=Patrol.new()
+	_over_coin=false
 	day = 1
 	time = 0
 	phase_time = 0
@@ -62,7 +67,7 @@ func reset(hero: String) -> void:
 	_cast = {}
 	_jobs = []
 	player = {"hero":hero, "x":home, "dir":-1, "gold":int(cfg.starting_gold), "ward":0.0,
-		"lost":false, "crown_timer":0.0, "toss":0.0, "stamina":1.0, "tired":false,
+		"lost":false, "crown_timer":0.0, "toss":0.0, "rest":0., "turn":0., "idle":0., "brake":0., "stamina":1.0, "tired":false,
 		"sprite":RIDER[hero], "anim":"Idle", "t":0.0, "immune":0.0, "hurt":0.0}
 	walls = []
 	people = []
@@ -97,7 +102,7 @@ func _drop_site() -> float:
 	var best := 0.0
 	var least := loot.size()+1
 	for distance in [76,94,58,112,40]:
-		var spot := clampf(player.x+player.dir*distance,110,2450)
+		var spot := clampf(player.x+player.dir*distance,Island.coin_west,Island.coin_east)
 		var overlap := 0
 		for c in loot:
 			if not c.has("target") and absf(c.get("land_x",c.x)-spot)<16.0:
@@ -193,13 +198,15 @@ func _info(kind: String, x: float, wall_index := -1) -> Dictionary:
 				block = "需要一名工匠"
 	if player.lost:
 		block = "先拾回王冠"
-	elif block == "" and cost > player.gold:
+	elif block == "" and cost > player.gold+_on_deposit():
 		block = "金币不足"
 	return {"kind":kind, "x":x, "cost":cost, "text":verb, "block":block, "index":wall_index}
 
 func nearby() -> Dictionary:
 	if phase in ["victory", "defeat", "dawn"]:
 		return {}
+	var stop:=patrol.action_at(player,phase,INTERACT)
+	if not stop.is_empty(): return stop
 	for station in [["builder",forge], ["archer",bowyer], ["bell",home]]:
 		if absf(player.x - station[1]) <= INTERACT:
 			return _info(station[0], station[1])
@@ -230,6 +237,12 @@ func objective() -> Dictionary:
 		return _goal("拾回王冠 · %d 秒" % ceili(player.crown_timer), crown.x)
 	if phase == "dawn":
 		return _goal("守住了！潮水正在退去", home)
+	var side:=patrol.outside(player.x)
+	if side!=0:
+		if phase!="day": return _goal("夜袭将至 · 借潮回城",home)
+		if patrol.stages[side]==Patrol.Stage.LIT and absf(player.x-Island.site("beacon",side).x)>INTERACT:
+			return _goal("回到王城准备迎战",home)
+		return patrol.hint(side)
 	if phase == "day":
 		if _count("builder") == 0:
 			return _goal("西侧铁匠铺 · 招募工匠", forge)
@@ -282,12 +295,15 @@ func _interact() -> void:
 		_say(objective().text if o.is_empty() else o.block)
 		_sound("deny", player.x)
 		return
+	if o.kind in ["gather","beacon","rest","return"]:
+		patrol.apply(self,o)
+		return
 	if o.kind == "bell":
 		_dusk()
 		return
 	if o.x != player.x:
 		player.dir = signi(roundi(o.x - player.x)) if absf(o.x-player.x) >= 1.0 else player.dir
-	_cast = {"info":o, "t":0.0, "paid":false}
+	_cast = {"info":o, "t":0.0, "deposited":0, "paid":false}
 
 func _recruit(kind: String) -> void:
 	var builder := kind == "builder"
@@ -299,30 +315,52 @@ func _recruit(kind: String) -> void:
 	_effect("Burst", "Recruit", x, G-48)
 	_sound("hire", x)
 
+func _on_deposit() -> int:
+	return 0 if _cast.is_empty() or _cast.paid else int(_cast.deposited)
+
+func payment() -> Dictionary:
+	if _cast.is_empty(): return {}
+	return {"info":_cast.info,"count":_cast.deposited,"paid":_cast.paid,"time":_cast.t}
+
+func _cancel_offer() -> void:
+	if _on_deposit()>0:
+		player.gold+=_on_deposit()
+		for i in range(loot.size()-1,-1,-1):
+			if loot[i].has("target"): loot.remove_at(i)
+		_sound("refund",player.x)
+		gold_received.emit(_on_deposit(),Vector2(player.x,G-65),false)
+	_cast={}
+
 func _pay(dt: float) -> void:
-	_cast.t += dt
-	if _cast.t >= 0.54 and not _cast.paid:
-		# The coin leaves the hand only after revalidating the original quote.
-		var o := nearby()
-		if o.is_empty() or o.block != "" or o.kind != _cast.info.kind or o.x != _cast.info.x:
-			_cast = {}
+	_cast.t+=dt
+	var amount:int=_cast.info.cost
+	var interval:=.48/maxi(1,amount)
+	var due:float=.54-(amount-1-_cast.deposited)*interval
+	if not _cast.paid and _cast.t>=due:
+		# Each coin stays on deposit until the last one. Revalidate the same
+		# quote before every transfer, and restore unspent coins on interruption.
+		var o:=nearby()
+		if o.is_empty() or o.block!="" or o.kind!=_cast.info.kind or o.x!=_cast.info.x or o.cost!=amount or player.gold<=0:
+			_cancel_offer()
 			return
-		_cast.paid = true
-		player.gold -= o.cost
-		spent += o.cost
-		_sound("pay", player.x)
-		loot.append({"x":player.x + 18*player.dir, "y":G-68, "air":true, "age":0.0,
-			"from":player.x+18*player.dir, "target":o.x})
-		if o.index < 0:
-			_recruit(o.kind)
-		else:
-			var w: Dictionary = walls[o.index]
-			w.busy = true
-			if w.hp == 0:
-				w.anim = "Frame"
-			_jobs.append({"index":o.index, "repair":o.kind=="repair", "hits":2 if w.hp else 3, "elapsed":0.0})
-	if _cast.t >= 1.05:
-		_cast = {}
+		player.gold-=1
+		_cast.deposited+=1
+		_sound("pay",player.x)
+		var from:float=player.x+18*player.dir
+		loot.append({"x":from,"y":G-62,"air":true,"age":0.0,"from":from,
+			"target":o.x+(float(_cast.deposited)-.5-float(amount)/2)*22})
+		if _cast.deposited==amount:
+			_cast.paid=true
+			spent+=amount
+			if o.index<0:
+				_recruit(o.kind)
+			else:
+				var w:Dictionary=walls[o.index]
+				w.busy=true
+				if w.hp==0: w.anim="Frame"
+				_jobs.append({"index":o.index,"repair":o.kind=="repair","hits":2 if w.hp else 3,"elapsed":0.0})
+	if _cast.t>=1.05:
+		_cast={}
 
 func _pose(a: Dictionary, sprite: String, tag: String, dt: float) -> void:
 	if a.sprite != sprite or a.anim != tag:
@@ -338,6 +376,9 @@ func _move_player(dt: float, axis: float, run: bool, interact: bool, skill: bool
 	p.immune = maxf(0,p.immune-dt)
 	p.ward = maxf(0,p.ward-dt)
 	p.toss = maxf(0,p.toss-dt)
+	p.turn=maxf(0,p.turn-dt)
+	p.brake=maxf(0,p.brake-dt)
+	p.rest=maxf(0,p.rest-dt)
 	if interact:
 		_interact()
 	if skill and _cast.is_empty() and not p.lost and phase != "dawn":
@@ -347,8 +388,10 @@ func _move_player(dt: float, axis: float, run: bool, interact: bool, skill: bool
 			_say("潮音冷却 · %.1f 秒" % p.ward,0.75)
 	var moving: bool = absf(axis) > 0.15 and _cast.is_empty() and p.hurt < 0.42
 	if moving:
+		if signf(axis)!=p.dir and not p.lost and p.hurt<=0:
+			p.turn=.19
 		p.dir = int(signf(axis))
-		moving = (axis>0 and p.x<2460) or (axis<0 and p.x>100)
+		moving = (axis>0 and p.x<Island.east) or (axis<0 and p.x>Island.west)
 	var sprint: bool = moving and run and not p.tired
 	p.stamina = clampf(p.stamina + dt * (-1.0/cfg.run_seconds if sprint else (0.13 if moving else 0.25)), 0, 1)
 	if p.stamina <= 0:
@@ -357,7 +400,7 @@ func _move_player(dt: float, axis: float, run: bool, interact: bool, skill: bool
 		p.tired = false
 	if moving:
 		var prev := float(p.x)
-		p.x = clampf(p.x + (cfg.run_speed if sprint else cfg.walk_speed)*clampf(axis,-1,1)*dt, 100, 2460)
+		p.x = clampf(p.x + (cfg.run_speed if sprint else cfg.walk_speed)*clampf(axis,-1,1)*dt, Island.west, Island.east)
 		_footstep += absf(p.x - prev)
 		if _footstep >= 42:
 			_footstep -= 42
@@ -366,6 +409,19 @@ func _move_player(dt: float, axis: float, run: bool, interact: bool, skill: bool
 				_effect("Footfall", "Dust", p.x-16*p.dir, G, p.dir)
 	if drop and not interact:
 		_drop_coin()
+	if moving or p.hurt>0 or p.lost or not _cast.is_empty() or p.toss>0:
+		p.idle=0.
+		p.rest=0.
+		p.brake=0.
+		if not moving or p.toss>0: p.turn=0.
+	else:
+		p.idle+=dt
+		if p.anim=="Gallop" and absf(axis)<=.15:
+			p.brake=.54
+			_effect("Footfall","Dust",p.x+10*p.dir,G,p.dir)
+		if phase=="day" and p.idle>=2.6 and not p.tired:
+			p.rest=2.005
+			p.idle=-4.5
 	var reaction := str(p.hero) + "_Reaction"
 	if not _cast.is_empty():
 		_pose(p, reaction, "Offer", dt)
@@ -375,7 +431,21 @@ func _move_player(dt: float, axis: float, run: bool, interact: bool, skill: bool
 	elif p.lost:
 		_pose(p, reaction, ("BareRun" if sprint else "BareWalk") if moving else "Bare", dt)
 	else:
-		_pose(p, RIDER[p.hero], ("Gallop" if sprint else "Walk") if moving else "Idle", dt)
+		var mount:="Mare_Rest" if p.hero=="King" else "Stag_Rest"
+		if p.turn>0:
+			_pose(p,mount,"Turn",dt)
+			p.t=(.19-p.turn)*3.5
+		elif moving:
+			_pose(p,RIDER[p.hero],"Gallop" if sprint else "Walk",dt)
+		elif p.brake>0:
+			_pose(p,mount,"Stop",dt)
+			p.t=(.54-p.brake)*1.26
+		elif p.tired and p.toss<=0:
+			_pose(p,mount,"Spent",dt)
+		elif p.rest>0 and phase=="day":
+			_pose(p,mount,"Graze",dt)
+		else:
+			_pose(p,RIDER[p.hero],"Idle",dt)
 
 func _pulse() -> void:
 	var spec: Dictionary = cfg.heroes[player.hero]
@@ -385,45 +455,70 @@ func _pulse() -> void:
 	for e in mobs:
 		if not e.dead and absf(player.x-e.x) <= spec.radius:
 			e.slow = spec.slow
-			e.x = clampf(e.x + spec.push*e.side, 75, 2485)
+			e.x = clampf(e.x + spec.push*e.side, Island.west-25, Island.east+25)
 			_hit(e, int(spec.damage), true)
 
+func _settle(c:Dictionary) -> void:
+	# Short roll against resting coins. All distances are in world units, so
+	# the coin-size slider never changes collision, pickup or save positions.
+	for other in loot:
+		if is_same(other,c) or other.air or absf(other.x-c.x)>=10: continue
+		var sign_x:=signf(c.x-other.x)
+		if sign_x==0: sign_x=signf(c.dx)
+		if sign_x==0: sign_x=1. if c.x<home else -1.
+		var next:=clampf(other.x+sign_x*11.,Island.coin_west,Island.coin_east)
+		if absf(next-other.x)<10: next=other.x-sign_x*11.
+		if absf(next-c.x)<=12.:
+			c.x=next
+			_sound("clink",c.x)
+		break
+
 func _items(dt: float) -> void:
+	var overflow:=false
 	for j in range(loot.size()-1, -1, -1):
 		var c: Dictionary = loot[j]
 		c.age += dt
 		if c.has("target"):
-			var u := minf(c.age / 0.42, 1)
-			c.x = lerpf(c.from, c.target, u)
-			c.y = G - 68 + u*26 - sin(PI*u)*26
+			var u := minf(c.age / 0.30, 1)
+			c.x = lerpf(c.from,c.target,smoothstep(0,1,u))
+			c.y = lerpf(G-62,211,u)-sin(PI*u)*16
 			if u >= 1:
 				loot.remove_at(j)
 			continue
+		var was_air:bool=c.air
 		if c.has("land_x"):
 			_toss_flight(c)
 		elif c.air:
-			c.x = clampf(c.x + c.dx*dt, 110, 2450)
+			c.x = clampf(c.x + c.dx*dt, Island.coin_west, Island.coin_east)
 			c.y = minf(G-6, c.y+c.vy*dt)
 			c.vy += dt*415
 			c.air = c.y < G-6
 		if c.air: continue
+		if was_air: _settle(c)
 		var distance := absf(player.x-c.x)
 		# Only the rider must leave and return if standing over a fresh drop.
 		if c.get("locked",false):
 			if distance >= PICKUP_RADIUS:
 				c.erase("locked")
 			continue
-		if c.age >= c.gate and distance < PICKUP_RADIUS and player.gold < cfg.capacity:
+		if c.age >= c.gate and distance < PICKUP_RADIUS:
+			if player.gold+_on_deposit()>=cfg.capacity:
+				overflow=true
+				continue
 			player.gold += 1
 			gold_received.emit(1,Vector2(c.x,c.y),false)
 			_sound("coin", c.x)
 			_effect("Burst", "Coin", c.x, c.y-10)
 			loot.remove_at(j)
+	if overflow and not _over_coin and not player.lost:
+		_say("钱袋已满 · 金币留在原地",1.35)
+		_sound("full",player.x)
+	_over_coin=overflow
 	if not player.lost:
 		return
 	player.crown_timer -= dt
 	if crown.y < G:
-		crown.x = clampf(crown.x + crown.dx*dt, 110, 2450)
+		crown.x = clampf(crown.x + crown.dx*dt, Island.coin_west, Island.coin_east)
 		crown.y = minf(G, crown.y+crown.vy*dt)
 		crown.vy += 460*dt
 	elif absf(crown.x-player.x) < 24:
@@ -548,7 +643,7 @@ func _defenders(dt: float) -> void:
 
 func _spawn(kind: String, side: int) -> void:
 	var spec: Dictionary = cfg.foes[kind]
-	var x := home + 1160*side
+	var x := Island.rift(side)
 	mobs.append({"kind":kind, "id":_next_enemy, "sprite":spec.sprite, "anim":spec.move, "dir":-side,
 		"side":side, "x":x, "t":0.0, "hp":int(spec.hp), "max_hp":int(spec.hp), "dead":false,
 		"slow":0.0,"hurt":0.0,"attack":false,"strike":{},"reload":0.0,"flee":false})
@@ -584,7 +679,7 @@ func _wound(side: int) -> void:
 		return
 	player.hurt = 0.615
 	player.immune = 2.2
-	_cast = {}
+	_cancel_offer()
 	_sound("ouch", player.x)
 	_effect("Burst", "Impact", player.x, G-48)
 	if player.gold > 0:
@@ -598,7 +693,7 @@ func _wound(side: int) -> void:
 		crown = {"x":player.x,"y":G-72,"dx":-side*135.0,"vy":-55.0}
 		_sound("crown", player.x)
 		_say("失冠 · 快追上王冠！")
-	player.x = clampf(player.x - side*20,107,2453)
+	player.x = clampf(player.x - side*20,Island.west+7,Island.east-7)
 
 func _damage_wall(i: int, damage: int) -> void:
 	var w: Dictionary = walls[i]
@@ -634,6 +729,7 @@ func _strike(e: Dictionary, choice: String) -> void:
 			_end(false,"潮钟被击碎")
 	elif choice == "player" and absf(player.x-e.x) < 54:
 		if e.kind == "thief" and player.gold > 0 and player.immune <= 0 and not player.lost:
+			_cancel_offer()
 			player.gold -= 1
 			e.flee = true
 			e.dir = e.side
@@ -698,6 +794,7 @@ func _enemy(e: Dictionary, dt: float) -> void:
 		e.x -= e.side*speed*dt
 
 func _end(won: bool, why: String) -> void:
+	_cancel_offer()
 	phase = "victory" if won else "defeat"
 	phase_time = 0
 	reason = why
@@ -705,6 +802,7 @@ func _end(won: bool, why: String) -> void:
 	_sound(phase, home)
 
 func _sunrise() -> void:
+	_cancel_offer()
 	if day == cfg.nights.size():
 		_end(true,"守潮成功，王冠与潮钟安然无恙")
 		return
@@ -736,6 +834,7 @@ func step(dt: float, axis := 0.0, run := false, interact := false, skill := fals
 
 func _tick(dt: float, axis: float, run: bool, interact: bool, skill: bool, drop: bool) -> void:
 	time += dt
+	patrol.advance(dt)
 	phase_time += dt
 	bell_ring = maxf(0,bell_ring-dt)
 	_notice_timer -= dt
@@ -769,7 +868,7 @@ func _tick(dt: float, axis: float, run: bool, interact: bool, skill: bool, drop:
 				mobs.remove_at(i)
 		else:
 			_enemy(e,dt)
-			if e.flee and (e.x < 35 or e.x > 2525):
+			if e.flee and (e.x-Island.rift(e.side))*e.side>85:
 				mobs.remove_at(i)
 			if phase == "defeat":
 				return
@@ -793,19 +892,21 @@ func snapshot() -> Dictionary:
 	var residents: Array = []
 	for a in people:
 		residents.append({"kind":a.kind,"x":a.x,"side":a.side})
-	return {"version":1, "hero":player.hero,"day":day, "x":player.x,"gold":player.gold,
+	return {"version":1, "hero":player.hero,"day":day, "x":player.x,"gold":player.gold+_on_deposit(),
 		"bell":bell,"kills":kills,"spent":spent,"time":time,"phase_time":phase_time,
-		"walls":walls.duplicate(true),"people":residents,"jobs":_jobs.duplicate(true),"coins":coins,"locked_coins":locked}
+		"walls":walls.duplicate(true),"people":residents,"jobs":_jobs.duplicate(true),"coins":coins,"locked_coins":locked,"patrol":patrol.snapshot()}
 
 func _num(n: Variant, lo: float, hi: float, whole := false) -> bool:
 	return (n is int or n is float) and n>=lo and n<=hi and (not whole or float(n)==floorf(n))
 
 func _valid(data: Dictionary) -> bool:
+	if not Patrol.valid(data.get("patrol",{})):
+		return false
 	if data.get("version",1) != 1 or not RIDER.has(data.get("hero")):
 		return false
 	if not _num(data.get("day"),1,cfg.nights.size(),true) or not _num(data.get("bell"),1,cfg.bell_hp,true):
 		return false
-	if not _num(data.get("gold"),0,cfg.capacity,true) or not _num(data.get("x"),100,2460):
+	if not _num(data.get("gold"),0,cfg.capacity,true) or not _num(data.get("x"),Island.west,Island.east):
 		return false
 	for key in ["time","phase_time","kills","spent"]:
 		if not _num(data.get(key,0),0,1000000000):
@@ -816,7 +917,7 @@ func _valid(data: Dictionary) -> bool:
 	if data.walls.size()!=2 or data.people.size()>3 or data.jobs.size()>2:
 		return false
 	for x in data.coins:
-		if not _num(x,0,2560):
+		if not _num(x,Island.left,Island.right):
 			return false
 	var locked: Variant=data.get("locked_coins",[])
 	if not locked is Array or locked.size()>data.coins.size():
@@ -829,7 +930,7 @@ func _valid(data: Dictionary) -> bool:
 		if not a is Dictionary or a.get("kind") not in ["builder","archer"] or not _num(a.get("side"),-1,1,true) or a.side==0:
 			return false
 		var role: String = "builder" if a.kind=="builder" else "archer%d" % int(a.side)
-		if role in roles or not _num(a.get("x"),0,2560):
+		if role in roles or not _num(a.get("x"),Island.left,Island.right):
 			return false
 		roles.append(role)
 	var pending := []
@@ -851,6 +952,7 @@ func restore(data: Dictionary) -> bool:
 	if not _valid(data):
 		return false
 	reset(data.hero)
+	patrol.restore(data.get("patrol",{}))
 	day = int(data.day)
 	player.x = float(data.x)
 	player.gold = int(data.gold)

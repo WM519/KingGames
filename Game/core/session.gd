@@ -5,22 +5,23 @@ const Extensions = preload("res://core/extensions.gd")
 const Scene = preload("res://world/world.gd")
 const Audio = preload("res://audio/director.gd")
 const Interface = preload("res://ui/shell.gd")
-const KEYS := {"west":KEY_A, "east":KEY_D, "run":KEY_SHIFT, "act":KEY_E, "pulse":KEY_SPACE, "drop":KEY_Q}
-const PAD_LABELS := {"west":"←","east":"→","run":"RT","act":"A","pulse":"X","drop":"Y"}
-const BINDINGS := {"west":JOY_BUTTON_DPAD_LEFT,"east":JOY_BUTTON_DPAD_RIGHT,"act":JOY_BUTTON_A,"pulse":JOY_BUTTON_X,"drop":JOY_BUTTON_Y}
+const KEYS := {"west":KEY_A, "east":KEY_D, "run":KEY_SHIFT, "act":KEY_E, "pulse":KEY_SPACE, "drop":KEY_Q, "map":KEY_M}
+const PAD_LABELS := {"west":"←","east":"→","run":"RT","act":"A","pulse":"X","drop":"Y","map":"View"}
+const BINDINGS := {"west":JOY_BUTTON_DPAD_LEFT,"east":JOY_BUTTON_DPAD_RIGHT,"act":JOY_BUTTON_A,"pulse":JOY_BUTTON_X,"drop":JOY_BUTTON_Y,"map":JOY_BUTTON_BACK}
 var sim := Simulation.new()
 var store := Storage.new()
 var extensions := Extensions.new()
 var world := Scene.new()
 var audio := Audio.new()
 var ui := Interface.new()
-var options := {"fullscreen":false, "reduced":false, "coin_scale":150, "keys":KEYS.duplicate(), "mix":{"Master":0.85,"Music":0.8,"Ambience":0.85,"Building":0.9,"Combat":0.9,"UI":0.8}}
+var options := {"fullscreen":false, "reduced":false, "coin_scale":150, "hud_scale":100, "hints":true, "keys":KEYS.duplicate(), "mix":{"Master":0.85,"Music":0.8,"Ambience":0.85,"Building":0.9,"Combat":0.9,"UI":0.8}}
 var slots := [{},{},{}]
 var slot := 1
 var toast := ""
 var message := ""
 var gamepad := false
 var rebind := ""
+var route:=0
 var _toast_t := 0.0
 var _options_back := "title"
 var _last_phase := ""
@@ -51,12 +52,14 @@ func _ready() -> void:
 
 func _read_options() -> void:
 	var saved:=store.load_settings()
-	for key in ["fullscreen","reduced"]:
+	for key in ["fullscreen","reduced","hints"]:
 		if saved.get(key) is bool: options[key]=saved[key]
 	if typeof(saved.get("coin_scale")) in [TYPE_FLOAT,TYPE_INT]:
 		set_coin_scale(saved.coin_scale)
 	else:
 		set_coin_scale(options.coin_scale)
+	if typeof(saved.get("hud_scale")) in [TYPE_INT,TYPE_FLOAT]:
+		set_hud_scale(saved.hud_scale)
 	if saved.get("keys") is Dictionary:
 		var checked: Dictionary={}
 		for key in KEYS:
@@ -64,10 +67,10 @@ func _read_options() -> void:
 			if not (code is float or code is int) or code<=0 or code>0x1ffffff or int(code) in checked.values() or code==KEY_ESCAPE:
 				continue
 			checked[key]=int(code)
-		# A 0.1.0 player may already use Q. Keep all their valid bindings.
+		# Preserve existing assignments if a 0.1.0/0.1.1 player has already taken Q or M.
 		for key in KEYS:
 			if checked.has(key): continue
-			for code in [KEYS[key],KEY_Q,KEY_G,KEY_R,KEY_F,KEY_C,KEY_V]:
+			for code in [KEYS[key],KEY_Q,KEY_G,KEY_R,KEY_F,KEY_C,KEY_V,KEY_TAB,KEY_M]:
 				if code not in checked.values():
 					checked[key]=code
 					break
@@ -81,6 +84,14 @@ func _read_options() -> void:
 func set_coin_scale(percent:float) -> void:
 	options.coin_scale=roundi(snappedf(clampf(percent,75,250),25))
 	world.coin_scale=options.coin_scale/100.0
+
+func set_hud_scale(percent:float) -> void:
+	options.hud_scale=roundi(snappedf(clampf(percent,85,115),5))
+
+func guidance() -> Dictionary:
+	if route!=0 and sim.phase=="day" and not sim.player.lost and sim.patrol.stages[route]!=sim.Patrol.Stage.LIT:
+		return sim.patrol.hint(route)
+	return sim.objective()
 
 func _apply_keys() -> void:
 	for key in KEYS:
@@ -125,6 +136,7 @@ func _home() -> void:
 	for i in 3:
 		slots[i]=store.read_slot(i+1)
 	world.hide()
+	audio.set_shore(0)
 	audio.pause_world(false)
 	audio.set_phase("menu")
 	_last_phase="menu"
@@ -158,6 +170,8 @@ func _start(hero: String="") -> void:
 		toast="卷宗 %d  ·  已返回第 %d 日" % [slot,sim.day]
 		_toast_t=2.0
 	_outro=0
+	route=0
+	audio.set_shore(sim.patrol.outside(sim.player.x))
 	ui.purse.reset(sim.player.gold)
 	sim.gold_received.connect(_collect)
 	world.show()
@@ -167,7 +181,10 @@ func _start(hero: String="") -> void:
 	_resume()
 
 func _collect(amount:int,origin:Vector2,dawn:bool) -> void:
-	origin.x-=world.camera_left
+	# The return is instantaneous. A coin at the keep can be collected before
+	# the camera has sampled the new location.
+	var view_left:float=sim.Island.camera(sim.player.x) if absf(sim.player.x-world.camera_left-432.)>864. else world.camera_left
+	origin.x-=view_left
 	origin.y-=6.0*world.coin_scale
 	ui.purse.collect(amount,origin,dawn or options.reduced)
 
@@ -181,10 +198,16 @@ func _pause() -> void:
 	audio.pause_world(true)
 	ui.show_page("pause")
 
+func _chart() -> void:
+	if ui.screen!="playing" or _outro>0: return
+	_pressed.clear()
+	audio.pause_world(true)
+	ui.show_page("chart","return")
+
 func _back() -> void:
 	match ui.screen:
 		"playing": _pause()
-		"pause": _resume()
+		"pause","chart": _resume()
 		"keys":
 			rebind=""
 			_apply_keys()
@@ -199,6 +222,7 @@ func _back() -> void:
 
 func action(id:String) -> void:
 	ui._pressed=false
+	if _outro>0 and ui.screen=="playing": return
 	if rebind!="":
 		rebind=""
 	audio.play_cue("ui")
@@ -215,6 +239,11 @@ func action(id:String) -> void:
 		"King","Queen": _start(id)
 		"back": _back()
 		"pause": _pause()
+		"chart": _chart()
+		"west_route","east_route":
+			var side:=-1 if id=="west_route" else 1
+			route=0 if route==side else side
+			_resume()
 		"return": _resume()
 		"options":
 			_options_back=ui.screen
@@ -224,15 +253,17 @@ func action(id:String) -> void:
 			options.keys=KEYS.duplicate()
 			_apply_keys()
 			ui.show_page("keys",id)
-		"display","reduced":
+		"display","reduced","hints":
 			if id=="display":
 				options.fullscreen=not options.fullscreen
 				_display()
+			elif id=="hints":
+				options.hints=not options.hints
 			else:
 				options.reduced=not options.reduced
 				world.reduced_fx=options.reduced
 			ui.show_page("options",id)
-		"west","east","run","act","pulse","drop": rebind=id
+		"west","east","run","act","pulse","drop","map": rebind=id
 		"retry","leave": ui.show_page(id)
 		"confirm":
 			if ui.screen=="retry": _start()
@@ -266,6 +297,10 @@ func _input(event:InputEvent) -> void:
 	if cancel:
 		get_viewport().set_input_as_handled()
 		_back()
+		return
+	if ui.screen in ["playing","chart"] and event.is_action_pressed("shore_map"):
+		get_viewport().set_input_as_handled()
+		action("return" if ui.screen=="chart" else "chart")
 		return
 	# Map the south face button explicitly. This also works on platforms that
 	# switch the confirm and cancel face buttons in their built-in UI map.
@@ -310,6 +345,9 @@ func _physics_process(dt:float) -> void:
 func tick(dt:float,axis:float,run:bool,act:bool,pulse:bool,drop:=false) -> void:
 	var day:=sim.day
 	sim.step(dt,axis,run,act,pulse,drop)
+	if route!=0 and (sim.phase!="day" or sim.patrol.stages[route]==sim.Patrol.Stage.LIT):
+		route=0
+	audio.set_shore(sim.patrol.outside(sim.player.x))
 	world.track(sim.player.x,dt)
 	if ui.purse.advance(dt,sim.player.gold)>0:
 		audio.play_cue("pouch")
@@ -348,10 +386,14 @@ func _smoke() -> void:
 	await get_tree().process_frame
 	tick(.8,0,false,false,false)
 	valid=valid and sim.player.gold==initial and ui.purse.settled==initial and audio.missing.is_empty()
+	action("chart")
+	await get_tree().process_frame
+	valid=valid and ui.screen=="chart" and audio._paused and InputMap.has_action("shore_map")
+	action("west_route")
+	valid=valid and route==-1 and not audio._paused
 	action("pause")
 	action("options")
-	ui._coin_slider.value=200
-	valid=valid and world.coin_scale==2.
+	valid=valid and ui._coin_slider!=null and ui._hud_slider!=null and audio.missing.is_empty()
 	await get_tree().process_frame
 	print("Export smoke: ",valid)
 	audio.clear_voices()

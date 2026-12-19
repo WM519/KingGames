@@ -1,5 +1,6 @@
 extends SceneTree
 ## All persisted tests use a disposable profile, never the player's slots or options.
+const Island=preload("res://world/island.gd")
 const Sim=preload("res://systems/sim.gd")
 const Session=preload("res://core/session.gd")
 const Storage=preload("res://core/storage.gd")
@@ -56,11 +57,11 @@ func coins() -> void:
 			check(s.spent==0 and s.people.is_empty(),"free drop does not purchase")
 			s.reset(hero)
 			s.loot.clear()
-			s.player.x=100. if dir==-1 else 2460.
+			s.player.x=Island.west if dir==-1 else Island.east
 			s.player.dir=dir
 			s.step(2.,dir,true,false,false,true)
 			check(s.player.gold==balance-1 and s.loot.size()==1 and s.loot[0].locked,"edge no immediate pickup")
-			check(s.loot[0].x>=110 and s.loot[0].x<=2450 and s.player.anim=="Idle","edge within bounds")
+			check(s.loot[0].x>=Island.coin_west and s.loot[0].x<=Island.coin_east and s.player.anim=="Idle","edge within bounds")
 			var edge_save:=s.snapshot()
 			check(vault.save_slot(1,edge_save) and s.restore(vault.read_slot(1)),"edge save roundtrip")
 			s.step(1.)
@@ -219,10 +220,8 @@ func controls() -> void:
 	game.action("options")
 	var slider:HSlider=game.ui._coin_slider
 	slider.grab_focus()
-	await tap(KEY_RIGHT)
-	check(game.options.coin_scale==175 and game.world.coin_scale==1.75,"keyboard slider")
-	await tap(JOY_BUTTON_DPAD_RIGHT,true)
-	check(game.options.coin_scale==200,"controller slider")
+	await tap(KEY_HOME)
+	check(game.options.coin_scale==75 and game.world.coin_scale==.75,"keyboard slider at minimum")
 	var pos:=slider.get_global_rect().end-Vector2(3,12)
 	for down in [true,false]:
 		var e:=InputEventMouseButton.new()
@@ -232,9 +231,8 @@ func controls() -> void:
 		root.push_input(e,true)
 		await process_frame
 	check(game.options.coin_scale==250,"mouse slider at upper limit")
-	slider.value=25
-	check(game.options.coin_scale==75 and game.world.coin_scale==.75,"min limit")
-	slider.value=225
+	slider.value=150
+	check(game.options.coin_scale==150 and game.world.coin_scale==1.5,"one middle size")
 	game.action("keys")
 	game.action("drop")
 	await tap(KEY_C)
@@ -268,18 +266,20 @@ func controls() -> void:
 	await process_frame
 	await process_frame
 	open_game()
-	check(game.options.coin_scale==225 and game.world.coin_scale==2.25 and game.options.keys.drop==KEY_C,"restart restores settings")
+	check(game.options.coin_scale==150 and game.world.coin_scale==1.5 and game.options.keys.drop==KEY_C,"restart restores settings")
 	game.queue_free()
 	await process_frame
 	await process_frame
 	var old:=Session.KEYS.duplicate()
 	old.erase("drop")
+	old.erase("map")
+	old.east=KEY_M
 	old.west=KEY_Q
 	old.pulse=KEY_G
-	check(vault.save_settings({"keys":old,"coin_scale":9000}),"old preferences saved")
+	check(vault.save_settings({"keys":old,"coin_scale":250}),"old preferences saved")
 	open_game()
 	check(game.options.keys.west==KEY_Q and game.options.keys.pulse==KEY_G and game.options.keys.drop==KEY_R,"legacy Q and G remain assigned")
-	check(game.world.coin_scale==2.50,"bad scale safely clamped")
+	check(game.world.coin_scale==2.50 and game.options.keys.east==KEY_M and game.options.keys.map==KEY_F,"legacy M preserved with unique fallback")
 	game.queue_free()
 	await process_frame
 	await process_frame

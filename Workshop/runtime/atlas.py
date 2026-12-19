@@ -7,7 +7,7 @@ OUT=ROOT/'Game/assets'
 def main():
     (OUT/'sheets').mkdir(exist_ok=True, parents=True)
     table={}
-    for src in [ROOT/'Tidewatch/Sheets',ROOT/'FirstNight/Sheets',Path(__file__).parent/'p0/Sheets',Path(__file__).parent/'v011/Sheets']:
+    for src in [ROOT/'Tidewatch/Sheets',ROOT/'FirstNight/Sheets',Path(__file__).parent/'p0/Sheets',Path(__file__).parent/'v011/Sheets',Path(__file__).parent/'v012/Sheets']:
         for path in sorted(src.rglob("*.json")):
             file=path.with_suffix('.png')
             key=path.stem

@@ -1,0 +1,32 @@
+{ "frames": [
+   {
+    "filename": "Highwater_Chart.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 744, "h": 204 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 744, "h": 204 },
+    "sourceSize": { "w": 744, "h": 204 },
+    "duration": 400
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3-rc4-dev",
+  "image": "Highwater_Chart.png",
+  "format": "RGBA8888",
+  "size": { "w": 744, "h": 204 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Passage", "from": 0, "to": 0, "direction": "forward", "color": "#4ba69aff" }
+  ],
+  "layers": [
+   { "name": "01  Soundings", "opacity": 255, "blendMode": "normal", "color": "#304763ff" },
+   { "name": "02  Stepped coast", "opacity": 255, "blendMode": "normal", "color": "#688457ff" },
+   { "name": "03  Forests and ridges", "opacity": 255, "blendMode": "normal", "color": "#436854ff" },
+   { "name": "04  The causeway", "opacity": 255, "blendMode": "normal", "color": "#ffd458ff" }
+  ],
+  "slices": [
+   { "name": "Highwater_Chart", "keys": [{ "frame": 0, "bounds": {"x": 0, "y": 0, "w": 744, "h": 204 }, "pivot": {"x": 0, "y": 0 } }] }
+  ]
+ }
+}

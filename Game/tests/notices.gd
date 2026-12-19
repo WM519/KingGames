@@ -1,7 +1,12 @@
 extends SceneTree
 ## Copy the license and third-party notices reported by the local Godot runtime.
 func _initialize() -> void:
-	var target:=ProjectSettings.globalize_path("res://../Builds/Windows/Godot-LICENSE.txt")
+	var args:=OS.get_cmdline_user_args()
+	if args.size()!=1 or not args[0].is_absolute_path() or not DirAccess.dir_exists_absolute(args[0]):
+		printerr("Pass a staging directory after --")
+		quit(2)
+		return
+	var target:=args[0].path_join("Godot-LICENSE.txt")
 	var f=FileAccess.open(target,FileAccess.WRITE)
 	if not f:
 		quit(1)

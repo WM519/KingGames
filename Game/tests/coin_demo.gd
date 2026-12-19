@@ -65,9 +65,9 @@ func _run() -> void:
 	var slider:HSlider=game.ui._coin_slider
 	slider.grab_focus()
 	await wait_for(41)
-	for v in [125,100,75,100,125,150,175,200,225,250,225,200]:
+	for v in [75,250,150]:
 		slider.value=v
-		await wait_for(30 if v in [75,250] else 6)
+		await wait_for(40)
 	await wait_for(33)
 	game.action("back")
 	await wait_for(15)

@@ -14,10 +14,12 @@ h1,th,strong{color:var(--gold)}h1{font-size:clamp(23px,3vw,32px)}h2{margin-top:3
 .scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 13px;vertical-align:top;border-bottom:1px solid var(--edge)}
 th{background:#1a3245;white-space:nowrap}tr:nth-child(even){background:#0f1d30}td:first-child{min-width:5em}code{font-family:Consolas,monospace;overflow-wrap:anywhere;color:#b0dbfd}pre{background:#07101b;padding:18px;border-left:3px solid var(--edge)}
 .top{font-size:14px}li{margin:6px 0}@media(max-width:930px){body{display:block}nav{position:relative;max-height:none}nav a{display:inline-block}main{padding:0 18px}}@media print{body{display:block;color:#151e26;background:#fff}nav,.top{display:none}section{break-before:page}section:first-child{break-before:avoid}h1,h2,th,strong,a,code{color:#152834}pre,th,tr:nth-child(even){background:#f0f3f5}img{max-width:60%}tr{break-inside:avoid}}
-</style></head><body id="top"><nav><div>暮潮王国</div><small>制作手册　V1.1　/　单人试玩</small><a href="#part00"><span>00</span> 游戏总体策划</a><a href="#part01"><span>01</span> 开发软件与环境</a><a href="#part02"><span>02</span> 游戏玩法与数值</a><a href="#part03"><span>03</span> 程序架构规划</a><a href="#part04"><span>04</span> 美术设计规范</a><a href="#part05"><span>05</span> UI设计规范</a><a href="#part06"><span>06</span> 特效设计</a><a href="#part07"><span>07</span> 音乐与音效设计</a><a href="#part08"><span>08</span> 地图与关卡设计</a><a href="#part09"><span>09</span> 存档与版本兼容</a><a href="#part10"><span>10</span> 双人及联网规划</a><a href="#part11"><span>11</span> 题库与学习系统预留</a><a href="#part12"><span>12</span> 学习与游戏联动规划</a><a href="#part13"><span>13</span> 开发任务与验收</a><a href="#part14"><span>14</span> 版本更新计划</a></nav><main><section id="part00"><h1>00　暮潮王国 · 守潮之夜</h1><img loading="lazy" alt="游戏总体策划 · 试玩画面" src="Preview/title.png">
-<p><strong>设计 V1.1　｜　Windows 单人试玩 V0.1　｜　简体中文</strong></p>
+</style></head><body id="top"><nav><div>暮潮王国</div><small>制作手册　V1.1　/　试玩 0.1.2</small><a href="#part00"><span>00</span> 游戏总体策划</a><a href="#part01"><span>01</span> 开发软件与环境</a><a href="#part02"><span>02</span> 游戏玩法与数值</a><a href="#part03"><span>03</span> 程序架构规划</a><a href="#part04"><span>04</span> 美术设计规范</a><a href="#part05"><span>05</span> UI设计规范</a><a href="#part06"><span>06</span> 特效设计</a><a href="#part07"><span>07</span> 音乐与音效设计</a><a href="#part08"><span>08</span> 地图与关卡设计</a><a href="#part09"><span>09</span> 存档与版本兼容</a><a href="#part10"><span>10</span> 双人及联网规划</a><a href="#part11"><span>11</span> 题库与学习系统预留</a><a href="#part12"><span>12</span> 学习与游戏联动规划</a><a href="#part13"><span>13</span> 开发任务与验收</a><a href="#part14"><span>14</span> 版本更新计划</a></nav><main><section id="part00"><h1>00　暮潮王国 · 守潮之夜</h1><img loading="lazy" alt="游戏总体策划 · 试玩画面" src="Preview/cape.png">
+<p><strong>设计 V1.1　｜　Windows 单人试玩 V0.1.2　｜　简体中文</strong></p>
 <p>一位君主，一段可往返的海岸，一只决定全城命运的潮钟。玩家骑马或白鹿巡防两翼，用沿途拾到的金币招募工匠与弓手，决定何时让暮潮到来。守军会自己作战，君主必须判断往哪边赶、何时释放潮音。守过第三夜即获胜。适合喜欢短局经营、探索和轻度策略的玩家。</p>
-<p>参考《王国：两位君主》的横向骑行、少按键经营与日夜攻防。此项目使用原创角色、地图、潮钟、音乐和海岸美术。三夜的选择是花尽首日金币筑双墙，或提前入夜、带钱应对受击。遇袭先损失金币，空袋时王冠会掉落。远处防线告急时，保护中央潮钟比追敌更重要。</p>
+<p>参考《王国：两位君主》的横向骑行、少按键经营与日夜攻防。此项目使用原创角色、地图、潮钟、音乐和海岸美术。首日可先用沿途金币筑起双墙，也可以深入外岸采集松脂、盐晶，点亮两处航灯，再带着额外金币回城。遇袭先损失金币，空袋时王冠会掉落。远处防线告急时，保护中央潮钟比追敌更重要。</p>
+<h2>试玩 V0.1.2</h2>
+<p>第一天按 M 打开<a href="#part08">高水岛海图</a>，任选一岸开始探索。按 E 完成采集、喂食和点灯。若想直接迎战，照<a href="#part02">首日准备路线</a>招募、建墙并敲钟即可。</p>
 <h2>文档导航</h2>
 <div class="scroll"><table>
 <thead>
@@ -146,7 +148,7 @@ th{background:#1a3245;white-space:nowrap}tr:nth-child(even){background:#0f1d30}t
 </tr>
 <tr>
   <td>Git、Git LFS</td>
-  <td>已在此项目本地初始化，源稿和音频按 .gitattributes 跟踪，未推送远端</td>
+  <td>公共仓库已发布 V0.1.1。源稿和音频按 .gitattributes 跟踪，新版本需逐版确认后再提交和发布</td>
 </tr>
 <tr>
   <td>Audacity、LMMS</td>
@@ -167,14 +169,17 @@ th{background:#1a3245;white-space:nowrap}tr:nth-child(even){background:#0f1d30}t
 <pre><code class="language-powershell">$god = (Get-Command Godot*_console.exe).Source
 python Workshop/runtime/atlas.py
 &amp; $god --headless --path Game --import
-&amp; $god --headless --path Game -s res://tests/sim_test.gd
+&amp; $god --headless --path Game -s res://tests/sim_test.gd -- --core-only
 &amp; $god --headless --path Game -s res://tests/interface_test.gd
-New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
-&amp; $god --headless --path Game --export-release &quot;Windows Desktop&quot;
+$stage = Join-Path 'Builds/QA' ('trial-' + (Get-Date -Format 'yyyyMMdd-HHmmss'))
+&amp; ./Workshop/runtime/windows.ps1 -Mode Build -Stage $stage -Godot $god
+python Workshop/runtime/release.py --stage $stage
 </code></pre>
-<p>正式导出时检查错误日志与退出码。运行包只包含引擎、运行资源和说明。修改设置及存档时请参阅<a href="#part09">兼容文档</a>。</p>
+<p>用 PowerShell 7 运行<a href="../Workshop/runtime/windows.ps1">本地构建脚本</a>。Build 会在新的临时目录中生成 EXE、PCK、说明及 Godot 许可，验证真实程序启动、两条三夜路线和黎明读档。验收结果和四份文件的 SHA-256 写入同目录的 validated.json。</p>
+<p><a href="../Workshop/runtime/release.py">打包脚本</a>会核对已验证的文件，生成 Windows 包、开发源包和校验表。配套演示文件可在打包前放入临时目录。核对结果后运行 <code>&amp; ./Workshop/runtime/windows.ps1 -Mode Install -Stage $stage</code>，将整套已验证文件移到 Builds/Windows。旧版保留在临时目录，若文件被占用则停止安装。以上命令只操作本机。</p>
+<p>Git 提交、推送、标签与 GitHub Release 均需先提供本版变更、验证、已知问题及拟发布文件，待用户明确批准对应范围。修改设置与存档前请参阅<a href="#part09">兼容文档</a>。</p>
 <a class="top" href="#top">目录 ↑</a></section><section id="part02"><h1>02 · 从第一枚金币到第三次黎明</h1><img loading="lazy" alt="游戏玩法与数值 · 试玩画面" src="Preview/recruit.png">
-<p><strong>版本</strong> V0.1.1 试玩 · <strong>规划</strong> V1.1 · <a href="../Game/data/balance.json">数值配置</a> · <a href="../Game/systems/sim.gd">模拟</a> · <a href="../Game/tests/sim_test.gd">回归测试</a></p>
+<p><strong>版本</strong> V0.1.2 试玩 · <strong>规划</strong> V1.1 · <a href="../Game/data/balance.json">数值配置</a> · <a href="../Game/systems/sim.gd">模拟</a> · <a href="../Game/tests/sim_test.gd">回归测试</a></p>
 <h2>上手路线</h2>
 <ol>
 <li>从潮钟骑向西侧，经过金币自动拾取。靠近铁匠铺时按交互键招一名工匠。继续向西，在木桩处投币建墙。施工由工匠自行完成，君主可以离开。</li>
@@ -214,6 +219,11 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
   <td>仅在墙体受损、仍有耐久时可下单。2 次落锤完成</td>
 </tr>
 <tr>
+  <td>航灯奖励</td>
+  <td style="text-align:right">每岸 2 金</td>
+  <td>采集后在对应航灯旁按 E 点亮，每局每岸一次</td>
+</tr>
+<tr>
   <td>黎明补给</td>
   <td style="text-align:right">4 金</td>
   <td>仅在进入下个白昼时结算一次，读档不重复领取</td>
@@ -225,7 +235,10 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
 </tr>
 </tbody>
 </table></div>
-<p>首日可用 4 + 6 = 10 金，足以支付工匠、两名弓手及两道木墙。允许以“一工、一弓、一座已完工的墙”敲钟，建议双墙双弓。墙体施工中需等工匠完成。未交接的投币如果中断，不扣款。目标在交接前失效，不会留下无效施工或产生重复扣费。施工中墙体被摧毁会撤销原维修任务，避免残骸自动复原。</p>
+<p>首日沿内岸拾取后就有 4 + 6 = 10 金，足以支付工匠、两名弓手及两道木墙。允许以“一工、一弓、一座已完工的墙”敲钟，建议双墙双弓。墙体施工中需等工匠完成。每次交互只按一次 E。两金交易在 0.30 秒和 0.54 秒分别移出一金，最后一枚才确认订单。目标失效或交付中断时退回暂存的金币，再结算受击损失。施工中墙体被摧毁会撤销原维修任务，避免残骸自动复原。</p>
+<h2>任选一岸巡灯</h2>
+<p>从西墙继续向西，到鹿鸣林采松脂，经过溪谷水磨，在落霞岬点亮灯塔。从东墙继续向东，在白盐滩取盐晶，经过逐风麦田，在白帆港点亮港灯。磨坊能免费恢复体力。每岸首次点灯后奖励 2 金，超出钱袋容量的部分落在灯下。两岸全亮后，首日共可获得 14 金。</p>
+<p>白昼可从点亮的灯旁借潮回城。黄昏和夜间可以从潮隙以外直接回城。所有操作都使用交互键。按 M 查看<a href="#part08">高水岛海图与指引</a>。</p>
 <h2>主动丢币与拾取</h2>
 <p>默认按 Q 或手柄 Y 向面对的方向抛一枚金币，每次按下只丢一枚。疾驰时也能抛，停下后可以折返拾取。丢币立即扣除一金，不计建设开支。空袋、失冠、受伤、交易中或黎明过场不会丢币。同一时刻收到交互和丢币时优先交互。</p>
 <p>抛出的金币 0.6 秒着地，弹跳 0.2 秒后静止。没有清除倒计时，螺盗同样可以捡走。落在君主脚边的金币需先离开拾取范围再返回。满袋时其余金币留在原处。拾取距离固定为 26 个逻辑像素，改变显示大小不会改变拾取范围。卷宗沿用黎明存档规则。</p>
@@ -291,15 +304,23 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
 <p><a href="#part00">总览</a>　·　<a href="../Game/main.tscn">主场景</a>　·　<a href="../Game/core/session.gd">会话控制</a></p>
 <h2>一帧的顺序</h2>
 <ol>
-<li>会话层将键盘、手柄操作转成方向、疾驰和交互、潮音、丢币三个单次动作。菜单与游戏分开接收输入。暂停、设置和结算画面不会推进模拟。</li>
+<li>会话层将键盘、手柄操作转成方向、疾驰和交互、潮音、丢币三个单次动作。菜单与游戏分开接收输入。暂停、海图、设置和结算画面都会停止推进模拟。</li>
 <li><a href="../Game/systems/sim.gd">模拟层</a>在固定物理更新内执行时间、交互、角色、飞行物、来袭、伤害与胜负。单次按键只在首个子步消费，逻辑不读取 UI 或音频状态。</li>
 <li><a href="../Game/world/world.gd">世界层</a>按世界坐标、朝向、动作相对时间查找贴图，按层绘制。投射物命中前只有飞行动画。敌人死亡后停止被选中，等待退场动作结束。</li>
 <li>HUD 读取目标、价格和警报，会话层取走声音队列，按相对镜头位置分配声道。进入新白天后写档。</li>
 <li>状态快照只包含可序列化数据。测试可以单独创建模拟对象，不需要显示设备、声音或题库。</li>
 </ol>
+<h2>两岸探索</h2>
+<ul>
+<li><a href="../Game/world/island.gd">地图</a>统一计算世界边界、骑行范围、镜头钳制、金币落点范围、区名和地图投影。旧城区的原点保持不变，外岸可以使用负坐标。</li>
+<li><a href="../Game/systems/patrol.gd">巡灯</a>按岸保存寻找、携带、点亮三个状态。每岸只读取自己的采集点、磨坊、航灯和潮隙。模拟层决定当前交互与结算。</li>
+<li><a href="../Game/world/coast.gd">外岸绘制</a>按镜头位置切换海面、盐沼和麦田，以游戏时间驱动灯光、船只和风。回城时同步重置两帧镜头采样，避免扫过整张地图。</li>
+<li><a href="../Game/ui/chart.gd">海图</a>与底部小地图读取同一坐标及事件状态。会话层只记录当前选中的指引。关闭海图后继续游戏，入夜或完成该岸点灯时清除指引。</li>
+</ul>
 <h2>骑手与金币的绘制</h2>
 <p>物理更新时把骑手位置和跟踪镜头一起记入前后两个采样点。渲染时以同一时间比例插值，求相对位置后再对齐到屏幕物理像素。两位君主共用这一流程。疾驰和无冠疾驰使用补绘图集，抛币只叠加手臂动作。</p>
-<p>经济层接收有效拾取和黎明补给时，先限制实际入账额度，再发出 <code>gold_received</code>。<a href="../Game/ui/purse.gd">钱袋</a>负责演出。可用余额立即生效，入袋动作不会重复加金。付款、丢币或受击先移走已落袋的金币，余额降得更低时撤去多余的飞行图像。螺盗和王冠事件不增加钱袋。</p>
+<p>经济层接收有效拾取、点灯奖励和黎明补给时，先限制实际入账额度，再发出 <code>gold_received</code>。<a href="../Game/ui/purse.gd">钱袋</a>负责演出。可用余额立即生效，入袋动作不会重复加金。付款、丢币或受击先移走已落袋的金币，余额降得更低时撤去多余的飞行图像。螺盗和王冠事件不增加钱袋。</p>
+<p>交易中逐枚暂存金币，每次重新核对地点、价格和资格。最后一枚交齐才登记支出、招募或派发施工。取消时返还暂存金额。存档排除表现用飞币，并把未完成的交易暂存额计回余额。</p>
 <h2>配置与扩展</h2>
 <div class="scroll"><table>
 <thead>
@@ -355,13 +376,13 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
 <h2>优先级</h2>
 <ul>
 <li>P0 涵盖潮钟损伤与碎裂、工匠撤退、村民拿弓、王冠回收、君主支援和攻击预警。通过源图分层、补帧及世界特效组合交付。验收要在左右朝向与夜间分别查看，招募人物不叠影，拾回王冠后头顶只有一顶。</li>
-<li>P1 完善建筑升级中间态、疲劳和坐骑急停，延伸天气与水面细节。</li>
+<li>P1 已接入两种坐骑的急停、转身、疲劳和低头进食。继续完善建筑升级中间态、天气和水面细节。</li>
 <li>P2 加入其他岛屿、职业、Boss 和特色坐骑，旧内容保持稳定标识。</li>
 <li>P3 学习相关建筑、导师和试卷只做规划。关闭功能时建筑点渲染为自然植被，不提供占位按钮。</li>
 </ul>
 <p>验收时观察 1× 原图和游戏实际缩放。横跨各岸段无接缝，建筑切换后底座不漂移，箭离弦后弓口无第二根箭。首轮以清晰可辨为先，不用全屏发光遮挡目标。</p>
 <h2>补绘交付</h2>
-<p><a href="%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90%E6%B8%85%E5%8D%95.csv">资源逐项清单</a>列出两批原稿及六份补绘，含源路径、尺寸、帧数、图集用途和 SHA-256。共 145 份原稿、2334 帧。除第一批 Twilight 合景外，144 份对应运行图集。</p>
+<p><a href="%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90%E6%B8%85%E5%8D%95.csv">资源逐项清单</a>列出两批原稿及十四份补绘，含源路径、尺寸、帧数、图集用途和 SHA-256。共 153 份原稿、2424 帧。除第一批 Twilight 合景外，152 份对应运行图集，共有 567 个动作标签。</p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -394,17 +415,49 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
   <td><a href="../Workshop/runtime/v011/Aseprite/UI/Tide_Pouch.aseprite">潮纹钱袋</a></td>
   <td>10 帧，3 种袋背、3 种前沿、4 种倾角的叠币</td>
 </tr>
+<tr>
+  <td><a href="../Workshop/runtime/v012/Aseprite/World/Outer_Sea.aseprite">外海</a></td>
+  <td>4 帧，远帆、断桥、岛礁与四时段色板</td>
+</tr>
+<tr>
+  <td><a href="../Workshop/runtime/v012/Aseprite/World/Amber_Fields.aseprite">麦田</a></td>
+  <td>4 帧，丘陵、田垄和村落</td>
+</tr>
+<tr>
+  <td><a href="../Workshop/runtime/v012/Aseprite/World/Shore_Find.aseprite">采集点</a></td>
+  <td>18 帧，松脂和盐晶，含采完后的静态帧</td>
+</tr>
+<tr>
+  <td><a href="../Workshop/runtime/v012/Aseprite/World/Tide_Cleft.aseprite">潮隙</a></td>
+  <td>13 帧，平潮和夜袭</td>
+</tr>
+<tr>
+  <td><a href="../Workshop/runtime/v012/Aseprite/World/Harbour_Light.aseprite">航灯</a></td>
+  <td>14 帧，港灯、点亮与西岸遮光板</td>
+</tr>
+<tr>
+  <td><a href="../Workshop/runtime/v012/Aseprite/World/Sea_Grass.aseprite">草丛</a></td>
+  <td>24 帧，芦苇及野花</td>
+</tr>
+<tr>
+  <td><a href="../Workshop/runtime/v012/Aseprite/UI/Highwater_Chart.aseprite">海图</a></td>
+  <td>1 帧，海岸线和航路底图</td>
+</tr>
+<tr>
+  <td><a href="../Workshop/runtime/v012/Aseprite/UI/Chart_Marks.aseprite">地标</a></td>
+  <td>12 帧，地标及状态图标</td>
+</tr>
 </tbody>
 </table></div>
-<p>前三份补绘由 Workshop/runtime/p0.lua 生成。后续三份用 <code>python Workshop/runtime/riding.py</code> 调用 Aseprite 生成并逐帧核对，使用重新绘制的四肢关节和较小的头部起伏。运行脚本前应备份手绘改动。同步运行图集用 atlas.py，核对源稿和更新清单用 inventory.py。</p>
-<a class="top" href="#top">目录 ↑</a></section><section id="part05"><h1>05　界面与操作规范</h1><img loading="lazy" alt="UI设计规范 · 试玩画面" src="Preview/heroes.png">
+<p>前三份补绘由 Workshop/runtime/p0.lua 生成。后续三份用 <code>python Workshop/runtime/riding.py</code> 调用 Aseprite 生成并逐帧核对，使用重新绘制的四肢关节和较小的头部起伏。本轮八份源稿可由 <code>python Workshop/runtime/coast.py</code> 在 Aseprite 中重建。可通过 ASEPRITE 环境变量指定程序位置。脚本会将重新打开的所有帧与绘制时的图像逐像素比对。运行脚本前应备份手绘改动。同步运行图集用 atlas.py，核对源稿和更新清单用 inventory.py。</p>
+<a class="top" href="#top">目录 ↑</a></section><section id="part05"><h1>05　界面与操作规范</h1><img loading="lazy" alt="UI设计规范 · 试玩画面" src="Preview/chart.png">
 <p><a href="#part00">总览</a>　·　<a href="../Game/ui/shell.gd">控件与 HUD</a>　·　<a href="../Game/ui/theme.gd">主题</a></p>
 <h2>场景路线</h2>
 <ul>
 <li>无存档时，从开始游戏进入三份卷宗之一，选择君主后写入第一个检查点。已有记录的卷宗需再次确认，在君主选定前不会覆盖。</li>
 <li>有有效存档时增加继续游戏，可选择任意有效卷宗。空卷宗不可用，手柄焦点自动跳过。</li>
 <li>游戏中可暂停、修改设置、重试或回主菜单。离开和重试均提示会失去清晨后的进度。</li>
-<li>成功后显示守夜天数、击退和花费。失败时提供重试与返回。皇家学院、学习记录及双人入口由开关和注册状态共同控制。</li>
+<li>成功后显示守夜天数、击退、花费和点亮的航灯数。失败时提供重试与返回。皇家学院、学习记录及双人入口由开关和注册状态共同控制。</li>
 </ul>
 <h2>视觉尺寸</h2>
 <p>864 × 486 逻辑画布按 16∶9 等比缩放。字形优先使用本机微软雅黑和华文中宋。深蓝背景，古铜镶边，金色为焦点和可操作项，蓝绿为体力与目标，珊瑚红为威胁。关键警告同时提供文字和方位。</p>
@@ -444,6 +497,11 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
   <td>Y</td>
 </tr>
 <tr>
+  <td>展开或收起海图</td>
+  <td>M</td>
+  <td>View</td>
+</tr>
+<tr>
   <td>暂停</td>
   <td>Esc</td>
   <td>Menu</td>
@@ -455,9 +513,12 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
 </tr>
 </tbody>
 </table></div>
-<p>鼠标可操作菜单、滑块及右上角暂停。设置中可以调整六组音量、切换全屏和低闪光、重设六个游戏键。按键冲突时交换两个动作，Esc 取消重绑。低闪光减少命中爆闪、浮游粒子和水面运动。</p>
+<p>鼠标可操作菜单、滑块、底部小地图和右上角暂停。设置中可以调整六组音量、切换全屏和低闪光、重设七个游戏键。按键冲突时交换两个动作，Esc 取消重绑。低闪光减少命中爆闪、浮游粒子和水面运动。</p>
+<h2>海图和显示</h2>
+<p>点开<a href="Preview/chart.png">高水岛海图</a>即可查看当前位置、木墙耐久、潮隙、敌人和两岸进度。白天选择“指引西岸”或“指引东岸”，回到游戏后顶部箭头会引导采集和点灯。再次打开海图可以取消指引。入夜后只保留防守信息，海图打开期间不扣体力、不推进施工或夜袭。</p>
+<p>设置页的“界面大小”影响钱袋、时间与目标、潮钟、暂停按钮和底栏，范围 85% 至 115%，默认 100%。世界内的互动提示、菜单和海图维持原尺寸。按钮热区与图形一起缩放。关闭“操作提示”会移除游戏画面中的快捷键文字，保留体力、技能、交互动作与目标。</p>
 <h2>左上角钱袋</h2>
-<p>钱袋有 20 个依次堆高的金币位置。拾取后数字立即变化，金币沿弧线飞入袋口，落稳时钱袋轻弹。连续拾取分次呈现。暂停时动画同步冻结，继续卷宗时直接显示已入账的余额。开启低闪光会缩短轨迹并去掉入袋闪光和抖动。</p>
+<p>钱袋有 20 个依次堆高的金币位置。拾取后数字立即变化，金币沿弧线飞入袋口，落稳时钱袋轻弹。连续拾取分次呈现。支付时袋口有金币移出动作，建筑上方按价格显示空槽、在途、到位或缺金标记。暂停时动画同步冻结，继续卷宗时直接显示已入账的余额。开启低闪光会缩短轨迹并去掉入袋闪光和抖动。</p>
 <p>游戏设置的“金币大小”支持 75% 到 250%，每档 25%，默认 150%。旁边的小金币随滑块预览，地面、抛出和飞入途中的金币同步使用此设置。落袋后统一使用适配袋口的图形。用鼠标拖动、键盘左右键或手柄方向键调整，按“完成”或返回保存。</p>
 <p><a href="Preview/coins.png">连续拾取</a>　·　<a href="Preview/keys.png">操作与改键</a></p>
 <h2>画面核对</h2>
@@ -477,8 +538,8 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
 <tbody>
 <tr>
   <td>君主 Offer</td>
-  <td style="text-align:right">540 毫秒</td>
-  <td>复核目标和余额，生成一枚弧线金币，触发支付</td>
+  <td style="text-align:right">双金在 300、540 毫秒，单金在 540 毫秒</td>
+  <td>逐枚投币，飞行 300 毫秒到达对应金格。交齐时结算</td>
 </tr>
 <tr>
   <td>君主 Toss</td>
@@ -520,7 +581,8 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
 <p>技能在释放时对范围内目标生效。日潮使用金色波纹，霜潮使用冷蓝波纹和受影响单位色调。王冠掉落后独立呈现并有光晕，找回后取消地面图像。墙体倒塌撤销修补，工匠若在场会后退。潮钟不同耐久显示裂痕，归零播放碎裂。</p>
 <h2>河岸层次</h2>
 <p>远处天体只出现一次，云海、山脊、森林与近景用不同速度移动。日夜通过白昼、暮色、深夜、黎明四套层图渐变。倒影采样同帧岸上画面，按水深扰动 UV，叠加水面亮线。HUD 在采样之后绘制，水面不会映出按钮和文字。</p>
-<p>低闪光模式减少粒子与动效。测试应覆盖左右镜像、前摇被打断、撤退、死亡、王冠回收和关卡结束。雨雪、霜冻和学习反馈在相应版本接入。</p>
+<p>落霞岬的灯室和白帆港的港灯在点亮前保持暗色。点亮后出现暖光、金色火星和扫过海面的扇形光束。回城时喷雾只出现在王城落点，角色与镜头同时换位。夜间两座潮隙用高亮符文提示敌人来向。</p>
+<p>低闪光模式保留灯室和航灯状态，减少粒子、光束、入袋抖动及回城喷雾。测试应覆盖左右镜像、前摇被打断、撤退、死亡、王冠回收和关卡结束。雨雪、霜冻和学习反馈在相应版本接入。</p>
 <a class="top" href="#top">目录 ↑</a></section><section id="part07"><h1>07　来自海岸的声音</h1><img loading="lazy" alt="音乐与音效设计 · 试玩画面" src="Preview/options.png">
 <p><a href="#part00">总览</a>　·　<a href="../AudioSource/compose.py">谱曲与拟声源码</a>　·　<a href="../AudioSource/music.csv">音乐清单</a>　·　<a href="../AudioSource/sfx.csv">音效清单</a></p>
 <h2>声音原料</h2>
@@ -560,6 +622,16 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
   <td>双声道浪涌，菜单时降低</td>
 </tr>
 <tr>
+  <td>西侧林地</td>
+  <td>grove，18 秒</td>
+  <td>白天渐入风声和林鸟，入夜淡出</td>
+</tr>
+<tr>
+  <td>东侧海岸</td>
+  <td>harbour，18 秒</td>
+  <td>帆索摩擦、远处浮标钟与浪涌交叠</td>
+</tr>
+<tr>
   <td>结算</td>
   <td>victory / defeat</td>
   <td>短旋律，背景音乐淡出</td>
@@ -571,50 +643,74 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
 <li><a href="../Game/audio/buses.tres">总线</a>分为总音量、音乐、战斗、环境、建筑、界面。学习提示与听力总线处于备用状态，没有接入声音。游戏中滑块置零时静音。</li>
 <li><a href="../Game/audio/director.gd">播放器</a>维护 24 个短音同时发声的上限。同一音效 45 毫秒内合并一次。弓箭、挥钩、命中、死亡、木墙、落锤、钱币和蹄声各有三个版本，连续播放避免上个版本，带小幅音高变化。</li>
 <li>丢币、弹地和入袋分别触发 toss、clink 和 pouch，归界面音量控制。捡到金币先响 coin，落袋时再响轻短的布料与金属声。仅需重制这三份短音时运行 <code>python AudioSource/compose.py --purse-only</code>。</li>
+<li>新增采集 gather、满袋 full 和退币 refund，受界面音量控制。喂食 graze、航灯 lantern、回城 return_tide 受建筑音量控制。两组海岸环境声受环境音量控制。使用 <code>python AudioSource/compose.py --coast-only --masters</code> 可重建本轮 8 项音频及母版。</li>
 <li>弓弦和箭矢飞行合成一声，命中独立触发。近处敌兵有挥钩预警，击中甲壳伴短促金属泛音。敲钟与破墙分别走建筑总线。两翼战斗按方向偏移声像。</li>
 <li>暂停衰减背景与海浪，冻结战斗和施工短音，界面按键可正常播放。离开战局后清除尚未播完的战斗声。</li>
 </ul>
 <p>自动检查覆盖音频载入、事件是否有对应素材及音量开关。试听时重点关注混战中的提示声、长时间循环和耳机左右定位。正式发行前仍需实机听感评审。</p>
 <h2>录音验证</h2>
+<p>V0.1.2 双岸航灯实录为 1728 × 972、60 帧每秒，共 3952 帧，约 65.87 秒。成片为双声道 48 kHz AAC。FFmpeg ebur128 测得综合响度 −26.3 LUFS，响度范围 4.1 LU，真峰值约 −10.3 dBTP。路线包括招募、建墙、采集、两处磨坊、点亮两盏灯、借潮回城和敲钟。</p>
 <p>V0.1.1 疾驰与钱袋演示录制 1604 帧，60 帧每秒，时长 26.73 秒。双声道音轨综合响度 −26.8 LUFS，真峰值约 −13.9 dBTP。</p>
 <h3>V0.1.0 三夜实录</h3>
 <p>女王路线使用 Godot Movie Maker 实际录制 3579 帧，原音轨 48 kHz 双声道，约 119 秒。FFmpeg 的 ebur128 分析得到综合响度 −25.9 LUFS，响度范围 4.5 LU，真峰值约 −8.2 dBTP。该结果来自此次默认设置下的自动路线，其他音量组合和物理播放设备尚未逐一试听。</p>
-<a class="top" href="#top">目录 ↑</a></section><section id="part08"><h1>08　高水城与海岸</h1><img loading="lazy" alt="地图与关卡设计 · 试玩画面" src="Preview/dusk.png">
-<p><a href="#part00">返回总览</a>　·　<a href="../Game/data/sites.json">地图数据</a></p>
-<p>第一岛沿一条水平岸线展开，世界宽 2560，地平站位 Y=370。画面宽 864、高 486，中心附近能看到两座工坊。行走时镜头沿 X 轴跟随，在东西端止步。不会在地图边缘露出空白区域。</p>
+<a class="top" href="#top">目录 ↑</a></section><section id="part08"><h1>08　高水岛与双岸航灯</h1><img loading="lazy" alt="地图与关卡设计 · 试玩画面" src="Preview/port.png">
+<p><a href="#part00">返回总览</a>　·　<a href="../Game/data/sites.json">地图数据</a>　·　<a href="../Game/world/island.gd">坐标与地名</a>　·　<a href="../Game/ui/chart.gd">海图</a></p>
+<h2>从高水城出发</h2>
+<p>V0.1.2 的岛宽从 2560 扩到 7680 个逻辑像素，覆盖 −2560 至 5120。两侧各留 100 像素缓冲，君主可在 −2460 至 5020 之间骑行。人物脚底 Y=370，视口为 864 × 486。高水城保持在 X=1280，旧卷宗里的人物、木墙和金币仍能对上位置。</p>
+<p>按 M 或点击小地图查看整岛。选择“指引西岸”或“指引东岸”后，目标箭头先指向采集点，再指向航灯。也可以直接骑到外岸。首次白昼不计时，方便探索。两条路线彼此独立，都可以跳过。</p>
 <div class="scroll"><table>
 <thead>
 <tr>
   <th>从西到东</th>
   <th style="text-align:right">X</th>
-  <th>交互与构图</th>
+  <th>用途</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>西岸与林地</td>
-  <td style="text-align:right">0–639</td>
-  <td>来袭方向和撤离通道，前景不遮挡箭矢</td>
+  <td>落霞岬</td>
+  <td style="text-align:right">−2310</td>
+  <td>携带松脂点亮灯塔，点亮后可借潮回城</td>
+</tr>
+<tr>
+  <td>溪谷水磨</td>
+  <td style="text-align:right">−1490</td>
+  <td>按 E 喂马或白鹿，恢复体力</td>
+</tr>
+<tr>
+  <td>林场用地</td>
+  <td style="text-align:right">−970</td>
+  <td>预留树桩和木料</td>
+</tr>
+<tr>
+  <td>鹿鸣林</td>
+  <td style="text-align:right">−480</td>
+  <td>按 E 采集松脂，采过的树只留下木桶</td>
+</tr>
+<tr>
+  <td>西潮隙</td>
+  <td style="text-align:right">120</td>
+  <td>西岸夜袭的起点</td>
 </tr>
 <tr>
   <td>西木墙</td>
   <td style="text-align:right">640</td>
-  <td>支付木墙造价，建好后吸收撞击</td>
+  <td>付费建造、修补或重建</td>
 </tr>
 <tr>
-  <td>学院预留点</td>
+  <td>皇家学院预留点</td>
   <td style="text-align:right">858</td>
-  <td>首版显示草木，不能交互</td>
+  <td>芦苇装饰，无交互</td>
 </tr>
 <tr>
   <td>铁匠铺</td>
   <td style="text-align:right">1096</td>
-  <td>招募工匠，负责两边的施工任务</td>
+  <td>招募工匠，负责两边施工</td>
 </tr>
 <tr>
-  <td>王城与潮钟</td>
+  <td>高水城与潮钟</td>
   <td style="text-align:right">1280</td>
-  <td>出生、迎战和最后防线</td>
+  <td>出生点、回城落点、敲钟迎战</td>
 </tr>
 <tr>
   <td>弓箭铺</td>
@@ -624,27 +720,50 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
 <tr>
   <td>图书馆预留点</td>
   <td style="text-align:right">1702</td>
-  <td>首版显示草木，不能交互</td>
+  <td>草丛装饰，无交互</td>
 </tr>
 <tr>
   <td>东木墙</td>
   <td style="text-align:right">1920</td>
-  <td>付费施工或修补</td>
+  <td>付费建造、修补或重建</td>
 </tr>
 <tr>
-  <td>东岸与林地</td>
-  <td style="text-align:right">1921–2560</td>
-  <td>敌人从海岸逼近</td>
+  <td>东潮隙</td>
+  <td style="text-align:right">2440</td>
+  <td>东岸夜袭的起点</td>
+</tr>
+<tr>
+  <td>白盐滩</td>
+  <td style="text-align:right">3040</td>
+  <td>按 E 采集盐晶，采过的矿脉留下碎晶</td>
+</tr>
+<tr>
+  <td>盐场用地</td>
+  <td style="text-align:right">3530</td>
+  <td>预留木桩和石料</td>
+</tr>
+<tr>
+  <td>逐风麦田</td>
+  <td style="text-align:right">4050</td>
+  <td>风车旁可喂食坐骑</td>
+</tr>
+<tr>
+  <td>白帆港</td>
+  <td style="text-align:right">4870</td>
+  <td>携带盐晶点亮港灯，点亮后可借潮回城</td>
 </tr>
 </tbody>
 </table></div>
-<h2>布置规则</h2>
-<ol>
-<li>普通地块、固定工坊和备用点分开登记。备用点包含稳定 ID、坐标、可选模块和替代装饰。缺模块时不注册交互对象、碰撞或付款提示。</li>
-<li>先以东侧为目标学习防守，再加入螺盗和双面夹击。每晚配置见<a href="#part02">三夜方案</a>。到第三夜仍可回防中央，失守一侧不立即判负。</li>
-<li>新岛沿用地图字段，新增神殿、学者小屋、试炼塔、古遗迹、档案馆和考试大厅时分别安排独立点位。不得覆盖必经道路或占用已有防御点。</li>
-</ol>
-<p>扩展先检查地图边界、图层遮挡和交互半径，再检查关闭模块后旧岛可完整通关。</p>
+<h2>海岸与夜袭</h2>
+<ul>
+<li>每盏灯首次点亮给 2 金，满袋时余币落地。之后白天在已点亮的灯旁按 E 可以回城。回城不跳过世界时间，途中金币不会被隔空拾取。</li>
+<li>黄昏和深夜，君主在潮隙以外按 E 可直接回城，无需点灯。失冠时必须先找回王冠。黎明过场结束后恢复日间交互。</li>
+<li>敌人从两处潮隙出现，离各自木墙仍是 520 像素。扩大的外岸留给探索，首夜预警和箭手射程保持原有节奏。详见<a href="#part02">三夜方案</a>。</li>
+<li>航灯状态在每个黎明写入当前卷宗。采集后可以改天点灯。新开王国会重置两岸进度。</li>
+</ul>
+<h2>新增地块</h2>
+<p>主路以 128 像素为一段，只绘制当前可见部分。地标采用稳定 ID、坐标和类型。普通工坊、探索点、后续经济地块与模块预留点分开登记。新岛可以继续配置神殿、遗迹、档案馆和考试大厅等地块，未启用时保留替代地貌，不添加交互与付费条件。</p>
+<p>新增地块后先检查两端与中心的镜头限位，再检查改动处的交互半径、采集反馈和退出路线。修改坐标时同步核对存档迁移和地图图标。</p>
 <a class="top" href="#top">目录 ↑</a></section><section id="part09"><h1>09　存档与版本兼容</h1><img loading="lazy" alt="存档与版本兼容 · 试玩画面" src="Preview/pause.png">
 <p><a href="#part00">总览</a>　·　<a href="../Game/core/storage.gd">读写实现</a></p>
 <h2>玩家可见行为</h2>
@@ -686,7 +805,8 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
 <h2>数据与恢复</h2>
 <p>格式 1 保存资料 ID、岛屿标识和模拟快照。快照含君主、日数、位置、金币、潮钟、计时、击退、支出、墙体、守军、未完工任务和地面金币。主角动作、粒子、飞箭以及音频不保存，恢复后从可控状态继续。</p>
 <p>V0.1.1 继续使用坐标数组 <code>coins</code>。可选字段 <code>locked_coins</code> 记录刚丢到脚边的金币索引，读档后仍需先离开再回来。旧档缺少这一字段时按空数组读取。支付给建筑和工人的表现用金币不进入存档。</p>
-<p>金币大小与丢币按键存入设置。旧设置中已改动的按键会保留，若 Q 已使用，丢币会分配给其他闲置键，实际绑定可在左上角查看。</p>
+<p>V0.1.2 保持格式 1。快照的可选字段 <code>patrol.west</code> 和 <code>patrol.east</code> 为 0（待采集）、1（已携带材料）、2（已点亮）。两岸各计一次。缺字段按 0 读入，超界或非整数拒绝加载。地标与旧版人物保持原坐标，新增外岸允许负数。临时指引不会写入卷宗，进入下一个黎明才会保留本次巡灯进度。旧游戏不识别新外岸数据，请保留旧存档备份后再降级。</p>
+<p>金币大小与丢币按键存入设置。旧设置中已改动的按键会保留，若 Q 已使用，丢币会分配给其他闲置键，实际绑定可在左上角查看。新增界面缩放、操作提示开关和海图键。旧设置已占用 M 时保留原动作，为海图选择未使用的键，在“操作与改键”页面查看。</p>
 <p>先写同目录临时文件，复读结果一致后备份上一份有效主档，再以重命名完成替换。解析失败或结构不合法时读备份。未来版本的主档禁止覆盖。旧式无外层版本标签的快照可按基础字段恢复。没有学习字段是合法状态。恢复快照不重复发放黎明收入。</p>
 <p>新版本应逐版迁移后再校验角色、资源范围和关联任务。一旦发现未知版本，不改原件。升级验收至少保留正常、损坏、缺少可选字段、未完成施工和较新版本五种样本。学习记录将按资料 ID 存放，不挂到某一王国卷宗。详见<a href="#part12">联动约定</a>。</p>
 <a class="top" href="#top">目录 ↑</a></section><section id="part10"><h1>10　双人及联网规划</h1>
@@ -829,87 +949,87 @@ New-Item -ItemType Directory -Force -Path Builds/Windows | Out-Null
 <p>单次答对可关联金币或材料，连续答对可关联临时增益，每日任务可关联补给，章节可关联科技，复习可关联学习积分，考试可关联岛屿或称号，特殊挑战可关联坐骑和遗物。首版没有奖励值、发奖处理器或领取入口。</p>
 <p>游戏端未来根据奖励代号查询允许清单、每日额度、难度系数和重复限制。用玩家 ID 与任务 ID 建立独立领取记录，王国回档不回滚该记录。用同一事务编号写入待结算、执行和确认状态，中断后重放时不得二次增加金币。未安装模块、被禁用、无效任务、取消或重复提交均不产生收入。</p>
 <p>未来音频在学习提示及听力两组中分别处理提示、朗读。正确金光、错误提示、连答星光、卷轴和章节解锁作为 P3 延后。</p>
-<a class="top" href="#top">目录 ↑</a></section><section id="part13"><h1>13　开发任务与验收记录</h1><img loading="lazy" alt="开发任务与验收 · 试玩画面" src="Preview/night.png">
-<p><a href="#part00">总览</a>　·　<a href="../Game/tests">测试代码</a>　·　<a href="../Game/data/balance.json">配置表</a></p>
-<h2>按顺序复测</h2>
+<a class="top" href="#top">目录 ↑</a></section><section id="part13"><h1>13　开发任务与验收记录</h1><img loading="lazy" alt="开发任务与验收 · 试玩画面" src="Preview/lights.png">
+<p><a href="#part00">总览</a>　·　<a href="../Game/tests">测试代码</a>　·　<a href="../Workshop/runtime/windows.ps1">本地构建</a>　·　<a href="../Workshop/runtime/release.py">打包工具</a></p>
+<h2>V0.1.2 双岸航灯</h2>
 <div class="scroll"><table>
 <thead>
 <tr>
-  <th>步骤</th>
-  <th>验收办法</th>
-  <th>本轮结果</th>
+  <th>项目</th>
+  <th>方法与证据</th>
+  <th>结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>1 设计与素材</td>
-  <td>清点源文件、帧数、元数据与运行图集</td>
-  <td>145 份源稿，2334 帧，144 份图集逐文件一致</td>
+  <td>美术</td>
+  <td>重新打开 8 份新 Aseprite 源稿，逐帧比较导出内容，扫描完整资源清单</td>
+  <td>新增 90 帧。共 153 份源稿、2424 帧、152 份运行图集</td>
 </tr>
 <tr>
-  <td>2 工程</td>
-  <td>首次导入，逐个加载脚本，检查场景资源引用</td>
-  <td>21 个脚本编译通过，工程结构检查无错误或警告</td>
+  <td>工程</td>
+  <td>Godot 4.8 脚本加载与项目引用检查</td>
+  <td>27 个脚本通过，273 个文件检查无错误和警告</td>
 </tr>
 <tr>
-  <td>3 菜单与控制</td>
-  <td>从标题用键盘选择女王，改键，滑动音量，暂停与返回，用手柄事件继续，再以鼠标选择</td>
-  <td>界面测试 125 个断言通过，包括焦点和多卷宗隔离</td>
+  <td>探索</td>
+  <td><a href="../Game/tests/patrol_test.gd">巡灯测试</a>检查两岸、回城、溢出、付款、坐骑和缺字段旧档</td>
+  <td>62 项通过。连续疾驰、停靠磨坊并到达边界，单侧往返约 20.25 秒</td>
 </tr>
 <tr>
-  <td>4 游戏循环</td>
-  <td>通过移动、交互和技能命令完成三夜，分别选国王和女王</td>
-  <td>两条路线都守住三夜。对照组双墙双弓且不支援，第三夜钟破</td>
+  <td>模拟</td>
+  <td><a href="../Game/tests/sim_test.gd">核心测试</a>检查中断、伤害、失冠、木墙、扩展开关、坏档回退</td>
+  <td>52 项通过。无题库运行，预留建筑只显示装饰</td>
 </tr>
 <tr>
-  <td>5 交易与伤害</td>
-  <td>付款前打断、原目标失效、维修中破墙、箭矢实际命中、失冠到期与拾回</td>
-  <td>模拟及兼容回归共 138 个断言通过。故意失败的对照运行返回非零退出码</td>
+  <td>界面</td>
+  <td><a href="../Game/tests/interface_test.gd">输入事件测试</a>检查键盘、鼠标、模拟手柄、暂停、路线切换和焦点</td>
+  <td>154 项通过，海图期间进攻、世界和相机停止推进</td>
 </tr>
 <tr>
-  <td>6 扩展边界</td>
-  <td>测无题库、无提供者、开关误开、两个地图点、旧格式读档、坏档回退、增加第四夜</td>
-  <td>全部通过。加载和恢复不重复结算黎明收入</td>
+  <td>钱袋</td>
+  <td><a href="../Game/tests/purse_test.gd">收支测试</a>检查丢币、落点、盗取、队列、旧键位和设置</td>
+  <td>116 项通过。金币倍率只测 75%、250%、150%</td>
 </tr>
 <tr>
-  <td>7 视觉</td>
-  <td>以 1280×720、1920×1080、2560×1440 各截取 15 个画面</td>
-  <td>45 次渲染通过，检查控件边界并抽查构图</td>
+  <td>镜头</td>
+  <td>两位君主、双向骑行，在 30、165、60 帧每秒下核对插值和停靠。实机检查同姿态的图像位移</td>
+  <td>32 项运动检查和 1296 × 729 窗口下的 44 项 GPU 像素检查通过</td>
 </tr>
 <tr>
-  <td>8 音画</td>
-  <td>V0.1.0 独立录制女王三夜，检查视频音轨、结算和音量峰值</td>
-  <td>119.3 秒，30 帧每秒，双声道</td>
+  <td>画面</td>
+  <td><a href="../Game/tests/coast_capture.gd">截图脚本</a>核对最西、最东和中心，检查设置、海图、互动和地标</td>
+  <td>界面大小 85%、115%、100% 均未越界。补齐断桥塔基、港口水线和灯室遮光板</td>
 </tr>
 <tr>
-  <td>9 发布</td>
-  <td>导出 Windows x86_64，解压验证文件完整性，运行发行程序与打包资源</td>
-  <td>见同批构建的 SHA256SUMS.txt 和本地验证日志</td>
+  <td>演示</td>
+  <td><a href="../Game/tests/coast_demo.gd">女王单日路线</a>实际骑行、交互、建墙、点灯和敲钟</td>
+  <td>全程正常移动，无传送测试指令。双墙双弓、两灯、余 4 金。成片 3952 帧，约 65.87 秒</td>
+</tr>
+<tr>
+  <td>Windows 包</td>
+  <td>从临时目录运行真实 EXE，使用引擎加载同一份 PCK 和外部<a href="../Game/tests/playthrough.gd">通关脚本</a></td>
+  <td>启动、自建卷宗和设置检查通过。国王不探索通关。女王读取去掉巡灯字段的旧格式样本，东岸点灯后通关。两条路线通关时潮钟均为 3 格</td>
 </tr>
 </tbody>
 </table></div>
-<h2>V0.1.1 复测</h2>
-<ul>
-<li>丢币与钱袋测试 117 项通过，覆盖空袋、满袋、重复按键、移动抛币、边界、盗取、存档兼容、滑块与改键。发布资源也通过了这组测试和两位君主的三夜路线。</li>
-<li>模拟 30、60、75、90、120、144、165 帧每秒，检查两种坐骑匀速疾驰时的画面位置和岸边镜头限位。另在 1280×720、1296×729、1366×768、1728×972、1920×1080、2560×1440 六种窗口下比对同姿态平移后的像素与头部相同区域，每种 44 项通过。</li>
-<li>单独截取 0 至 20 金的钱袋区域。排除右侧数字后，任何一次增加一金都能观察到袋内图像变化。实录用 4 金起步，抛空，沿岸拾到 10 金，疾驰中再抛出一枚并原路捡回。</li>
-</ul>
-<h2>命令与证据</h2>
-<p>在项目根使用 PowerShell。完成<a href="#part01">首次导入</a>后运行以下命令。模拟测试直接检验数据结构，界面测试用引擎生成输入事件，通关测试包含真实地图、声音事件、自动存档与黎明重试。</p>
+<h2>复测原则</h2>
+<p>可调参数依次看最小、最大和一个中间值。地图看两端与中心。定位到问题后只复测受影响部分，保留新包的启动、存档和通关验证。所有自动测试使用 qa 或 validation 子目录，不读写玩家的常规卷宗。</p>
+<p>在项目根使用 PowerShell 7。首次导入及完整打包见<a href="#part01">开发环境</a>。按本次改动选择相关命令。</p>
 <pre><code class="language-powershell">$god = (Get-Command Godot*_console.exe).Source
 python Workshop/runtime/inventory.py
-&amp; $god --headless --path Game -s res://tests/sim_test.gd
+&amp; $god --headless --path Game -s res://tests/patrol_test.gd
+&amp; $god --headless --path Game -s res://tests/sim_test.gd -- --core-only
 &amp; $god --headless --path Game -s res://tests/interface_test.gd
 &amp; $god --headless --path Game -s res://tests/purse_test.gd
-&amp; $god --path Game --audio-driver Dummy -s res://tests/riding_capture.gd -- --size=1296x729
-&amp; $god --path Game --audio-driver Dummy -s res://tests/pixel_test.gd -- --size=1920x1080
-&amp; $god --headless --path Game -s res://tests/playthrough.gd -- --king
-&amp; $god --headless --path Game -s res://tests/playthrough.gd
-&amp; $god --path Game --audio-driver Dummy -s res://tests/capture.gd -- --size=1920x1080
+&amp; $god --headless --path Game -s res://tests/riding_capture.gd
+&amp; $god --path Game --audio-driver Dummy -s res://tests/pixel_test.gd
+&amp; $god --path Game --audio-driver Dummy -s res://tests/coast_capture.gd
 </code></pre>
-<p>验收要同时检查进程退出码、脚本报错和结果行，不能只看进程是否运行。截图和本机测试日志保存在 Builds/QA 中，测试存档和玩家存档分开。</p>
-<h2>已知范围</h2>
-<p>验证环境为本机 Windows 与 GeForce RTX 3060 Laptop GPU。手柄为引擎输入模拟，未用实体手柄做硬件兼容性验收。录像采用固定帧率，不能直接当作普通游戏的性能数据。音效为程序合成，未做耳机和音箱的全设备听感评审。没有外部题库、账号系统或在线功能。</p>
+<p>只改付款时，可在巡灯测试末尾追加 <code>-- payment</code>。只改西岸时，可在截图脚本末尾追加 <code>-- west</code>。验收要同时检查进程退出码、脚本报错及结果行。失败时保留本机旧版，验证成功后整目录更新。发布前由用户逐版确认范围。</p>
+<h2>既有验证与限制</h2>
+<p>V0.1.1 已逐个检查 0 至 20 金的钱袋层次，验证丢币、连续拾取和疾驰画面。当前版本沿用 20 个独立堆叠位置和 16 帧疾驰图集。</p>
+<p>本轮在 Windows 与 GeForce RTX 3060 Laptop GPU 上验证。手柄通过引擎注入按键事件，尚未连接实体手柄验收。录像采用固定帧率，不能当作性能基准。未在其他显卡、耳机及扬声器上分别验证。无外部题库、账号或在线依赖。</p>
 <a class="top" href="#top">目录 ↑</a></section><section id="part14"><h1>14　版本更新计划</h1>
 <p><a href="#part00">总览</a>　·　<a href="#part13">验收记录</a></p>
 <p>设计版本 V1.1 对应游戏 V0.1 试玩。版本按完成条件推进，不设未经验证的发布日期。</p>
@@ -936,6 +1056,11 @@ python Workshop/runtime/inventory.py
   <td>V0.1.1</td>
   <td>疾驰补帧与镜头同步、丢币、大小设置、逐枚入袋</td>
   <td>旧档和旧键位可用，地面币可回收，连续拾取不重复记账</td>
+</tr>
+<tr>
+  <td>V0.1.2</td>
+  <td>双岸航灯、三倍地图、整岛海图、逐枚付款和坐骑动作</td>
+  <td>可从两岸完成采集、喂食、点灯和回城，旧档可读，不探索也能守住三夜</td>
 </tr>
 <tr>
   <td>V0.2</td>
@@ -985,7 +1110,8 @@ python Workshop/runtime/inventory.py
 </tbody>
 </table></div>
 <p><strong>学习扩展另行立项。</strong> 题库、练习、错题与模拟考试没有绑定上线版本。制作前确认题库来源、评分和使用目的。默认普通游戏始终可独立启动、保存和通关。</p>
-<p>每次更新先登记目标、受影响配置和回归场景，再验证旧档，最后打带版本号的离线包。已有版本与上一份存档备份保持可恢复。</p>
+<p>下一步的农业与经济系统将从溪谷水磨、逐风麦田和两处备用地块开始。先验证播种、收获和支付升级，再加入更多生产建筑。林场和盐场在 V0.1.2 仍为装饰。</p>
+<p>每次更新先验证本机试玩包并保留可恢复的旧版，再说明改动、测试、已知问题与拟发布文件。逐版确认后才执行对应的提交、推送、标签和发布操作。</p>
 <a class="top" href="#top">目录 ↑</a></section></main><script>
 const n=[...document.querySelectorAll('nav a')],s=[...document.querySelectorAll('main section')];
 function locate(){let v=s.filter(e=>e.getBoundingClientRect().top<150).length-1;n.forEach((a,i)=>a.classList.toggle('active',i===Math.max(0,v)))}document.addEventListener('scroll',locate,{passive:true});locate();

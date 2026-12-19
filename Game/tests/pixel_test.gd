@@ -1,6 +1,7 @@
 extends SceneTree
 ## Check the real nearest-neighbor GPU output when the sprite crosses the screen
 ## near each end of the map. Compare the same pose after whole device-pixel shifts.
+const Island=preload("res://world/island.gd")
 const Sim=preload("res://systems/sim.gd")
 
 class Portrait extends "res://world/world.gd":
@@ -60,7 +61,7 @@ func _run() -> void:
 		sim.player.anim="Gallop"
 		for dir in [-1,1]:
 			sim.player.dir=dir
-			var east:=1696. if dir==1 else 0.
+			var east:=Island.camera(Island.east if dir==1 else Island.west)
 			var anchor:=east+(580. if dir==1 else 125.)
 			var base:=await sample_pose(anchor,0,false)
 			for delta in [3.77,11.3,91.52,129.3]:

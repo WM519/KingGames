@@ -1,0 +1,140 @@
+{ "frames": [
+   {
+    "filename": "Tide_Cleft 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 400
+   },
+   {
+    "filename": "Tide_Cleft 1.aseprite",
+    "frame": { "x": 176, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 2.aseprite",
+    "frame": { "x": 352, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 3.aseprite",
+    "frame": { "x": 528, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 4.aseprite",
+    "frame": { "x": 704, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 5.aseprite",
+    "frame": { "x": 880, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 6.aseprite",
+    "frame": { "x": 1056, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 7.aseprite",
+    "frame": { "x": 1232, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 8.aseprite",
+    "frame": { "x": 1408, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 9.aseprite",
+    "frame": { "x": 1584, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 10.aseprite",
+    "frame": { "x": 1760, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 11.aseprite",
+    "frame": { "x": 1936, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   },
+   {
+    "filename": "Tide_Cleft 12.aseprite",
+    "frame": { "x": 2112, "y": 0, "w": 176, "h": 144 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 176, "h": 144 },
+    "sourceSize": { "w": 176, "h": 144 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3-rc4-dev",
+  "image": "Tide_Cleft.png",
+  "format": "RGBA8888",
+  "size": { "w": 2288, "h": 144 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Slack", "from": 0, "to": 0, "direction": "forward", "color": "#4ba69aff" },
+   { "name": "Surge", "from": 1, "to": 12, "direction": "forward", "color": "#f4ad32ff" }
+  ],
+  "layers": [
+   { "name": "01  Surge", "opacity": 255, "blendMode": "normal", "color": "#626298ff" },
+   { "name": "02  Wrack stone", "opacity": 255, "blendMode": "normal", "color": "#46758aff" },
+   { "name": "03  Tide rune", "opacity": 255, "blendMode": "normal", "color": "#ed6648ff" }
+  ],
+  "slices": [
+   { "name": "Tide_Cleft", "keys": [{ "frame": 0, "bounds": {"x": 0, "y": 0, "w": 176, "h": 144 }, "pivot": {"x": 88, "y": 140 } }] }
+  ]
+ }
+}

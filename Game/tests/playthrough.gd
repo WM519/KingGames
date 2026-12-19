@@ -7,6 +7,7 @@ var game
 var result:=true
 var hero:="Queen"
 var recording:=false
+var visit_light:=false
 var frames:=0
 var worst:=0
 var start_msec:=0
@@ -18,6 +19,7 @@ var screenshot_count:=0
 func _initialize() -> void:
 	recording=OS.get_cmdline_user_args().has("--record")
 	if OS.get_cmdline_user_args().has("--king"):hero="King"
+	visit_light=OS.get_cmdline_user_args().has("--coast")
 	_run.call_deferred()
 
 func uncover() -> void:
@@ -59,6 +61,22 @@ func act() -> void:
 		route_error=true
 	await _drive(0,false,true)
 	await hold(1.1)
+
+func excursion() -> void:
+	var s=game.sim
+	game.action("chart")
+	game.action("east_route")
+	for spot in ["gather","rest","beacon"]:
+		await coast(s.Island.site(spot,1).x)
+		await act()
+	if s.patrol.count_lit()!=1 or s.player.gold!=9 or game.route!=0:
+		route_error=true
+		print("FAIL east lamp ",s.patrol.snapshot()," gold ",s.player.gold)
+	await act()
+	if s.player.x!=s.home or game.world._current.y!=s.Island.camera(s.home):
+		route_error=true
+		print("FAIL return camera")
+	print("Returned from White Sail Harbour, gold=",s.player.gold)
 
 func prepare() -> void:
 	await coast(1096)
@@ -111,6 +129,16 @@ func _run() -> void:
 	if recording:await wait_frames(50)
 	game.action(hero)
 	await hold(.72)
+	if visit_light:
+		var old:Dictionary=game.store.read_slot(1)
+		old.erase("patrol")
+		if not game.store.save_slot(1,old):
+			result=false
+		game._home()
+		game.action("continue")
+		game.action("slot1")
+		if game.sim.patrol.count_lit()!=0: result=false
+		await excursion()
 	await prepare()
 	for d in [1,2,3]:
 		if d>1:
@@ -132,7 +160,7 @@ func _run() -> void:
 				game.action("pause")
 				game.action("retry")
 				game.action("confirm")
-				if game.sim.player.gold!=balance:
+				if game.sim.player.gold!=balance or game.sim.patrol.count_lit()!=int(visit_light):
 					result=false
 			else:
 				await hold(1.7)

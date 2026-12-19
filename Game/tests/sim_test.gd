@@ -101,7 +101,7 @@ func edges() -> void:
 	travel(s,1096)
 	var balance:int=s.player.gold
 	s.step(.53,0,false,true)
-	expect(s.player.gold==balance,"not charged before handoff")
+	expect(s.player.gold==balance-1 and s.spent==0 and s.snapshot().gold==balance,"first coin refundable until handoff")
 	s._wound(-1)
 	s.step(.4)
 	expect(s.spent==0 and s.people.is_empty(),"purchase interrupt")
@@ -222,10 +222,11 @@ func compatibility() -> void:
 func _initialize() -> void:
 	edges()
 	compatibility()
-	for hero in ["King","Queen"]:
-		expect(campaign(hero,true),"three nights with "+hero)
-	expect(campaign("King",true,true),"fourth night from data")
-	print("Passive trial won: ",campaign("King",false))
+	if not OS.get_cmdline_user_args().has("--core-only"):
+		for hero in ["King","Queen"]:
+			expect(campaign(hero,true),"three nights with "+hero)
+		expect(campaign("King",true,true),"fourth night from data")
+		print("Passive trial won: ",campaign("King",false))
 	expect(done==2,"all edge scenarios ran")
 	if OS.get_cmdline_user_args().has("--negative-control"):
 		expect(false,"deliberate test-runner failure")

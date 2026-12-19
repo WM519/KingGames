@@ -1,0 +1,140 @@
+{ "frames": [
+   {
+    "filename": "Chart_Marks 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 1.aseprite",
+    "frame": { "x": 44, "y": 0, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 2.aseprite",
+    "frame": { "x": 88, "y": 0, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 3.aseprite",
+    "frame": { "x": 132, "y": 0, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 4.aseprite",
+    "frame": { "x": 176, "y": 0, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 5.aseprite",
+    "frame": { "x": 220, "y": 0, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 6.aseprite",
+    "frame": { "x": 0, "y": 48, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 7.aseprite",
+    "frame": { "x": 44, "y": 48, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 8.aseprite",
+    "frame": { "x": 88, "y": 48, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 9.aseprite",
+    "frame": { "x": 132, "y": 48, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 10.aseprite",
+    "frame": { "x": 176, "y": 48, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   },
+   {
+    "filename": "Chart_Marks 11.aseprite",
+    "frame": { "x": 220, "y": 48, "w": 44, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 44, "h": 48 },
+    "sourceSize": { "w": 44, "h": 48 },
+    "duration": 400
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3-rc4-dev",
+  "image": "Chart_Marks.png",
+  "format": "RGBA8888",
+  "size": { "w": 264, "h": 96 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Cape", "from": 0, "to": 0, "direction": "forward", "color": "#4ba69aff" },
+   { "name": "Mill", "from": 1, "to": 1, "direction": "forward", "color": "#f4ad32ff" },
+   { "name": "Resin", "from": 2, "to": 2, "direction": "forward", "color": "#d94843ff" },
+   { "name": "Rift", "from": 3, "to": 3, "direction": "forward", "color": "#a8abceff" },
+   { "name": "Wall", "from": 4, "to": 4, "direction": "forward", "color": "#93a755ff" },
+   { "name": "Keep", "from": 5, "to": 5, "direction": "forward", "color": "#e1a55eff" },
+   { "name": "Salt", "from": 6, "to": 6, "direction": "forward", "color": "#c27085ff" },
+   { "name": "Windmill", "from": 7, "to": 7, "direction": "forward", "color": "#4ba69aff" },
+   { "name": "Port", "from": 8, "to": 8, "direction": "forward", "color": "#f4ad32ff" },
+   { "name": "Light", "from": 9, "to": 9, "direction": "forward", "color": "#d94843ff" },
+   { "name": "Danger", "from": 10, "to": 10, "direction": "forward", "color": "#a8abceff" },
+   { "name": "Whole", "from": 11, "to": 11, "direction": "forward", "color": "#93a755ff" }
+  ],
+  "layers": [
+   { "name": "01  Terrain", "opacity": 255, "blendMode": "normal", "color": "#304763ff" },
+   { "name": "02  Cartouche", "opacity": 255, "blendMode": "normal", "color": "#ffd458ff" }
+  ],
+  "slices": [
+   { "name": "Chart_Marks", "keys": [{ "frame": 0, "bounds": {"x": 0, "y": 0, "w": 44, "h": 48 }, "pivot": {"x": 22, "y": 44 } }] }
+  ]
+ }
+}

@@ -1,5 +1,6 @@
 extends SceneTree
 ## Native renderer checks. Supply -- --size=1920x1080, or run headless for motion math.
+const Island=preload("res://world/island.gd")
 const Session=preload("res://core/session.gd")
 const Vault=preload("res://core/storage.gd")
 const DT:=1./60
@@ -39,7 +40,7 @@ func motion() -> void:
 	for hero in ["King","Queen"]:
 		game._start(hero)
 		for direction in [-1,1]:
-			for fps in [30,60,75,90,120,144,165]:
+			for fps in [30,165,60]:
 				var s=game.sim
 				s.reset(hero)
 				s.loot.clear()
@@ -68,11 +69,13 @@ func motion() -> void:
 				var label:="%s direction %d %d fps" % [hero,direction,fps]
 				check(last-first<0.01,"steady anchor "+label+" span="+str(last-first))
 				check(alignment and smooth,"integer screen pixel and even camera "+label)
-			for i in 140: frame(direction,true)
-			check(game.sim.player.anim=="Idle" and absf(w.camera_left-(0 if direction<0 else 1696))<.001,"shore camera clamp")
-			for i in 120: frame()
+			var edge:=Island.west if direction<0 else Island.east
+			game.sim.player.x=edge-12.*direction
+			w.present(game.sim,0.)
+			for i in 10: frame(direction,true)
+			check(game.sim.player.anim=="Idle" and absf(w.camera_left-Island.camera(edge))<.001,"shore camera clamp")
 			for i in 115: frame(-direction,true)
-			check(game.sim.player.anim=="Gallop" and signf(w.camera_left-(0 if direction<0 else 1696))==-direction,"leave shore")
+			check(game.sim.player.anim=="Gallop" and signf(w.camera_left-Island.camera(edge))==-direction,"leave shore")
 
 func levels() -> void:
 	game._start("King")

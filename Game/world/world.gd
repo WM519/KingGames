@@ -7,6 +7,7 @@ const DIM := Color("8298be")
 const TREES := [[20,1],[121,2],[174,4],[218,1],[268,3],[349,5],[389,2],[473,0],[560,1],[767,3],[875,5],[970,1],[1576,2],[1698,0],[1808,1],[2000,2],[2106,0],[2223,3],[2320,2],[2396,5],[2520,1]]
 const Island = preload("res://world/island.gd")
 var sites: Array = Island.data.sites
+var _coast:=preload("res://world/coast.gd").new()
 var camera_left := 848.0
 var coin_scale := 1.5
 # (rider, camera), sampled together at each physics tick.
@@ -36,19 +37,23 @@ func _ready() -> void:
 	bay.mouse_filter=Control.MOUSE_FILTER_IGNORE
 	add_child(bay)
 	for p in sites:
-		if p.kind=="reserve":
+		if p.kind in ["reserve","plot"]:
 			_decor.append([int(p.x),p.fallback,int(p.index)])
 	for i in 55:
 		_decor.append([int((i*161+floori(i/2.0)*16)%2560),"Verge",(i*7+2)%10])
 
 func track(x:float,dt:float) -> void:
 	_previous=_current
-	var target := clampf(x-432.0,0.0,1696.0)
+	var target := Island.camera(x)
+	if absf(x-_current.x)>864.:
+		_current=Vector2(x,target)
+		_previous=_current
+		return
 	_current=Vector2(x,lerpf(_current.y,target,1.0-exp(-14.0*dt)))
 
 func present(sim,delta:float,alpha:=1.0) -> void:
 	if delta<=0 or _sim!=sim or sim.time<_t-_end_time-0.0001:
-		_current=Vector2(sim.player.x,clampf(sim.player.x-432,0,1696))
+		_current=Vector2(sim.player.x,Island.camera(sim.player.x))
 		_previous=_current
 		_previous_bell=sim.bell
 		_mend=0
@@ -63,6 +68,7 @@ func present(sim,delta:float,alpha:=1.0) -> void:
 	var frame := _previous.lerp(_current,alpha)
 	camera_left=frame.y
 	_rider_x=frame.x
+	_coast.advance(_rider_x,delta,reduced_fx)
 	_rider_time=maxf(0.0,sim.player.t-(1.0-alpha)*sim.STEP)
 	_pixel_scale=maxf(.01,get_viewport_transform().get_scale().x)
 	if sim.phase in ["defeat","victory"]:
@@ -107,12 +113,10 @@ func _landscape(index:int,amount:float) -> void:
 	if amount<=0.001:
 		return
 	draw_texture(Atlas.at("Firmament",index),Vector2.ZERO,Color(1,1,1,amount))
-	var sun := Vector2(604-roundf((camera_left-848)*0.13),[110,176,105,165][index])
+	var sun := Vector2(604-roundf((camera_left-848)*0.047),[110,176,105,165][index])
 	draw_texture(Atlas.at("Celestial",index),sun-Vector2(120,120),Color(1,1,1,amount))
 	_band("Cloudbank",index,0,camera_left*0.08+_t*1.65+190,amount)
-	_band("Pinnacles",index,90,camera_left*0.16+250,amount)
-	_band("Firwood",index,152,camera_left*0.32+188,amount)
-	_band("Orchard",index,203,camera_left*0.59,amount)
+	_coast.background(self,index,amount)
 
 func _sky() -> void:
 	var u: float = _sim.phase_time
@@ -141,13 +145,11 @@ func _sky() -> void:
 	for tree in TREES:
 		if absf(tree[0]-camera_left-432)<540:
 			_picture("Trees",Atlas.at("Trees",tree[1]),tree[0],364,1,_theme.darkened(0.14))
+	_coast.trees(self)
 
 func _town() -> void:
-	for i in 20:
-		if i*128-camera_left>864 or i*128-camera_left< -128:
-			continue
-		var road: int = 1 if i in [8,9,10,11] else [0,2,3,4,0,5][i%6]
-		draw_texture(Atlas.at("Causeway",road),Vector2(i*128+screen_x(0),G-13),_theme)
+	_coast.causeway(self)
+	_coast.landmarks(self)
 	_sprite("B10_Highwater_Keep","Open",_sim.home,362,_t,1,_theme.darkened(0.065))
 	_sprite("B06_Smithy","Loop",_sim.forge,365,_t,1,_theme)
 	_sprite("B05_Bowyer","Loop",_sim.bowyer,365,_t,1,_theme)
@@ -192,7 +194,8 @@ func _actor(a:Dictionary,hero:=false) -> void:
 	var sheet:String=a.sprite
 	if hero and a.anim in ["Gallop","BareRun"]:
 		sheet=a.hero+"_Ride"
-	_sprite(sheet,a.anim,x,G,_rider_time if hero else a.t,a.dir,tint,not a.get("dead",false))
+	var facing:int=-a.dir if hero and a.anim=="Turn" else a.dir
+	_sprite(sheet,a.anim,x,G,_rider_time if hero else a.t,facing,tint,not a.get("dead",false) and a.anim not in ["Turn","Stop","Graze"])
 	if hero and a.toss>0 and a.anim in ["Idle","Walk","Gallop"]:
 		_sprite(a.hero+"_Ride","Toss",x,G,0.30-a.toss,a.dir,Color.WHITE,false)
 	if a.get("dead",false) or not a.has("hp"):
@@ -227,7 +230,9 @@ func _gold(c:Dictionary,pile_index:=0) -> void:
 	var age:float=c.age*1.7 if c.air else _t+c.x*.13
 	# The resting sprite stays on the road as its diameter changes.
 	var y:float=c.y-1.0
-	if c.air and c.has("land_x"):
+	if c.has("target"):
+		y=c.y
+	elif c.air and c.has("land_x"):
 		y-=6.0*(coin_scale-1.0)*smoothstep(0.12,0.60,c.age)
 	else:
 		y-=6.0*(coin_scale-1.0)
@@ -265,6 +270,7 @@ func _draw() -> void:
 	for a in _sim.mobs:
 		_actor(a)
 	_actor(_sim.player,true)
+	_coast.return_spray(self)
 	_coins(true)
 	if not _sim.crown.is_empty():
 		var c: Dictionary = _sim.crown
